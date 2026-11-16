@@ -2,7 +2,7 @@
 
 > 同一门生意里的不同打法，横向对比用这张表。
 
-> 共 549 个案例。按此维度去重后 13 组。
+> 共 559 个案例。按此维度去重后 13 组。
 
 ## 软件与 SaaS (196)
 
@@ -205,7 +205,7 @@
 | [G712](../cases/06-starter-story/G712-总成本5美元他把打码做成了插件.md) | 总成本 5 美元，他把打码做成了一个每月一千多美元… | He built a blur tool for $5 and it earns … | 软件与 SaaS | 结果未定 | IN·2020 | 月收入 $1.5K（访谈时口述 $1,000+）｜启动成本 $5｜启动耗时 2-3 周｜团… |
 | [J010](../cases/07-judgments/J010-投800万占股21%对赌IPO三年没推进法院判回购970万.md) | 投800万占股21%，对赌IPO三年没推进，法院判… | Invested 8 million for 21 percent, court … | 软件与 SaaS | 失败关停 | CN·2021 | 增资800万元｜投前估值3000万元｜增资后占股21.05%｜回购款970万余元｜约定年化… |
 
-## 本地服务 (95)
+## 本地服务 (98)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -304,6 +304,67 @@
 | [J127](../cases/07-judgments/J127-3503元国庆酒店订成幽灵房平台不赔旅行社按一倍房费赔.md) | 3503元国庆酒店订成"幽灵房"，平台不赔，旅行社… | A nonexistent hotel room cost 3,503 yuan;… | 本地服务 | 失败关停 | CN·2025 | 2023年9月22日订国庆家庭房3晚3503.22元｜入住前3天被告知房型不存在｜10月4… |
 | [J128](../cases/07-judgments/J128-5000元记名美容卡不得转让违者余额作废法院判条款无效.md) | 5000元记名美容卡"不得转让，违者余额作废"，法… | A beauty card's no-transfer and balance-f… | 本地服务 | 失败关停 | CN·2026 | 记名储值预付卡5000元｜协议约定不得转让、更名，违者余额作废｜消费者搬家后拟转给朋友｜判… |
 | [J129](../cases/07-judgments/J129-理发店整体转让又注销原老板说找新店法院判退12800.md) | 理发店整体转让又注销，原老板说找新店，法院判退12… | A barber transferred and deregistered his… | 本地服务 | 失败关停 | CN·2026 | 2025年5月充值1万余元｜数月后发现店铺整体转让｜原经营者称后续找新店主｜店铺随后注销｜… |
+| [J131](../cases/07-judgments/J131-代运营商帮商户刷单被扣5万保证金起诉要回被驳回.md) | 代运营商帮商户刷单被扣5万保证金，起诉要回被驳回 | An agency that faked group-buy sales lost… | 本地服务 | 失败关停 | CN·2025 | 2021年2月缴保证金5万元｜组织虚假团购、刷单炒信｜市场监管部门罚款10万元｜平台扣除全… |
+| [J138](../cases/07-judgments/J138-大学生发避雷视频被美甲店索赔5万法院驳回商家全部诉请.md) | 大学生发避雷视频被美甲店索赔5万，法院驳回商家全部… | A nail salon sued a student for 50,000 yu… | 本地服务 | 失败关停 | CN·2026 | 美甲消费后因款式颜色与参考图差距大要求重做｜店家已重新提供服务｜视频获40个点赞、8个收藏… |
+| [J140](../cases/07-judgments/J140-交4159元住三天被真房东赶走二房东跑路法院判全退.md) | 交4159元住三天就被真房东赶走，二房东跑路法院判… | A subtenant paid 4,159 yuan and was evict… | 本地服务 | 失败关停 | CN·2026 | 月租1000元、押一付三｜签约当天转账4159元（三个月租金、三个月物业费和押金）｜入住第… |
+
+## 内容媒体 (53)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G119](../cases/02-founder-postmortems/G119-做直播答题节目才发现是内容生意.md) | 做直播答题节目，第一年才发现自己在做内容生意 | PlayCafe built a live game show and learn… | 内容媒体 | 失败关停 | US·2009 | 自己时薪按50美元计｜花5000美元请推广毫无声量｜最早一批用户获客成本每人10到20美元… |
+| [G309](../cases/03-failory/G309-二十五万美元做一个非洲版奈飞输给免费.md) | 二十五万美元做一个非洲版奈飞，输给免费 | Spent 250k building an African Netflix, t… | 内容媒体 | 失败关停 | US·2018 | 现金投入25万美元｜片源采购10万美元｜员工9,000美元/月｜服务器1,200美元/月｜… |
+| [G314](../cases/03-failory/G314-用比特币奖励发帖的Reddit克隆.md) | 用比特币奖励发帖的 Reddit 克隆，最后算出亏… | A Reddit clone that paid users Bitcoin, a… | 内容媒体 | 失败关停 | US·2018 | 每月约350美元比特币奖励｜前15名分100多美元、第一名约25美元｜实际发出约1-2枚B… |
+| [G318](../cases/03-failory/G318-融了一百万却零收入.md) | 融了一百万、十万用户、零收入，一周之内发不出工资 | Raised 1m, got 100k users and zero revenu… | 内容媒体 | 失败关停 | US·2020 | 融资约100万美元（前身公司原有100万+，转向前又融约25万美元天使）｜10万用户｜网红… |
+| [G333](../cases/03-failory/G333-他想给每本书加一层社交.md) | 他想给每本书加一层社交，亚马逊锁着门 | Adding a social layer to every book, bloc… | 内容媒体 | 失败关停 | NL·2009 | 2009年作为毕业设计启动｜3个创始人，最多扩到7人｜拿到合计13万欧元补贴｜从开始到公开… |
+| [G344](../cases/03-failory/G344-做了一年产品没想过怎么收钱.md) | 做了一年产品，没想过怎么收钱 | A full year building a product with no pl… | 内容媒体 | 失败关停 | AU·2015 | 3位创始人｜合作1年多｜行程库存50-60个｜2条变现路径都失败｜收入0｜2人保留日常工作… |
+| [G345](../cases/03-failory/G345-九万五美元做了个没人买的见面会.md) | 花九万五美元，做了个没人买得起的直播见面会 | Spent 95k building live meet-and-greets n… | 内容媒体 | 失败关停 | US·2023 | 开发外包9.5万美元｜两年总支出约10万美元｜平台抽成20%｜主播报价每千名观众每小时1美… |
+| [G346](../cases/03-failory/G346-为了让投资人看到五百万营收他改了报表.md) | 为了让投资人看到五百万营收，他把报表改了 | He altered the books to show investors 5m… | 内容媒体 | 失败关停 | US·2023 | 广告流量第1天付款｜第30天给客户开票｜第120到150天回款｜投资人门槛举例"500万美… |
+| [G365](../cases/03-failory/G365-八成资源花在了没人要的东西上.md) | 八成资源花在了没人要的东西上 | Put 80 percent of the budget into a produ… | 内容媒体 | 失败关停 | unknown·2017 | 融资9万美元｜两年半共花12.5万美元｜广告收入约3.5万美元｜亏损约9万美元｜6个月从0… |
+| [G377](../cases/03-failory/G377-几百份免费报告零付费.md) | 几百份免费报告，零付费，零复购 | Hundreds of free reports downloaded, zero… | 内容媒体 | 失败关停 | US·2019 | 单份报告99美元｜建议白标转售250至500美元｜发布前访谈10至15位公关从业者｜触达约… |
+| [G382](../cases/03-failory/G382-两年零收入他把非洲短片放进了自己的服务器.md) | 两年零收入，他把非洲短片放进了自己的服务器 | Two years, zero revenue: an African short… | 内容媒体 | 失败关停 | NG·2019 | 运营2年｜收入0美元｜总支出超过1万美元｜投资人2000美元换20%股权｜上线2周上线50… |
+| [G392](../cases/03-failory/G392-关键词排到谷歌第一接口一关全归零.md) | 关键词排到谷歌第一，接口一关全归零 | Ranked first on Google, then the Instagra… | 内容媒体 | 失败关停 | ES·2015 | 2015年5月启动｜2个月做出MVP｜开发支出约2000美元｜SEO约100美元/月×6个… |
+| [G410](../cases/03-failory/G410-雇人写满内容月访客最高九百.md) | 雇人写满内容，月访客最高九百 | Hired writers to fill a game site, peaked… | 内容媒体 | 失败关停 | DE·2017 | 月独立访客最高约900｜长期停在每月几百｜收入为几笔联盟成交＋几美元AdSense＋几篇厂… |
+| [G416](../cases/03-failory/G416-连自己奶奶都不想用.md) | 七个月后他发现，连自己奶奶都不想用 | Seven months in, even his grandmother wou… | 内容媒体 | 转型存活 | US·2017 | 全职7个月｜5条失败原因｜0技术合伙人｜新项目用1条LinkedIn状态＋表格赚到几百美元… |
+| [G423](../cases/03-failory/G423-聊了五千个教练签下五十个.md) | 聊了五千个健身教练，签下五十个，还是没人看 | Contacted 5,000 fitness coaches, signed 5… | 内容媒体 | 失败关停 | US·2018 | 项目周期3个月｜开发约6周｜无融资｜联系约5,000名健身从业者｜签约约50位内容创作者｜… |
+| [G425](../cases/03-failory/G425-四个月卖出四本电子书.md) | 四个月卖出四本电子书 | Four ebooks sold in four months to 1,000 … | 内容媒体 | 失败关停 | unknown·2018 | 4个月卖出4本电子书（平均每月1本）｜每天1,000+页面访问｜日更一篇视频或文章｜电子书… |
+| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
+| [G201](../cases/04-indie-hacker/G201-19岁学生卖Notion模板.md) | 19 岁学生卖 Notion 模板，一个月做到 1… | A 19-year-old student made $1,000 a month… | 内容媒体 | 成功在营 | unknown·2021 | 19 岁｜5 月开始到 6 月赚到 1000 美元｜3 个步骤：Notion 模板 → G… |
+| [G202](../cases/04-indie-hacker/G202-Slack群长成一门生意.md) | 一个 Slack 群长成月入 3 千美元的生意 | A Slack community of 10,000 members grew … | 内容媒体 | 成功在营 | UK·2021 | 建群两周 100 名成员｜接近 1 万名会员｜月收入超过 3 千美元｜会员收入累计约 2 … |
+| [G207](../cases/04-indie-hacker/G207-11个月6万美元的模板生意.md) | 卖 Notion 模板 11 个月，赚到 6 万美元 | A 20-year-old sold Notion templates for $… | 内容媒体 | 成功在营 | unknown·2022 | 20 岁｜11 个月 6 万美元｜7 个步骤｜渠道：Facebook、Twitter、Re… |
+| [G218](../cases/04-indie-hacker/G218-499欧元起步的数字规划器.md) | 花499欧元买台iPad，她做出月入4000美元的… | A digital planner built on a 499-euro iPa… | 内容媒体 | 成功在营 | unknown·2023 | 起步投入499欧元｜首版540页、13421个超链接｜现版1511页、53726个超链接｜… |
+| [G221](../cases/04-indie-hacker/G221-十个页面的网站.md) | 十个页面的网站，靠一段能让水喷出来的声音月入五千美元 | A ten-page website earns $5,000 a month f… | 内容媒体 | 成功在营 | unknown·2019 | 全站10个页面｜谷歌每年4500万次展示｜展示广告月入5000美元｜发布两个月页面浏览量超… |
+| [G235](../cases/04-indie-hacker/G235-3人博客卖了1亿美金.md) | 3个人的WordPress博客，2年卖了1亿美金 | A three-person WordPress blog sold for $1… | 内容媒体 | 出售退出 | US·2022 | 2013年5月上线｜8个月后Alexa排名376、月访问超1亿、月收入几十万美元｜流量60… |
+| [G238](../cases/04-indie-hacker/G238-一套图标6天六位数收入.md) | 一套iOS图标，6天卖出六位数 | A set of iOS icons sold for $101,528 in s… | 内容媒体 | 成功在营 | unknown·2022 | 6天收入101,528美元｜2013年第一套图标总共赚了17美元｜定价若从俗应为2-5美元… |
+| [G255](../cases/04-indie-hacker/G255-不到100美元起家的海岛通讯.md) | 不到100美元起家的海岛邮件通讯，做到每月约250… | A Mallorca Local Newsletter Started for U… | 内容媒体 | 成功在营 | unknown·2024 | 启动成本不到100美元、搭建时间不到一周｜几个月内订阅从数百增长到1000多｜首个赞助商F… |
+| [G277](../cases/04-indie-hacker/G277-SEO佣金站掉到1.5万美元.md) | 月入 4 万美元的联盟站，一次算法更新后掉到 1.… | An Affiliate Site Fell From $40,000 to $1… | 内容媒体 | 结果未定 | US·2022 | 2 年做到月访问约 8 万（几乎全来自 SEO）｜过去 6 个月月均收入约 4 万美元，几… |
+| [G294](../cases/04-indie-hacker/G294-一个人卖Notion模板.md) | 一个人卖 Notion 模板，月入 3 万美元 | One Person Sold Notion Templates to $30,0… | 内容媒体 | 成功在营 | unknown·2024 | 月收入3万美元（周刊标题口径）｜过去几年累计收入超过30万美元（正文口径）｜12万多人用过… |
+| [G434](../cases/04-indie-hacker/G434-五个月一份周报换来第一笔投资.md) | 五个月，一份每周的报告换来第一笔投资 | A Weekly Startup Trends Newsletter Landed… | 内容媒体 | 成功在营 | unknown·2021 | 5 个月拿到第一笔投资｜每周 1 份趋势报告｜1 个订阅制产品（周刊未披露金额、订阅数与定… |
+| [G436](../cases/04-indie-hacker/G436-半年融了十三亿美元.md) | 半年融了十三亿美元，钱没流到多数创作者手里 | Creator Economy Raised $1.33 Billion in H… | 内容媒体 | 结果未定 | unknown·2021 | 2021 年上半年 13.3 亿美元｜2016-2020 五年合计 11.7 亿美元｜创作… |
+| [G444](../cases/04-indie-hacker/G444-只换地基不换内容.md) | 网站改版，他一个字没改内容，只换掉了地基 | He Rebuilt His Indie Site on a New Stack … | 内容媒体 | 结果未定 | unknown·2021 | 域名从 indiemakerstart.com 换成 ezindie.com｜保留 4 个… |
+| [G445](../cases/04-indie-hacker/G445-样本全是付过费的人.md) | 一份数字游民画像，样本全是付过费的人 | Nomad List Turns Paid Members Into an Ann… | 内容媒体 | 结果未定 | unknown·2021 | 跟踪"数以万计"的地点与独立远程工作者｜报告数据实时从站点数据库生成｜会员需付费才能加入（… |
+| [G451](../cases/04-indie-hacker/G451-一周写完原型九个月后全职.md) | 一周写完原型，九个月后他把副业变成了全职 | A One-Week Podcast Search Prototype Becam… | 内容媒体 | 成功在营 | unknown·2022 | 2017 年初启动｜不到 1 周做出原型｜约 9 个月后转为全职｜给 3 位记者发邮件，1… |
+| [G453](../cases/04-indie-hacker/G453-一星差评刷了一屏月浏览一千二百万.md) | 一星差评刷了一屏，月浏览量还是 1200 万 | Imgflip Draws 12 Million Monthly Views De… | 内容媒体 | 结果未定 | unknown·2022 | 月浏览量 1200 万｜变现方式单一：Google AdSense 广告｜工具 2 类（表… |
+| [G466](../cases/04-indie-hacker/G466-帮重罪记录者找工作的网站8年百万美元.md) | 一个帮重罪记录者找工作的网站，8年赚了100万美元… | A Job Site for People With Felony Records… | 内容媒体 | 成功在营 | US·2014 | 自2014年以来累计利润超100万美元｜目前每月收入约4万美元｜网站上线第11个月单周收入… |
+| [G647](../cases/05-china-interviews/G647-网络电影投融资亏上千万.md) | 做网络电影投融资四年亏上千万，2019年全年只接到… | Four years financing web films lost 10M R… | 内容媒体 | 失败关停 | unknown·2020 | 创业四年累计亏损上千万（当事人估算）｜员工最多30多人、遣散时只剩6人｜为救公司向银行贷款… |
+| [G725](../cases/06-starter-story/G725-被裁当天下午他开了个Substack.md) | 被裁员的当天下午，他给自己开了个 Substack | Hours after being laid off, he launched a… | 内容媒体 | 成功在营 | US·2020 | 月收入 $18,400｜启动成本 一顿饭（换一个 logo）｜启动耗时 7 个月追平原薪水… |
+| [G726](../cases/06-starter-story/G726-四千订阅只有百分之五付钱.md) | 四千个订阅者只有百分之五付钱，他把免费下载锁了 | Only 5% of his 4,000 subscribers paid, so… | 内容媒体 | 结果未定 | US·2009 | 月收入 $6,000+｜启动成本 一个域名＋共享主机（页面未给总额）｜启动耗时 2019 … |
+| [G727](../cases/06-starter-story/G727-第一年每月五十块.md) | 第一年每月五十块，一封陌生邮件改了走向 | A Girl Scout leader turned lesson PDFs in… | 内容媒体 | 结果未定 | US·2014 | 月收入 $4.5K（页面字段）／自述 $5,000-$8,000｜启动成本 一个域名（主机… |
+| [G728](../cases/06-starter-story/G728-前半年每天零到两个访客.md) | 前半年每天零到两个访客，他写了两年才敢投广告 | He ran a sexual health affiliate site wit… | 内容媒体 | 结果未定 | US·2020 | 月收入 $5K｜启动成本 $10 域名＋约 $10 托管｜启动耗时 前半年几乎零收入，第 … |
+| [G729](../cases/06-starter-story/G729-八个月才一千次播放.md) | 八个月才一千次播放，他每天五点起来拍 | Eight months in he had 1,000 views; three… | 内容媒体 | 结果未定 | US·2015 | 月收入 $6K（页面字段）／正文自述约 $7,000｜启动成本 一部 iPhone（衣服本… |
+| [G730](../cases/06-starter-story/G730-第一年零收入第二年花一千块买课.md) | 第一年零收入，第二年她花一千块买课 | From zero income to $55,688 a month with … | 内容媒体 | 成功在营 | US·2020 | 月收入 $55,688（2023 年 1-4 月平均）｜启动成本 $1,000 买课＋建站… |
+| [G732](../cases/06-starter-story/G732-他写了半本书才发现没人看书.md) | 他写了半本书，才发现年轻警察根本不看书 | He wrote half a book before learning youn… | 内容媒体 | 结果未定 | US·2018 | 月收入 $3.5K｜启动成本 页面未给金额（自述"成立 LLC 后边做边学"）｜启动耗时 … |
+| [G733](../cases/06-starter-story/G733-每天两小时他写了八年.md) | 每天两小时，他写了八年才做到两千五 | Eight years of two-hour days turned how-t… | 内容媒体 | 结果未定 | IN·2010 | 月收入 $2.8K（页面字段）／正文自述年入 $30,000｜启动成本 域名＋自托管（自述… |
+| [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
+| [G735](../cases/06-starter-story/G735-拳击手写了三年没人看.md) | 拳击手写了三年没人看，直到他只写一件事 | A boxer wrote for three years to no audie… | 内容媒体 | 成功在营 | US·2013 | 月收入 $25K｜启动成本 页面未披露｜启动耗时 页面未披露（2013 年起）｜团队人数 … |
+| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
+| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
+| [J039](../cases/07-judgments/J039-每月保底286小时派遣工连续12小时班后猝死两家公司连带赔76.7万.md) | 每月保底286小时，派遣工连续12小时班后猝死，两… | A dispatch worker on 300-hour months died… | 内容媒体 | 失败关停 | CN·2021 | 派遣协议约定每天11小时、每月保底286小时｜2018年8/9/11月工时319/293/… |
+| [J126](../cases/07-judgments/J126-1360元音乐节票次日退票先让再下单又收30%法院判全退.md) | 1360元音乐节票次日退票，先让再下单又收30%，… | A music festival buyer won a full 1,360 y… | 内容媒体 | 失败关停 | CN·2024 | 2张音乐节预售票共1360元｜2023年2月10日购票、次日申请退票｜演出日期4月30日｜… |
+| [J132](../cases/07-judgments/J132-17岁少女打赏47万平台解限后又充45万法院判退24万.md) | 17岁少女打赏47万，平台解限后又充45万，法院判… | A 17-year-old tipped 470,000 yuan; the pl… | 内容媒体 | 失败关停 | CN·2026 | 一年左右累计充值打赏47万余元｜平台限制权限后经电话核验解封｜解封后不到8个月又打赏45万… |
+| [J133](../cases/07-judgments/J133-员工离职删800条视频126万粉丝掉到不足百万法院判账号归公司.md) | 员工离职删掉800条视频，126万粉丝掉到不足百万… | An employee deleted 800 videos after leav… | 内容媒体 | 失败关停 | CN·2026 | 账号粉丝126万｜发布800余条短视频｜公司累计充值几十万元推广｜账号内剩余虚拟币1万余元… |
+| [J134](../cases/07-judgments/J134-游戏主播跳槽被索赔59万法院按年收入1.2倍判赔14万.md) | 游戏主播跳槽被索赔59万，法院按年收入1.2倍判赔… | A game streamer who jumped platforms was … | 内容媒体 | 失败关停 | CN·2026 | 2024年4月签独家合作协议｜约定违约金300万元｜主播年度直播收入约12万元｜平台索赔5… |
+| [J135](../cases/07-judgments/J135-舞蹈主播拒跳擦边舞停播MCN索赔30万法院只判返还7万签约金.md) | 舞蹈主播拒跳擦边舞停播，MCN索赔30万，法院只判… | A dancer refused to perform suggestive co… | 内容媒体 | 失败关停 | CN·2026 | 2022年7月签三年合作协议｜机构支付签约金7万元｜约定每月直播不低于25天、每日5小时｜… |
 
 ## 餐饮 (49)
 
@@ -359,61 +420,7 @@
 | [J019](../cases/07-judgments/J019-外卖店挂彭厨招牌判赔16万出借执照的餐馆连带.md) | 外卖店挂"彭厨"招牌，判赔16万连出借执照的餐馆一… | An online-only store borrowed a famous br… | 餐饮 | 失败关停 | CN·2023 | 判赔经济损失16万余元｜某菜馆承担连带责任｜原告索赔100万元｜"彭厨"全国门店五百余家、… |
 | [J130](../cases/07-judgments/J130-14.4元套餐吃出橡皮筋商家只肯退一赔十法院判赔1000.md) | 14.4元套餐吃出橡皮筋，商家只肯退一赔十，法院判… | A 14.4 yuan meal contained a rubber band;… | 餐饮 | 失败关停 | CN·2026 | 2025年7月30日购买14.4元中式套餐｜食物内有橡皮筋｜商家只同意退一赔十共158.4… |
 
-## 内容媒体 (49)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G119](../cases/02-founder-postmortems/G119-做直播答题节目才发现是内容生意.md) | 做直播答题节目，第一年才发现自己在做内容生意 | PlayCafe built a live game show and learn… | 内容媒体 | 失败关停 | US·2009 | 自己时薪按50美元计｜花5000美元请推广毫无声量｜最早一批用户获客成本每人10到20美元… |
-| [G309](../cases/03-failory/G309-二十五万美元做一个非洲版奈飞输给免费.md) | 二十五万美元做一个非洲版奈飞，输给免费 | Spent 250k building an African Netflix, t… | 内容媒体 | 失败关停 | US·2018 | 现金投入25万美元｜片源采购10万美元｜员工9,000美元/月｜服务器1,200美元/月｜… |
-| [G314](../cases/03-failory/G314-用比特币奖励发帖的Reddit克隆.md) | 用比特币奖励发帖的 Reddit 克隆，最后算出亏… | A Reddit clone that paid users Bitcoin, a… | 内容媒体 | 失败关停 | US·2018 | 每月约350美元比特币奖励｜前15名分100多美元、第一名约25美元｜实际发出约1-2枚B… |
-| [G318](../cases/03-failory/G318-融了一百万却零收入.md) | 融了一百万、十万用户、零收入，一周之内发不出工资 | Raised 1m, got 100k users and zero revenu… | 内容媒体 | 失败关停 | US·2020 | 融资约100万美元（前身公司原有100万+，转向前又融约25万美元天使）｜10万用户｜网红… |
-| [G333](../cases/03-failory/G333-他想给每本书加一层社交.md) | 他想给每本书加一层社交，亚马逊锁着门 | Adding a social layer to every book, bloc… | 内容媒体 | 失败关停 | NL·2009 | 2009年作为毕业设计启动｜3个创始人，最多扩到7人｜拿到合计13万欧元补贴｜从开始到公开… |
-| [G344](../cases/03-failory/G344-做了一年产品没想过怎么收钱.md) | 做了一年产品，没想过怎么收钱 | A full year building a product with no pl… | 内容媒体 | 失败关停 | AU·2015 | 3位创始人｜合作1年多｜行程库存50-60个｜2条变现路径都失败｜收入0｜2人保留日常工作… |
-| [G345](../cases/03-failory/G345-九万五美元做了个没人买的见面会.md) | 花九万五美元，做了个没人买得起的直播见面会 | Spent 95k building live meet-and-greets n… | 内容媒体 | 失败关停 | US·2023 | 开发外包9.5万美元｜两年总支出约10万美元｜平台抽成20%｜主播报价每千名观众每小时1美… |
-| [G346](../cases/03-failory/G346-为了让投资人看到五百万营收他改了报表.md) | 为了让投资人看到五百万营收，他把报表改了 | He altered the books to show investors 5m… | 内容媒体 | 失败关停 | US·2023 | 广告流量第1天付款｜第30天给客户开票｜第120到150天回款｜投资人门槛举例"500万美… |
-| [G365](../cases/03-failory/G365-八成资源花在了没人要的东西上.md) | 八成资源花在了没人要的东西上 | Put 80 percent of the budget into a produ… | 内容媒体 | 失败关停 | unknown·2017 | 融资9万美元｜两年半共花12.5万美元｜广告收入约3.5万美元｜亏损约9万美元｜6个月从0… |
-| [G377](../cases/03-failory/G377-几百份免费报告零付费.md) | 几百份免费报告，零付费，零复购 | Hundreds of free reports downloaded, zero… | 内容媒体 | 失败关停 | US·2019 | 单份报告99美元｜建议白标转售250至500美元｜发布前访谈10至15位公关从业者｜触达约… |
-| [G382](../cases/03-failory/G382-两年零收入他把非洲短片放进了自己的服务器.md) | 两年零收入，他把非洲短片放进了自己的服务器 | Two years, zero revenue: an African short… | 内容媒体 | 失败关停 | NG·2019 | 运营2年｜收入0美元｜总支出超过1万美元｜投资人2000美元换20%股权｜上线2周上线50… |
-| [G392](../cases/03-failory/G392-关键词排到谷歌第一接口一关全归零.md) | 关键词排到谷歌第一，接口一关全归零 | Ranked first on Google, then the Instagra… | 内容媒体 | 失败关停 | ES·2015 | 2015年5月启动｜2个月做出MVP｜开发支出约2000美元｜SEO约100美元/月×6个… |
-| [G410](../cases/03-failory/G410-雇人写满内容月访客最高九百.md) | 雇人写满内容，月访客最高九百 | Hired writers to fill a game site, peaked… | 内容媒体 | 失败关停 | DE·2017 | 月独立访客最高约900｜长期停在每月几百｜收入为几笔联盟成交＋几美元AdSense＋几篇厂… |
-| [G416](../cases/03-failory/G416-连自己奶奶都不想用.md) | 七个月后他发现，连自己奶奶都不想用 | Seven months in, even his grandmother wou… | 内容媒体 | 转型存活 | US·2017 | 全职7个月｜5条失败原因｜0技术合伙人｜新项目用1条LinkedIn状态＋表格赚到几百美元… |
-| [G423](../cases/03-failory/G423-聊了五千个教练签下五十个.md) | 聊了五千个健身教练，签下五十个，还是没人看 | Contacted 5,000 fitness coaches, signed 5… | 内容媒体 | 失败关停 | US·2018 | 项目周期3个月｜开发约6周｜无融资｜联系约5,000名健身从业者｜签约约50位内容创作者｜… |
-| [G425](../cases/03-failory/G425-四个月卖出四本电子书.md) | 四个月卖出四本电子书 | Four ebooks sold in four months to 1,000 … | 内容媒体 | 失败关停 | unknown·2018 | 4个月卖出4本电子书（平均每月1本）｜每天1,000+页面访问｜日更一篇视频或文章｜电子书… |
-| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
-| [G201](../cases/04-indie-hacker/G201-19岁学生卖Notion模板.md) | 19 岁学生卖 Notion 模板，一个月做到 1… | A 19-year-old student made $1,000 a month… | 内容媒体 | 成功在营 | unknown·2021 | 19 岁｜5 月开始到 6 月赚到 1000 美元｜3 个步骤：Notion 模板 → G… |
-| [G202](../cases/04-indie-hacker/G202-Slack群长成一门生意.md) | 一个 Slack 群长成月入 3 千美元的生意 | A Slack community of 10,000 members grew … | 内容媒体 | 成功在营 | UK·2021 | 建群两周 100 名成员｜接近 1 万名会员｜月收入超过 3 千美元｜会员收入累计约 2 … |
-| [G207](../cases/04-indie-hacker/G207-11个月6万美元的模板生意.md) | 卖 Notion 模板 11 个月，赚到 6 万美元 | A 20-year-old sold Notion templates for $… | 内容媒体 | 成功在营 | unknown·2022 | 20 岁｜11 个月 6 万美元｜7 个步骤｜渠道：Facebook、Twitter、Re… |
-| [G218](../cases/04-indie-hacker/G218-499欧元起步的数字规划器.md) | 花499欧元买台iPad，她做出月入4000美元的… | A digital planner built on a 499-euro iPa… | 内容媒体 | 成功在营 | unknown·2023 | 起步投入499欧元｜首版540页、13421个超链接｜现版1511页、53726个超链接｜… |
-| [G221](../cases/04-indie-hacker/G221-十个页面的网站.md) | 十个页面的网站，靠一段能让水喷出来的声音月入五千美元 | A ten-page website earns $5,000 a month f… | 内容媒体 | 成功在营 | unknown·2019 | 全站10个页面｜谷歌每年4500万次展示｜展示广告月入5000美元｜发布两个月页面浏览量超… |
-| [G235](../cases/04-indie-hacker/G235-3人博客卖了1亿美金.md) | 3个人的WordPress博客，2年卖了1亿美金 | A three-person WordPress blog sold for $1… | 内容媒体 | 出售退出 | US·2022 | 2013年5月上线｜8个月后Alexa排名376、月访问超1亿、月收入几十万美元｜流量60… |
-| [G238](../cases/04-indie-hacker/G238-一套图标6天六位数收入.md) | 一套iOS图标，6天卖出六位数 | A set of iOS icons sold for $101,528 in s… | 内容媒体 | 成功在营 | unknown·2022 | 6天收入101,528美元｜2013年第一套图标总共赚了17美元｜定价若从俗应为2-5美元… |
-| [G255](../cases/04-indie-hacker/G255-不到100美元起家的海岛通讯.md) | 不到100美元起家的海岛邮件通讯，做到每月约250… | A Mallorca Local Newsletter Started for U… | 内容媒体 | 成功在营 | unknown·2024 | 启动成本不到100美元、搭建时间不到一周｜几个月内订阅从数百增长到1000多｜首个赞助商F… |
-| [G277](../cases/04-indie-hacker/G277-SEO佣金站掉到1.5万美元.md) | 月入 4 万美元的联盟站，一次算法更新后掉到 1.… | An Affiliate Site Fell From $40,000 to $1… | 内容媒体 | 结果未定 | US·2022 | 2 年做到月访问约 8 万（几乎全来自 SEO）｜过去 6 个月月均收入约 4 万美元，几… |
-| [G294](../cases/04-indie-hacker/G294-一个人卖Notion模板.md) | 一个人卖 Notion 模板，月入 3 万美元 | One Person Sold Notion Templates to $30,0… | 内容媒体 | 成功在营 | unknown·2024 | 月收入3万美元（周刊标题口径）｜过去几年累计收入超过30万美元（正文口径）｜12万多人用过… |
-| [G434](../cases/04-indie-hacker/G434-五个月一份周报换来第一笔投资.md) | 五个月，一份每周的报告换来第一笔投资 | A Weekly Startup Trends Newsletter Landed… | 内容媒体 | 成功在营 | unknown·2021 | 5 个月拿到第一笔投资｜每周 1 份趋势报告｜1 个订阅制产品（周刊未披露金额、订阅数与定… |
-| [G436](../cases/04-indie-hacker/G436-半年融了十三亿美元.md) | 半年融了十三亿美元，钱没流到多数创作者手里 | Creator Economy Raised $1.33 Billion in H… | 内容媒体 | 结果未定 | unknown·2021 | 2021 年上半年 13.3 亿美元｜2016-2020 五年合计 11.7 亿美元｜创作… |
-| [G444](../cases/04-indie-hacker/G444-只换地基不换内容.md) | 网站改版，他一个字没改内容，只换掉了地基 | He Rebuilt His Indie Site on a New Stack … | 内容媒体 | 结果未定 | unknown·2021 | 域名从 indiemakerstart.com 换成 ezindie.com｜保留 4 个… |
-| [G445](../cases/04-indie-hacker/G445-样本全是付过费的人.md) | 一份数字游民画像，样本全是付过费的人 | Nomad List Turns Paid Members Into an Ann… | 内容媒体 | 结果未定 | unknown·2021 | 跟踪"数以万计"的地点与独立远程工作者｜报告数据实时从站点数据库生成｜会员需付费才能加入（… |
-| [G451](../cases/04-indie-hacker/G451-一周写完原型九个月后全职.md) | 一周写完原型，九个月后他把副业变成了全职 | A One-Week Podcast Search Prototype Becam… | 内容媒体 | 成功在营 | unknown·2022 | 2017 年初启动｜不到 1 周做出原型｜约 9 个月后转为全职｜给 3 位记者发邮件，1… |
-| [G453](../cases/04-indie-hacker/G453-一星差评刷了一屏月浏览一千二百万.md) | 一星差评刷了一屏，月浏览量还是 1200 万 | Imgflip Draws 12 Million Monthly Views De… | 内容媒体 | 结果未定 | unknown·2022 | 月浏览量 1200 万｜变现方式单一：Google AdSense 广告｜工具 2 类（表… |
-| [G466](../cases/04-indie-hacker/G466-帮重罪记录者找工作的网站8年百万美元.md) | 一个帮重罪记录者找工作的网站，8年赚了100万美元… | A Job Site for People With Felony Records… | 内容媒体 | 成功在营 | US·2014 | 自2014年以来累计利润超100万美元｜目前每月收入约4万美元｜网站上线第11个月单周收入… |
-| [G647](../cases/05-china-interviews/G647-网络电影投融资亏上千万.md) | 做网络电影投融资四年亏上千万，2019年全年只接到… | Four years financing web films lost 10M R… | 内容媒体 | 失败关停 | unknown·2020 | 创业四年累计亏损上千万（当事人估算）｜员工最多30多人、遣散时只剩6人｜为救公司向银行贷款… |
-| [G725](../cases/06-starter-story/G725-被裁当天下午他开了个Substack.md) | 被裁员的当天下午，他给自己开了个 Substack | Hours after being laid off, he launched a… | 内容媒体 | 成功在营 | US·2020 | 月收入 $18,400｜启动成本 一顿饭（换一个 logo）｜启动耗时 7 个月追平原薪水… |
-| [G726](../cases/06-starter-story/G726-四千订阅只有百分之五付钱.md) | 四千个订阅者只有百分之五付钱，他把免费下载锁了 | Only 5% of his 4,000 subscribers paid, so… | 内容媒体 | 结果未定 | US·2009 | 月收入 $6,000+｜启动成本 一个域名＋共享主机（页面未给总额）｜启动耗时 2019 … |
-| [G727](../cases/06-starter-story/G727-第一年每月五十块.md) | 第一年每月五十块，一封陌生邮件改了走向 | A Girl Scout leader turned lesson PDFs in… | 内容媒体 | 结果未定 | US·2014 | 月收入 $4.5K（页面字段）／自述 $5,000-$8,000｜启动成本 一个域名（主机… |
-| [G728](../cases/06-starter-story/G728-前半年每天零到两个访客.md) | 前半年每天零到两个访客，他写了两年才敢投广告 | He ran a sexual health affiliate site wit… | 内容媒体 | 结果未定 | US·2020 | 月收入 $5K｜启动成本 $10 域名＋约 $10 托管｜启动耗时 前半年几乎零收入，第 … |
-| [G729](../cases/06-starter-story/G729-八个月才一千次播放.md) | 八个月才一千次播放，他每天五点起来拍 | Eight months in he had 1,000 views; three… | 内容媒体 | 结果未定 | US·2015 | 月收入 $6K（页面字段）／正文自述约 $7,000｜启动成本 一部 iPhone（衣服本… |
-| [G730](../cases/06-starter-story/G730-第一年零收入第二年花一千块买课.md) | 第一年零收入，第二年她花一千块买课 | From zero income to $55,688 a month with … | 内容媒体 | 成功在营 | US·2020 | 月收入 $55,688（2023 年 1-4 月平均）｜启动成本 $1,000 买课＋建站… |
-| [G732](../cases/06-starter-story/G732-他写了半本书才发现没人看书.md) | 他写了半本书，才发现年轻警察根本不看书 | He wrote half a book before learning youn… | 内容媒体 | 结果未定 | US·2018 | 月收入 $3.5K｜启动成本 页面未给金额（自述"成立 LLC 后边做边学"）｜启动耗时 … |
-| [G733](../cases/06-starter-story/G733-每天两小时他写了八年.md) | 每天两小时，他写了八年才做到两千五 | Eight years of two-hour days turned how-t… | 内容媒体 | 结果未定 | IN·2010 | 月收入 $2.8K（页面字段）／正文自述年入 $30,000｜启动成本 域名＋自托管（自述… |
-| [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
-| [G735](../cases/06-starter-story/G735-拳击手写了三年没人看.md) | 拳击手写了三年没人看，直到他只写一件事 | A boxer wrote for three years to no audie… | 内容媒体 | 成功在营 | US·2013 | 月收入 $25K｜启动成本 页面未披露｜启动耗时 页面未披露（2013 年起）｜团队人数 … |
-| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
-| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
-| [J039](../cases/07-judgments/J039-每月保底286小时派遣工连续12小时班后猝死两家公司连带赔76.7万.md) | 每月保底286小时，派遣工连续12小时班后猝死，两… | A dispatch worker on 300-hour months died… | 内容媒体 | 失败关停 | CN·2021 | 派遣协议约定每天11小时、每月保底286小时｜2018年8/9/11月工时319/293/… |
-| [J126](../cases/07-judgments/J126-1360元音乐节票次日退票先让再下单又收30%法院判全退.md) | 1360元音乐节票次日退票，先让再下单又收30%，… | A music festival buyer won a full 1,360 y… | 内容媒体 | 失败关停 | CN·2024 | 2张音乐节预售票共1360元｜2023年2月10日购票、次日申请退票｜演出日期4月30日｜… |
-
-## 电商 (30)
+## 电商 (31)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -447,8 +454,9 @@
 | [J037](../cases/07-judgments/J037-员工用私人账号卖公司的精油公司赔三倍主播自己也赔.md) | 员工用私人账号卖公司的精油，公司赔三倍，主播自己也赔 | An employee-hosted livestream left both t… | 电商 | 失败关停 | CN·2025 | 累计货款5610元｜判公司与主播共同支付三倍赔偿16830元｜涉事精油执行标准仅限室内使用… |
 | [J038](../cases/07-judgments/J038-938元的电动车写着新国标其实是旧标车退一赔三.md) | 938元的电动车写着"新国标"，其实是旧标车，退一… | A 938 yuan e-bike labelled with the new n… | 电商 | 失败关停 | CN·2025 | 成交价938元｜判退938元＋三倍赔偿2814元｜商品名标"新国标""汽车级锂电"｜合格证… |
 | [J090](../cases/07-judgments/J090-563单全退货只寄回29单买家被判退4.8万再赔5000.md) | 563单全退货只寄回29单，买家被判退4.8万再赔… | A buyer placed 563 orders and returned 29… | 电商 | 失败关停 | CN·2024 | 3个月下单563笔、合计4.9万余元｜仅退回29笔、合计1100多元｜平台实际退款4.8万… |
+| [J136](../cases/07-judgments/J136-8030元直播间买的翡翠手镯都是处理货法院判退货款再赔检测费.md) | 8030元直播间买的两只翡翠手镯都是处理货，法院判… | Two jade bracelets bought for 8,030 yuan … | 电商 | 失败关停 | CN·2026 | 分两次转账共8030元｜两只手镯鉴定分别为石英岩玉和翡翠，均经染色充填处理｜索赔三倍赔偿2… |
 
-## 教育 (26)
+## 教育 (27)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -478,6 +486,7 @@
 | [J049](../cases/07-judgments/J049-科目二都过了才想退3000元学费合同那句不予退费法院认了.md) | 科目二都过了才想退3000元学费，合同那句"不予退… | A student who passed the second driving t… | 教育 | 失败关停 | CN·2025 | 培训费3000元｜已通过科目二考试｜合同约定"已参加科目二考试的，不予退费"｜教练车保险过… |
 | [J050](../cases/07-judgments/J050-驾校倒闭只考过科目一3580元学费法院判退3222元.md) | 驾校倒闭只考过科目一，3580元学费法院判退322… | A driving school closed after one test an… | 教育 | 失败关停 | CN·2025 | 培训费3580元｜仅通过科目一｜科目二、科目三自费请私教｜判退3222元｜酌定已发生费用1… |
 | [J116](../cases/07-judgments/J116-5万多元早教托育没上完门店关了法院判退21415.md) | 5万多元早教托育课没上完门店关了，家长起诉，法院判… | A parent paid 50,920 yuan for early-child… | 教育 | 失败关停 | CN·2026 | 托育服务6个月｜服务费50920元｜首次协商退36219元｜转课后再确认退21415元｜判… |
+| [J139](../cases/07-judgments/J139-8980元清北定制辅导只是转发公共网课法院判退8000.md) | 8980元"清北定制辅导"只是转发公共网课，法院判… | A 8,980 yuan "Tsinghua-Peking custom tuto… | 教育 | 失败关停 | CN·2026 | 支付培训费8980元｜宣传专属助教、清北教研定制、全程陪跑｜实际仅微信群转发公共网课链接和… |
 
 ## 其他 (22)
 
@@ -592,7 +601,7 @@
 | [J060](../cases/07-judgments/J060-借50万当天转1.5万中介费进放款人账户法院认定砍头息本金只算48.5万.md) | 借50万当天转1.5万"中介费"进放款人账户，法院… | A 15000 yuan "agency fee" paid on the loa… | 金融 | 失败关停 | CN·2026 | 借款50万元｜当日转出"中介费"1.5万元｜另转6.05万元｜合法本金认定为48.5万元｜… |
 | [J079](../cases/07-judgments/J079-只转电话不动手催债中转站6人仍被判催收非法债务罪.md) | 只转电话不动手，催债中转站6人仍被判催收非法债务罪 | Six operators of a debt-collection call r… | 金融 | 失败关停 | CN·2026 | 6名被告人｜70余部手机｜3处窝点｜3个月非法获利近40万元｜40多名亲友遭滋扰｜刑期一年… |
 
-## 物流 (10)
+## 物流 (11)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -606,6 +615,7 @@
 | [J115](../cases/07-judgments/J115-1.05万法斗托运被换大巴闷死3倍运费条款无效法院判赔9124.md) | 1.05万法斗托运被换成大巴闷死，3倍运费条款无效… | A 10,500 yuan French bulldog died after a… | 物流 | 失败关停 | CN·2023 | 法斗购入价10500元｜运费688元｜合同约定最高赔3倍运费｜已退运费688元＋两笔137… |
 | [J119](../cases/07-judgments/J119-2900元床头柜退货途中磕坏物流只肯赔500法院判全赔.md) | 2900元床头柜退货途中磕坏，物流只肯赔500，法… | A 2,900 yuan nightstand was dented on its… | 物流 | 失败关停 | CN·2022 | 床边柜购价2900元｜运费、包装、保价合计383元｜物流只愿赔维修费500元｜判赔2900元 |
 | [J122](../cases/07-judgments/J122-9000余元快递未保价丢失600元限赔条款未提示法院判全赔.md) | 9000余元快递未保价丢失，600元限赔条款未提示… | An uninsured parcel worth over 9,000 yuan… | 物流 | 失败关停 | CN·2026 | 2025年7月驿站交寄｜物品价值9000余元｜未购买保价｜运单约定最高赔600元｜法院判快… |
+| [J137](../cases/07-judgments/J137-骑手送餐被撞公司说只是承揽法院认定劳动关系成立.md) | 骑手送餐被撞，公司说只是承揽，法院认定劳动关系成立 | A delivery rider was injured; the court f… | 物流 | 失败关停 | CN·2026 | 2025年3月签配送协议、自备电动车｜2025年5月送餐途中与重型半挂牵引车相撞受伤｜人社… |
 
 ## 游戏 (6)
 
