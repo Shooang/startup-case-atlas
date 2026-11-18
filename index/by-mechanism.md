@@ -2,7 +2,7 @@
 
 > 每个标签是一个可复用的判断点，写选题时按机制找案例。
 
-> 共 569 个案例。按此维度去重后 19 组。
+> 共 579 个案例。按此维度去重后 19 组。
 
 ## 需求错配 (246)
 
@@ -255,7 +255,7 @@
 | [G709](../cases/06-starter-story/G709-第四次创业他给自己定了三条规矩.md) | 第四次创业，他给自己定了三条规矩，其中一条是三个月… | On his fourth startup he set three rules,… | 软件与 SaaS | 结果未定 | SG·2020 | 月收入 $15K（两个产品合计 MRR）｜启动成本 $800｜启动耗时 3 个月开发 + … |
 | [G732](../cases/06-starter-story/G732-他写了半本书才发现没人看书.md) | 他写了半本书，才发现年轻警察根本不看书 | He wrote half a book before learning youn… | 内容媒体 | 结果未定 | US·2018 | 月收入 $3.5K｜启动成本 页面未给金额（自述"成立 LLC 后边做边学"）｜启动耗时 … |
 
-## 合同纠纷 (135)
+## 合同纠纷 (145)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -394,6 +394,16 @@
 | [J148](../cases/07-judgments/J148-直播间1.98万买两块翡翠原石切垮了起诉欺诈被全部驳回.md) | 直播间1.98万买两块翡翠原石切垮了，起诉欺诈被全… | A buyer who lost 19,800 yuan on livestrea… | 电商 | 失败关停 | CN·2026 | 两块翡翠原石19800元｜直播间宣称"缅甸天然A货"｜切割前书面声明风险、买家回复"确认切… |
 | [J149](../cases/07-judgments/J149-1.38万报包过班只过一科机构拿出勤率拒退法院判退7000.md) | 1.38万报"包过班"只过一科，机构拿出勤率不足拒… | A guaranteed-pass course refunded only 7,… | 教育 | 失败关停 | CN·2026 | 培训合同13800元｜培训期两年｜约定出勤率95%以上且参加3科考试未过可全退｜实际参加3… |
 | [J150](../cases/07-judgments/J150-1万多买10个疗程降三高理疗用的只是护肤品法院判退一赔三.md) | 1万多元买10个疗程"降三高"理疗，用的只是普通护… | A therapy sold as lowering blood pressure… | 医疗健康 | 失败关停 | CN·2026 | 消费者孙某某60岁｜10个疗程理疗总价1万余元｜宣传"降三高""治疗糖尿病并发症"｜实际仅… |
+| [J151](../cases/07-judgments/J151-代驾送车撞了三辆车法院判平台赔停运损失而不是司机自己扛.md) | 代驾送车撞了三辆车，法院判平台赔停运损失而不是司机… | A designated-driver platform was held lia… | 本地服务 | 失败关停 | CN·2025 | 2024年9月18日送修｜2024年9月21日19时代驾撞车致三车损坏｜交警认定代驾司机全… |
+| [J152](../cases/07-judgments/J152-春节订两栋民宿5万定金取消后只退1万法院按20%上限重算.md) | 春节订两栋民宿付了5万定金，取消后只退1万，法院按… | A company forfeited only part of a 50,000… | 本地服务 | 失败关停 | CN·2025 | 租期5天、租金2.2万元/天、总价11万元｜先行支付定金5万元｜法定定金上限为主合同标的额… |
+| [J153](../cases/07-judgments/J153-修外屏却把内屏也换了没说一声手机维修店被判按官方价赔.md) | 修外屏却把内屏也换了没说一声，手机维修店被判按官方… | A phone repair shop replaced an inner scr… | 本地服务 | 失败关停 | CN·2025 | 维修项目为外屏及后盖、收费500元｜维修店称另换了内屏、对应费用1000元未告知｜消费者主… |
+| [J154](../cases/07-judgments/J154-七天不点确认就自动代签解约协议法院不认这份电子签名.md) | 七天不点确认就自动代签解约协议，法院不认这份电子签名 | A rental agency's automatic e-signature o… | 本地服务 | 失败关停 | CN·2025 | 一年期北京市住房租赁合同｜室内发生偷盗、网关设备被关闭｜平台称七天不点确认即自动默认签约｜… |
+| [J155](../cases/07-judgments/J155-公寓两次被陌生人敲门女租客提前搬走法院判物业退剩余押金.md) | 公寓两次被陌生人敲门，女租客提前搬走，法院判物业退… | A serviced-apartment operator was ordered… | 本地服务 | 失败关停 | CN·2025 | 半年租期2024年8月29日至2025年2月28日｜2024年11月底醉酒人员敲门十余分钟… |
+| [J156](../cases/07-judgments/J156-直播间买7.2万元盲盒法院只让买家付1.2万元另一款按普通商品退.md) | 直播间买7.2万元盲盒，法院只让买家付1.2万元，… | A court split a 72,000 yuan blind-box pur… | 电商 | 失败关停 | CN·2024 | 球星卡盲盒800元/个，7次下单共1.2万元｜球鞋篮球组合盲盒9次下单共6万元｜合计支付7… |
+| [J157](../cases/07-judgments/J157-店长连续工作超8小时闭眼3分钟被开除法院判公司赔49572.24元.md) | 店长连续工作超8小时闭眼3分钟被开除，法院判公司赔… | A store manager fired for closing his eye… | 零售 | 失败关停 | CN·2025 | 2024年9月17日20时许闭眼休息约3分钟｜当日已连续工作超8小时｜2024年8月6日店… |
+| [J158](../cases/07-judgments/J158-网购减肥食品含西布曲明法院判商家十倍赔偿2万余元.md) | 网购减肥食品含西布曲明，法院判商家十倍赔偿2万余元 | An online seller of slimming food contain… | 餐饮 | 失败关停 | CN·2026 | 购买减肥食品支付2000余元｜标示生产企业十余年前已被吊销营业执照｜鉴定检出大量西布曲明｜… |
+| [J159](../cases/07-judgments/J159-去银行存定期被推荐成年金险法院撤销合同判全额退保费.md) | 去银行存定期被推荐成年金险，法院撤销合同判全额退保费 | A bank customer who thought she was openi… | 金融 | 失败关停 | CN·2026 | 原告到银行办理储蓄存款业务｜经推介购买长期人身保险产品｜对保险属性、缴费期限、退保规则、收… |
+| [J160](../cases/07-judgments/J160-11岁孩子研学玩高速滑梯摔成九级伤残法院判景区50%机构30%旅行社20%.md) | 11岁孩子研学玩高速滑梯摔成九级伤残，法院判景区5… | A court split liability for a child injur… | 教育 | 失败关停 | CN·2026 | 2025年8月11周岁小王参加研学｜高速滑梯项目致小腿骨折、住院6天｜司法鉴定九级伤残｜索… |
 
 ## 成本结构 (120)
 
@@ -645,7 +655,7 @@
 | [G733](../cases/06-starter-story/G733-每天两小时他写了八年.md) | 每天两小时，他写了八年才做到两千五 | Eight years of two-hour days turned how-t… | 内容媒体 | 结果未定 | IN·2010 | 月收入 $2.8K（页面字段）／正文自述年入 $30,000｜启动成本 域名＋自托管（自述… |
 | [G735](../cases/06-starter-story/G735-拳击手写了三年没人看.md) | 拳击手写了三年没人看，直到他只写一件事 | A boxer wrote for three years to no audie… | 内容媒体 | 成功在营 | US·2013 | 月收入 $25K｜启动成本 页面未披露｜启动耗时 页面未披露（2013 年起）｜团队人数 … |
 
-## 现金流断裂 (111)
+## 现金流断裂 (112)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -760,6 +770,7 @@
 | [J083](../cases/07-judgments/J083-提前退租房东点头押金照样扣1300法院只判退500.md) | 提前退租房东点头，押金照样扣1300，法院只判退5… | A tenant left early with the landlord's c… | 本地服务 | 失败关停 | CN·2025 | 月租金1800元｜押金1800元｜约定违约金一个月租金1800元｜法院酌定违约金1300元… |
 | [J084](../cases/07-judgments/J084-床垫破了个口子就退租4700押金全被没收二审维持.md) | 床垫破了个口子就退租，4700押金全被没收，二审维持 | A torn mattress led a tenant to cancel; t… | 本地服务 | 失败关停 | CN·2025 | 月租金4700元｜押金4700元｜首期租金14100元｜中介费2350元｜2024-05-… |
 | [J140](../cases/07-judgments/J140-交4159元住三天被真房东赶走二房东跑路法院判全退.md) | 交4159元住三天就被真房东赶走，二房东跑路法院判… | A subtenant paid 4,159 yuan and was evict… | 本地服务 | 失败关停 | CN·2026 | 月租1000元、押一付三｜签约当天转账4159元（三个月租金、三个月物业费和押金）｜入住第… |
+| [J152](../cases/07-judgments/J152-春节订两栋民宿5万定金取消后只退1万法院按20%上限重算.md) | 春节订两栋民宿付了5万定金，取消后只退1万，法院按… | A company forfeited only part of a 50,000… | 本地服务 | 失败关停 | CN·2025 | 租期5天、租金2.2万元/天、总价11万元｜先行支付定金5万元｜法定定金上限为主合同标的额… |
 
 ## 流量依赖 (108)
 
@@ -874,6 +885,97 @@
 | [G735](../cases/06-starter-story/G735-拳击手写了三年没人看.md) | 拳击手写了三年没人看，直到他只写一件事 | A boxer wrote for three years to no audie… | 内容媒体 | 成功在营 | US·2013 | 月收入 $25K｜启动成本 页面未披露｜启动耗时 页面未披露（2013 年起）｜团队人数 … |
 | [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
 
+## 平台风险 (86)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G102](../cases/02-founder-postmortems/G102-停运的一封感谢信.md) | 邮政局长30分钟终结了这门生意，转型两年后他们还是… | Outbox raised $5 million to digitize mail… | 物流 | 失败关停 | US·2014 | 融资500万美元｜付费用户2000多人｜等候名单25000人｜退订超100万个寄件方｜扫描… |
+| [G110](../cases/02-founder-postmortems/G110-一家拿过风投的公司怎么写复盘.md) | 苹果谷歌都在推、拿了近200万美元，这家社交App… | Sonar raised nearly $2 million and was fe… | 软件与 SaaS | 失败关停 | US·2013 | 融资近200万美元｜苹果和谷歌在100多个国家推荐｜TechCrunch Disrupt亚… |
+| [G112](../cases/02-founder-postmortems/G112-按自己的规则玩.md) | 跟Foursquare打了三年签到大战，赢家却是I… | Gowalla fought Foursquare for three years… | 软件与 SaaS | 失败关停 | US·2013 | PackRat上线8个月后推虚拟货币、单月流水20万美元（8人团队）｜见18家风投机构后融… |
+| [G312](../cases/03-failory/G312-五百个充气沙发卖得越多亏得越多.md) | 五百个充气沙发，卖得越多亏得越多 | Sold 500 inflatable sofas on Amazon and l… | 电商 | 失败关停 | US·2020 | 亏损1.6万美元｜500件库存｜库存成本1万美元｜进口服务2,200美元｜售价50美元（竞… |
+| [G328](../cases/03-failory/G328-四年融一百一十万零收入.md) | 四年融到一百一十万美元，做出一个好产品，零收入 | Four years and 1.1m raised for a product … | 硬件制造 | 失败关停 | US·2016 | 四年融资约110万美元｜零收入｜Kickstarter卖出5万美元设备｜2019年股权众筹… |
+| [G333](../cases/03-failory/G333-他想给每本书加一层社交.md) | 他想给每本书加一层社交，亚马逊锁着门 | Adding a social layer to every book, bloc… | 内容媒体 | 失败关停 | NL·2009 | 2009年作为毕业设计启动｜3个创始人，最多扩到7人｜拿到合计13万欧元补贴｜从开始到公开… |
+| [G336](../cases/03-failory/G336-每月五十个注册零个活跃.md) | 连续四个月每月五十个注册，一个活跃用户都没留下 | Fifty sign-ups a month for four months an… | 软件与 SaaS | 失败关停 | IN·2018 | 2018年12月辞职｜投入约5000美元｜一分钱没赚｜连续4个月每月约50个注册｜原有12… |
+| [G346](../cases/03-failory/G346-为了让投资人看到五百万营收他改了报表.md) | 为了让投资人看到五百万营收，他把报表改了 | He altered the books to show investors 5m… | 内容媒体 | 失败关停 | US·2023 | 广告流量第1天付款｜第30天给客户开票｜第120到150天回款｜投资人门槛举例"500万美… |
+| [G389](../cases/03-failory/G389-十六岁做到六位数营收一封律师函让它停摆.md) | 十六岁做到六位数营收，一封律师函让它停摆 | A 16-year-old hit six figures selling MP3… | 电商 | 失败关停 | AU·2008 | 起步资金1000美元｜时薪6.50美元｜零售价55美元/件｜每单给下线15美元｜每件自留4… |
+| [G390](../cases/03-failory/G390-六百多个用户一场飓风把学校客户全吹走了.md) | 六百多个用户，一场飓风把学校客户全吹走了 | Six hundred users lost when a hurricane w… | 教育 | 失败关停 | unknown·2018 | 用户600+｜开发5个月｜项目总计6-7个月｜飓风后约3个月无电｜Imagine Cup … |
+| [G392](../cases/03-failory/G392-关键词排到谷歌第一接口一关全归零.md) | 关键词排到谷歌第一，接口一关全归零 | Ranked first on Google, then the Instagra… | 内容媒体 | 失败关停 | ES·2015 | 2015年5月启动｜2个月做出MVP｜开发支出约2000美元｜SEO约100美元/月×6个… |
+| [G401](../cases/03-failory/G401-技术做了一年数据源被人关掉.md) | 技术做了一年，数据源被人关掉 | A year of technology erased when Facebook… | 软件与 SaaS | 失败关停 | US·2013 | 融资7万美元（Techstars 与 RightSide Capital）｜2位创始人｜约… |
+| [G405](../cases/03-failory/G405-产品长在别人的接口上.md) | 产品长在别人的接口上，客户却觉得那家平台早晚会自己做 | A 2 million dollar product built on Sales… | 软件与 SaaS | 失败关停 | SE·2010 | 融资200万美元｜做了4年｜前一家公司180人｜出货覆盖全球12%以上手机｜前公司被1.5… |
+| [G422](../cases/03-failory/G422-月入八万美元却没留下一个用户邮箱.md) | 月入八万美元，却没留下一个用户邮箱 | 80,000 dollars a month with no email list… | 游戏 | 失败关停 | unknown·2018 | 2007年创办｜第一年末月收入6万–8万美元｜主打产品Metropolis（城市建造模拟）… |
+| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
+| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
+| [G211](../cases/04-indie-hacker/G211-习惯追踪App六个月月入2.1万.md) | 一句"非洲的孩子正在死去"，做出了月入2.1万美元… | A habit tracker reached $21,000 a month a… | 软件与 SaaS | 成功在营 | VN·2022 | 3人起步｜最初定价只2.99美元终身｜改版后39.99美元终身/29.99美元年付/4.9… |
+| [G217](../cases/04-indie-hacker/G217-Notion变客服小部件月入5000.md) | 用 Notion 页面做客服知识库，月入5000美元 | A customer support widget built on Notion… | 软件与 SaaS | 成功在营 | unknown·2022 | 目标月入3000美元、实际5000美元｜推特300粉丝起号、一夜涨100粉｜预定目标10单… |
+| [G218](../cases/04-indie-hacker/G218-499欧元起步的数字规划器.md) | 花499欧元买台iPad，她做出月入4000美元的… | A digital planner built on a 499-euro iPa… | 内容媒体 | 成功在营 | unknown·2023 | 起步投入499欧元｜首版540页、13421个超链接｜现版1511页、53726个超链接｜… |
+| [G225](../cases/04-indie-hacker/G225-十天五十个用户.md) | 十天五十个用户：一个 Notion 同步插件 | A Notion sync plugin got 50 users in 10 d… | 软件与 SaaS | 成功在营 | unknown·2021 | 2周做出MVP｜10天50个用户｜免费档限3个工作空间、3个数据库｜2023年5月66k安… |
+| [G228](../cases/04-indie-hacker/G228-三个失败的插件.md) | 三个失败的 Shopify 插件之后，25岁做到月… | After three failed Shopify apps, he reach… | 软件与 SaaS | 成功在营 | unknown·2017 | 前3个应用失败｜第1个曾做到月MRR 1000美元｜群组收到100多条评论｜10-12人成… |
+| [G231](../cases/04-indie-hacker/G231-Telegram机器人卖32万美金.md) | 一个反垃圾Telegram机器人，卖了32万美金 | An anti-spam Telegram bot with 20 million… | 软件与 SaaS | 出售退出 | RU·2021 | 用户6个月从1千万涨到2千万｜拦截99.99%垃圾用户｜2021年6月2日以32万美金被收… |
+| [G235](../cases/04-indie-hacker/G235-3人博客卖了1亿美金.md) | 3个人的WordPress博客，2年卖了1亿美金 | A three-person WordPress blog sold for $1… | 内容媒体 | 出售退出 | US·2022 | 2013年5月上线｜8个月后Alexa排名376、月访问超1亿、月收入几十万美元｜流量60… |
+| [G250](../cases/04-indie-hacker/G250-两年从0到月入4.5万美元中间还被迫卖掉主力产品.md) | 两年从0到月入4.5万美元，中间还被迫卖掉主力产品 | He reached $45,000 a month, then was forc… | 软件与 SaaS | 成功在营 | VN·2023 | 失业日2021年9月20日｜上一份薪水约9000美元/月｜DevUtils定价9美元一次性… |
+| [G261](../cases/04-indie-hacker/G261-白用三年的Gmail插件.md) | 白用三年的Gmail插件，第四年才开始收钱 | A Gmail CRM Extension Stayed Free for Thr… | 软件与 SaaS | 成功在营 | US·2021 | 年收入1000万美元｜十年累计销售额4000万美元｜前3年完全免费｜只雇1到2人｜开始收费… |
+| [G266](../cases/04-indie-hacker/G266-把发货通知做成生意.md) | 把发货通知做成Shopify应用，月入2万美元 | A Shopify Post-Purchase App Reached $20,0… | 电商 | 成功在营 | unknown·2022 | 月收入2万美元｜1500多个活跃安装｜250万欧元种子轮｜声称帮商家提升ROI 10到20… |
+| [G277](../cases/04-indie-hacker/G277-SEO佣金站掉到1.5万美元.md) | 月入 4 万美元的联盟站，一次算法更新后掉到 1.… | An Affiliate Site Fell From $40,000 to $1… | 内容媒体 | 结果未定 | US·2022 | 2 年做到月访问约 8 万（几乎全来自 SEO）｜过去 6 个月月均收入约 4 万美元，几… |
+| [G278](../cases/04-indie-hacker/G278-在Stripe上收百分之一.md) | 在 Stripe 上收 1% 手续费，做到年交易额… | A Stripe App Charging 1% Handled $70 Mill… | 金融 | 成功在营 | US·2022 | 2015 年 1 月上线｜年交易额超 7000 万美元｜每笔消费收 1% 服务费｜开发到上… |
+| [G294](../cases/04-indie-hacker/G294-一个人卖Notion模板.md) | 一个人卖 Notion 模板，月入 3 万美元 | One Person Sold Notion Templates to $30,0… | 内容媒体 | 成功在营 | unknown·2024 | 月收入3万美元（周刊标题口径）｜过去几年累计收入超过30万美元（正文口径）｜12万多人用过… |
+| [G436](../cases/04-indie-hacker/G436-半年融了十三亿美元.md) | 半年融了十三亿美元，钱没流到多数创作者手里 | Creator Economy Raised $1.33 Billion in H… | 内容媒体 | 结果未定 | unknown·2021 | 2021 年上半年 13.3 亿美元｜2016-2020 五年合计 11.7 亿美元｜创作… |
+| [G438](../cases/04-indie-hacker/G438-一个周末写完的贴纸工具.md) | 一个周末写完的贴纸工具，两周涨到一百万下载 | A Weekend Sticker App Hit One Million Dow… | 软件与 SaaS | 成功在营 | unknown·2021 | 2018 年 11 月的一个周五晚起念｜周日做出原型｜周一上 Product Hunt｜两… |
+| [G439](../cases/04-indie-hacker/G439-VS Code插件能赚钱吗.md) | VS Code 插件能赚钱吗，98% 的人回答了不 | 98% of Developers Have Never Paid for a V… | 软件与 SaaS | 失败关停 | unknown·2021 | 98% 的回答是 No｜2 个提问（是否用过付费插件、是否知道有名的付费插件）｜1 个被点… |
+| [G441](../cases/04-indie-hacker/G441-卖掉第一家公司后只做够小的产品.md) | 卖掉第一家公司后，他只做"够小"的产品 | After Selling His First Startup, He Build… | 软件与 SaaS | 出售退出 | unknown·2021 | 第一家创业公司做了 2 年｜1 次提早出售｜1 个新产品 Potion｜1 个平台押注（N… |
+| [G446](../cases/04-indie-hacker/G446-谷歌关掉一个服务他接住35万人.md) | 谷歌关掉一个服务，他接住了 35 万人 | After Google Killed Its Shortener, His Ex… | 软件与 SaaS | 结果未定 | unknown·2021 | 扩展超 35 万活跃用户｜谷歌 2019 年 3 月关停自家短链服务｜当时最流行的同类扩展… |
+| [G452](../cases/04-indie-hacker/G452-把Instagram的工具换成TikTok的.md) | 把 Instagram 的工具换成 TikTok … | He Copied an Instagram Tool for TikTok an… | 软件与 SaaS | 出售退出 | unknown·2022 | 4 步方法｜Data Fetcher 从 2020 年 12 月每月 280 美元到 20… |
+| [G457](../cases/04-indie-hacker/G457-一个Notion模板两天卖出一千美元.md) | 一个Notion模板，两天卖出一千美元 | A Notion Template Earned $1,000 in Two Da… | 软件与 SaaS | 结果未定 | unknown·2022 | 发布2天收入1000美元｜产品形态只是一个Notion模板｜清除过时任务不到2分钟 |
+| [G463](../cases/04-indie-hacker/G463-浏览三千个差评选出的WhatsApp插件.md) | 浏览三千个差评，选出的WhatsApp插件月入2.… | They Read 3,000 Bad Reviews and Built a W… | 软件与 SaaS | 成功在营 | IN·2019 | 月收入超过2.9万美元｜被50多个国家的2万商家使用，其中1700多个付费客户｜上线第二天… |
+| [G485](../cases/04-indie-hacker/G485-五次尝试才对的项目.md) | 三年五次尝试，第五个项目IACrea赚到40万欧元 | Five Projects in Three Years, the Fifth R… | 软件与 SaaS | 成功在营 | unknown·2024 | IACrea总收入40万欧元｜交易提醒SaaS卖出0单｜AI照片工具3个月赚约500美元后… |
+| [G609](../cases/05-china-interviews/G609-三个月烧200万美金中国第一被下架.md) | 三个月烧完200万美金登顶中国第一，下一秒被下架 | Burned 2M USD in three months to rank fir… | 软件与 SaaS | 转型存活 | unknown·2025 | 首轮融资400万美金（估值1800万美金）｜2023年6月-9月3个月烧了200万美金投流… |
+| [G630](../cases/05-china-interviews/G630-顺德跨境家居卖家营收腰斩.md) | 四年从3000万做到破亿，一年时间营收腰斩到500… | Cross-border furniture seller grew to 100… | 电商 | 结果未定 | CN·2021 | 2022年营收3000万｜2023年7000万｜2024年破亿｜2025年回落至约5000… |
+| [G645](../cases/05-china-interviews/G645-电子烟代工厂500万库存变废品.md) | 电子烟网售禁令一出，深圳代工厂500万的货一夜变废品 | An e-cigarette factory's 5M RMB inventory… | 硬件制造 | 失败关停 | CN·2019 | 最大客户拒付200万库存的货款｜仓库压着500万垫款生产的货｜员工从80人裁到10人｜股权… |
+| [G647](../cases/05-china-interviews/G647-网络电影投融资亏上千万.md) | 做网络电影投融资四年亏上千万，2019年全年只接到… | Four years financing web films lost 10M R… | 内容媒体 | 失败关停 | unknown·2020 | 创业四年累计亏损上千万（当事人估算）｜员工最多30多人、遣散时只剩6人｜为救公司向银行贷款… |
+| [G648](../cases/05-china-interviews/G648-趣口才借款1200万停运.md) | 双减切断融资，他借1200万硬撑四个月，最后停运道歉 | After the tutoring crackdown cut funding,… | 教育 | 失败关停 | unknown·2021 | 与合伙人以个人名义担保借款1200万自救｜背上数百万个人债务｜2021年8月27日宣布停止… |
+| [G668](../cases/05-china-interviews/G668-一份英文文件让他背上7000万美金.md) | 上市前一晚签的一份英文文件，让他背上7000万美元 | One English document signed the night bef… | 软件与 SaaS | 失败关停 | CN·2012 | 2020年纳斯达克上市、两年后退市｜产品注册用户4000万、日活约200万｜持股约40%｜… |
+| [G677](../cases/05-china-interviews/G677-70万开店品牌25万想收购.md) | 70万开奶茶店，品牌想25万收购 | Spent 700K RMB on a tea shop, the brand o… | 餐饮 | 失败关停 | unknown·2022 | 总投资70万｜加盟费49800元｜设备和首批物料不到20万｜月流水16万实收13万｜5个员… |
+| [G683](../cases/05-china-interviews/G683-社区团购卖酒半年亏20万.md) | 社区团购卖酒，半年亏20万 | Group-buying liquor sales lost 200K RMB i… | 电商 | 失败关停 | unknown·2020 | 半年亏损20多万｜团长返佣20%｜微信发上万元红包｜头一个月盈利｜第二个月竞争加剧｜酱酒厂… |
+| [G684](../cases/05-china-interviews/G684-100万美元订单取消之后.md) | 100万美元订单取消之后 | A 1M USD order was cancelled; he sold 30K… | 电商 | 转型存活 | CN·2020 | 取消订单近100万美元｜3万多件镂空蕾丝上衣｜几十万美元胚布｜线上一周卖3万美元｜同行被取… |
+| [G686](../cases/05-china-interviews/G686-曲靖奶茶半年亏50万.md) | 冲着"霸王茶姬"去加盟，他在曲靖开店半年，背上30… | Signed a 130K RMB tea franchise in Qujing… | 餐饮 | 失败关停 | CN·2024 | 加盟费13万｜设备费10万｜贷款30多万｜总投入50多万｜负债30多万｜同品牌几十家店倒闭… |
+| [G688](../cases/05-china-interviews/G688-广州25平米牛杂咖啡关店.md) | 25平米小店日流水从2万跌到3000，他在还盈利时… | A 25-square-meter shop fell from 20K to 3… | 餐饮 | 失败关停 | CN·2021 | 25平米｜转让费12万｜月租14500元涨到18500元｜巅峰日营业额近2万、单日排队超1… |
+| [G691](../cases/05-china-interviews/G691-烘焙加盟10万块买了个文字游戏.md) | 花10万加盟烘焙店，品牌在1.5公里外开了家更便宜… | Paid 100K RMB for a bakery franchise, the… | 餐饮 | 失败关停 | CN·2024 | 加盟费9万｜保证金1万｜一次性付10万｜40平米｜月租4000元｜合同3年｜直营店开在1.… |
+| [G693](../cases/05-china-interviews/G693-县城剧本杀19万开店亏30万.md) | 县城剧本杀店，19万开店、3万月固定支出，被代运营… | A county-town escape room cost 190K RMB t… | 本地服务 | 失败关停 | CN·2023 | 150平米｜5间包房｜一次性投入19万｜每月固定支出3万｜代运营月费5000元（月流水5万… |
+| [G708](../cases/06-starter-story/G708-他的产品在别人的应用商店里审核等了三个月.md) | 他的产品在别人的应用商店里，光审核就等了三个月 | His Airtable plugin waited three months f… | 软件与 SaaS | 结果未定 | UK·2020 | 月收入 $6.5K（访谈时 190 个付费客户；页面头部标注 $23K）｜启动成本 $10… |
+| [G710](../cases/06-starter-story/G710-他把上一段失败变成了这一段的接口.md) | 两次创业失败后，他把上一段的失败变成了这一段的接口 | A Telegram flight bot reached 1 million u… | 软件与 SaaS | 结果未定 | UA·2017 | 月收入 $7K（访谈时；页面头部标注 $8K）｜启动成本 $0｜启动耗时 1 个月｜团队 … |
+| [G711](../cases/06-starter-story/G711-谷歌关掉一个服务他顺手接住了流量.md) | 谷歌关掉一个服务，他顺手接住了别人的流量 | When Google shut its URL shortener, he ca… | 软件与 SaaS | 结果未定 | US·2019 | 月收入 $2.6K（访谈时；页面头部标注 $4.5K）｜启动成本 $50｜启动耗时 几天做… |
+| [G725](../cases/06-starter-story/G725-被裁当天下午他开了个Substack.md) | 被裁员的当天下午，他给自己开了个 Substack | Hours after being laid off, he launched a… | 内容媒体 | 成功在营 | US·2020 | 月收入 $18,400｜启动成本 一顿饭（换一个 logo）｜启动耗时 7 个月追平原薪水… |
+| [G729](../cases/06-starter-story/G729-八个月才一千次播放.md) | 八个月才一千次播放，他每天五点起来拍 | Eight months in he had 1,000 views; three… | 内容媒体 | 结果未定 | US·2015 | 月收入 $6K（页面字段）／正文自述约 $7,000｜启动成本 一部 iPhone（衣服本… |
+| [G731](../cases/06-starter-story/G731-他给陌生博主改了三篇文章.md) | 他给陌生博主改了三篇文章，然后等了八个月 | He edited three posts for free and waited… | 本地服务 | 结果未定 | US·2016 | 月收入 $2,000｜启动成本 一个域名＋共享主机（自述"几乎没有前期成本"）｜启动耗时 … |
+| [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
+| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
+| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
+| [J019](../cases/07-judgments/J019-外卖店挂彭厨招牌判赔16万出借执照的餐馆连带.md) | 外卖店挂"彭厨"招牌，判赔16万连出借执照的餐馆一… | An online-only store borrowed a famous br… | 餐饮 | 失败关停 | CN·2023 | 判赔经济损失16万余元｜某菜馆承担连带责任｜原告索赔100万元｜"彭厨"全国门店五百余家、… |
+| [J079](../cases/07-judgments/J079-只转电话不动手催债中转站6人仍被判催收非法债务罪.md) | 只转电话不动手，催债中转站6人仍被判催收非法债务罪 | Six operators of a debt-collection call r… | 金融 | 失败关停 | CN·2026 | 6名被告人｜70余部手机｜3处窝点｜3个月非法获利近40万元｜40多名亲友遭滋扰｜刑期一年… |
+| [J090](../cases/07-judgments/J090-563单全退货只寄回29单买家被判退4.8万再赔5000.md) | 563单全退货只寄回29单，买家被判退4.8万再赔… | A buyer placed 563 orders and returned 29… | 电商 | 失败关停 | CN·2024 | 3个月下单563笔、合计4.9万余元｜仅退回29笔、合计1100多元｜平台实际退款4.8万… |
+| [J098](../cases/07-judgments/J098-看完三套办公室绕开中介签合同公司被判付2.7万居间费.md) | 看完三套办公室绕开中介签合同，公司被判付2.7万居… | A company bypassed its broker after viewi… | 本地服务 | 失败关停 | CN·2021 | 带看2502、2503、2505三套办公室｜未签书面居间合同｜判付居间费27000余元｜最… |
+| [J099](../cases/07-judgments/J099-看房确认书签完租客用关联公司签约法院判赔7万余元违约金.md) | 看房确认书签完，租客用关联公司签约，法院判赔7万余… | A tenant used an affiliate to sign the le… | 本地服务 | 失败关停 | CN·2024 | 房屋面积361.5平方米｜月租41572.5元｜看房确认书约定一个月租金作违约金｜判违约金… |
+| [J100](../cases/07-judgments/J100-8790元翡翠项链寄丢没保价只赔3000法院判快递赔6153.md) | 8790元翡翠项链寄丢，没保价只赔3000？法院判… | An 8,790 yuan jade necklace was lost in t… | 物流 | 失败关停 | CN·2025 | 翡翠项链价值8790元｜未保价｜快递公司只愿赔3000元｜判赔6153元｜消费者自担30%… |
+| [J115](../cases/07-judgments/J115-1.05万法斗托运被换大巴闷死3倍运费条款无效法院判赔9124.md) | 1.05万法斗托运被换成大巴闷死，3倍运费条款无效… | A 10,500 yuan French bulldog died after a… | 物流 | 失败关停 | CN·2023 | 法斗购入价10500元｜运费688元｜合同约定最高赔3倍运费｜已退运费688元＋两笔137… |
+| [J119](../cases/07-judgments/J119-2900元床头柜退货途中磕坏物流只肯赔500法院判全赔.md) | 2900元床头柜退货途中磕坏，物流只肯赔500，法… | A 2,900 yuan nightstand was dented on its… | 物流 | 失败关停 | CN·2022 | 床边柜购价2900元｜运费、包装、保价合计383元｜物流只愿赔维修费500元｜判赔2900元 |
+| [J122](../cases/07-judgments/J122-9000余元快递未保价丢失600元限赔条款未提示法院判全赔.md) | 9000余元快递未保价丢失，600元限赔条款未提示… | An uninsured parcel worth over 9,000 yuan… | 物流 | 失败关停 | CN·2026 | 2025年7月驿站交寄｜物品价值9000余元｜未购买保价｜运单约定最高赔600元｜法院判快… |
+| [J126](../cases/07-judgments/J126-1360元音乐节票次日退票先让再下单又收30%法院判全退.md) | 1360元音乐节票次日退票，先让再下单又收30%，… | A music festival buyer won a full 1,360 y… | 内容媒体 | 失败关停 | CN·2024 | 2张音乐节预售票共1360元｜2023年2月10日购票、次日申请退票｜演出日期4月30日｜… |
+| [J127](../cases/07-judgments/J127-3503元国庆酒店订成幽灵房平台不赔旅行社按一倍房费赔.md) | 3503元国庆酒店订成"幽灵房"，平台不赔，旅行社… | A nonexistent hotel room cost 3,503 yuan;… | 本地服务 | 失败关停 | CN·2025 | 2023年9月22日订国庆家庭房3晚3503.22元｜入住前3天被告知房型不存在｜10月4… |
+| [J131](../cases/07-judgments/J131-代运营商帮商户刷单被扣5万保证金起诉要回被驳回.md) | 代运营商帮商户刷单被扣5万保证金，起诉要回被驳回 | An agency that faked group-buy sales lost… | 本地服务 | 失败关停 | CN·2025 | 2021年2月缴保证金5万元｜组织虚假团购、刷单炒信｜市场监管部门罚款10万元｜平台扣除全… |
+| [J132](../cases/07-judgments/J132-17岁少女打赏47万平台解限后又充45万法院判退24万.md) | 17岁少女打赏47万，平台解限后又充45万，法院判… | A 17-year-old tipped 470,000 yuan; the pl… | 内容媒体 | 失败关停 | CN·2026 | 一年左右累计充值打赏47万余元｜平台限制权限后经电话核验解封｜解封后不到8个月又打赏45万… |
+| [J133](../cases/07-judgments/J133-员工离职删800条视频126万粉丝掉到不足百万法院判账号归公司.md) | 员工离职删掉800条视频，126万粉丝掉到不足百万… | An employee deleted 800 videos after leav… | 内容媒体 | 失败关停 | CN·2026 | 账号粉丝126万｜发布800余条短视频｜公司累计充值几十万元推广｜账号内剩余虚拟币1万余元… |
+| [J135](../cases/07-judgments/J135-舞蹈主播拒跳擦边舞停播MCN索赔30万法院只判返还7万签约金.md) | 舞蹈主播拒跳擦边舞停播，MCN索赔30万，法院只判… | A dancer refused to perform suggestive co… | 内容媒体 | 失败关停 | CN·2026 | 2022年7月签三年合作协议｜机构支付签约金7万元｜约定每月直播不低于25天、每日5小时｜… |
+| [J136](../cases/07-judgments/J136-8030元直播间买的翡翠手镯都是处理货法院判退货款再赔检测费.md) | 8030元直播间买的两只翡翠手镯都是处理货，法院判… | Two jade bracelets bought for 8,030 yuan … | 电商 | 失败关停 | CN·2026 | 分两次转账共8030元｜两只手镯鉴定分别为石英岩玉和翡翠，均经染色充填处理｜索赔三倍赔偿2… |
+| [J137](../cases/07-judgments/J137-骑手送餐被撞公司说只是承揽法院认定劳动关系成立.md) | 骑手送餐被撞，公司说只是承揽，法院认定劳动关系成立 | A delivery rider was injured; the court f… | 物流 | 失败关停 | CN·2026 | 2025年3月签配送协议、自备电动车｜2025年5月送餐途中与重型半挂牵引车相撞受伤｜人社… |
+| [J138](../cases/07-judgments/J138-大学生发避雷视频被美甲店索赔5万法院驳回商家全部诉请.md) | 大学生发避雷视频被美甲店索赔5万，法院驳回商家全部… | A nail salon sued a student for 50,000 yu… | 本地服务 | 失败关停 | CN·2026 | 美甲消费后因款式颜色与参考图差距大要求重做｜店家已重新提供服务｜视频获40个点赞、8个收藏… |
+| [J141](../cases/07-judgments/J141-视频会员连续包年到期只发不弹窗站内信法院判平台赔利息.md) | 视频会员"连续包年"到期前只发了条不弹窗的站内信，… | A video platform auto-renewed a membershi… | 内容媒体 | 失败关停 | CN·2026 | 2021年8月23日开通"连续包年"｜2022年8月10日站内信未设弹窗、同日短信发送失败… |
+| [J142](../cases/07-judgments/J142-提前14天订国庆酒店两小时后退订1281元法院判退1000.md) | 提前14天订国庆酒店，两小时后退订，1281元房费… | A hotel's 30-minute no-cancel clause was … | 本地服务 | 失败关停 | CN·2026 | 提前14日预订"十一"三天两晚客房｜房费1281元｜订单首页标注"预订成功30分钟后不可取… |
+| [J143](../cases/07-judgments/J143-直播间囤1.1万元酒店套餐没点预约却被自动预约法院判全退.md) | 直播间囤1.1万元酒店套餐，没点预约却被"自动预约… | A hotel package was auto-booked without t… | 本地服务 | 失败关停 | CN·2026 | 2025年12月下单10998.98元长租住宿套餐｜订单页公示"未预约可全额退款、过期自动… |
+| [J144](../cases/07-judgments/J144-退货后商家拖着1566元不退法院判平台承担连带责任.md) | 退货后商家拖着1566元不退，法院判平台承担连带责任 | A platform that kept only a minimal depos… | 电商 | 失败关停 | CN·2025 | 2025年1月12日下单洗衣柜1566元｜2月13日申请退货、商家签收却不退款｜商户累计营… |
+| [J145](../cases/07-judgments/J145-直播间拿白酒新国标对比同行主播临场发挥赔了30万.md) | 直播间拿"白酒新国标"对比同行，主播一句临场发挥赔… | A livestream host's misleading comparison… | 餐饮 | 失败关停 | CN·2026 | 某选直播间粉丝近3000万｜2024年7月直播推销他牌白酒时发表对比言论｜重庆市第一中级人… |
+| [J151](../cases/07-judgments/J151-代驾送车撞了三辆车法院判平台赔停运损失而不是司机自己扛.md) | 代驾送车撞了三辆车，法院判平台赔停运损失而不是司机… | A designated-driver platform was held lia… | 本地服务 | 失败关停 | CN·2025 | 2024年9月18日送修｜2024年9月21日19时代驾撞车致三车损坏｜交警认定代驾司机全… |
+| [J154](../cases/07-judgments/J154-七天不点确认就自动代签解约协议法院不认这份电子签名.md) | 七天不点确认就自动代签解约协议，法院不认这份电子签名 | A rental agency's automatic e-signature o… | 本地服务 | 失败关停 | CN·2025 | 一年期北京市住房租赁合同｜室内发生偷盗、网关设备被关闭｜平台称七天不点确认即自动默认签约｜… |
+| [J155](../cases/07-judgments/J155-公寓两次被陌生人敲门女租客提前搬走法院判物业退剩余押金.md) | 公寓两次被陌生人敲门，女租客提前搬走，法院判物业退… | A serviced-apartment operator was ordered… | 本地服务 | 失败关停 | CN·2025 | 半年租期2024年8月29日至2025年2月28日｜2024年11月底醉酒人员敲门十余分钟… |
+
 ## 复购留存 (84)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -963,93 +1065,54 @@
 | [G717](../cases/06-starter-story/G717-三个大学生卖雪茄订阅.md) | 三个大学生凑四千五百美元，卖雪茄订阅第一个月只来三单 | Three students invested $4,500 and got th… | 电商 | 结果未定 | US·2015 | 月收入 $20K（页面字段；正文写年 $250K、月 $12K、35% 利润率）｜启动成本… |
 | [G726](../cases/06-starter-story/G726-四千订阅只有百分之五付钱.md) | 四千个订阅者只有百分之五付钱，他把免费下载锁了 | Only 5% of his 4,000 subscribers paid, so… | 内容媒体 | 结果未定 | US·2009 | 月收入 $6,000+｜启动成本 一个域名＋共享主机（页面未给总额）｜启动耗时 2019 … |
 
-## 平台风险 (83)
+## 虚假宣传 (44)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [G102](../cases/02-founder-postmortems/G102-停运的一封感谢信.md) | 邮政局长30分钟终结了这门生意，转型两年后他们还是… | Outbox raised $5 million to digitize mail… | 物流 | 失败关停 | US·2014 | 融资500万美元｜付费用户2000多人｜等候名单25000人｜退订超100万个寄件方｜扫描… |
-| [G110](../cases/02-founder-postmortems/G110-一家拿过风投的公司怎么写复盘.md) | 苹果谷歌都在推、拿了近200万美元，这家社交App… | Sonar raised nearly $2 million and was fe… | 软件与 SaaS | 失败关停 | US·2013 | 融资近200万美元｜苹果和谷歌在100多个国家推荐｜TechCrunch Disrupt亚… |
-| [G112](../cases/02-founder-postmortems/G112-按自己的规则玩.md) | 跟Foursquare打了三年签到大战，赢家却是I… | Gowalla fought Foursquare for three years… | 软件与 SaaS | 失败关停 | US·2013 | PackRat上线8个月后推虚拟货币、单月流水20万美元（8人团队）｜见18家风投机构后融… |
-| [G312](../cases/03-failory/G312-五百个充气沙发卖得越多亏得越多.md) | 五百个充气沙发，卖得越多亏得越多 | Sold 500 inflatable sofas on Amazon and l… | 电商 | 失败关停 | US·2020 | 亏损1.6万美元｜500件库存｜库存成本1万美元｜进口服务2,200美元｜售价50美元（竞… |
-| [G328](../cases/03-failory/G328-四年融一百一十万零收入.md) | 四年融到一百一十万美元，做出一个好产品，零收入 | Four years and 1.1m raised for a product … | 硬件制造 | 失败关停 | US·2016 | 四年融资约110万美元｜零收入｜Kickstarter卖出5万美元设备｜2019年股权众筹… |
-| [G333](../cases/03-failory/G333-他想给每本书加一层社交.md) | 他想给每本书加一层社交，亚马逊锁着门 | Adding a social layer to every book, bloc… | 内容媒体 | 失败关停 | NL·2009 | 2009年作为毕业设计启动｜3个创始人，最多扩到7人｜拿到合计13万欧元补贴｜从开始到公开… |
-| [G336](../cases/03-failory/G336-每月五十个注册零个活跃.md) | 连续四个月每月五十个注册，一个活跃用户都没留下 | Fifty sign-ups a month for four months an… | 软件与 SaaS | 失败关停 | IN·2018 | 2018年12月辞职｜投入约5000美元｜一分钱没赚｜连续4个月每月约50个注册｜原有12… |
-| [G346](../cases/03-failory/G346-为了让投资人看到五百万营收他改了报表.md) | 为了让投资人看到五百万营收，他把报表改了 | He altered the books to show investors 5m… | 内容媒体 | 失败关停 | US·2023 | 广告流量第1天付款｜第30天给客户开票｜第120到150天回款｜投资人门槛举例"500万美… |
-| [G389](../cases/03-failory/G389-十六岁做到六位数营收一封律师函让它停摆.md) | 十六岁做到六位数营收，一封律师函让它停摆 | A 16-year-old hit six figures selling MP3… | 电商 | 失败关停 | AU·2008 | 起步资金1000美元｜时薪6.50美元｜零售价55美元/件｜每单给下线15美元｜每件自留4… |
-| [G390](../cases/03-failory/G390-六百多个用户一场飓风把学校客户全吹走了.md) | 六百多个用户，一场飓风把学校客户全吹走了 | Six hundred users lost when a hurricane w… | 教育 | 失败关停 | unknown·2018 | 用户600+｜开发5个月｜项目总计6-7个月｜飓风后约3个月无电｜Imagine Cup … |
-| [G392](../cases/03-failory/G392-关键词排到谷歌第一接口一关全归零.md) | 关键词排到谷歌第一，接口一关全归零 | Ranked first on Google, then the Instagra… | 内容媒体 | 失败关停 | ES·2015 | 2015年5月启动｜2个月做出MVP｜开发支出约2000美元｜SEO约100美元/月×6个… |
-| [G401](../cases/03-failory/G401-技术做了一年数据源被人关掉.md) | 技术做了一年，数据源被人关掉 | A year of technology erased when Facebook… | 软件与 SaaS | 失败关停 | US·2013 | 融资7万美元（Techstars 与 RightSide Capital）｜2位创始人｜约… |
-| [G405](../cases/03-failory/G405-产品长在别人的接口上.md) | 产品长在别人的接口上，客户却觉得那家平台早晚会自己做 | A 2 million dollar product built on Sales… | 软件与 SaaS | 失败关停 | SE·2010 | 融资200万美元｜做了4年｜前一家公司180人｜出货覆盖全球12%以上手机｜前公司被1.5… |
-| [G422](../cases/03-failory/G422-月入八万美元却没留下一个用户邮箱.md) | 月入八万美元，却没留下一个用户邮箱 | 80,000 dollars a month with no email list… | 游戏 | 失败关停 | unknown·2018 | 2007年创办｜第一年末月收入6万–8万美元｜主打产品Metropolis（城市建造模拟）… |
-| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
-| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
-| [G211](../cases/04-indie-hacker/G211-习惯追踪App六个月月入2.1万.md) | 一句"非洲的孩子正在死去"，做出了月入2.1万美元… | A habit tracker reached $21,000 a month a… | 软件与 SaaS | 成功在营 | VN·2022 | 3人起步｜最初定价只2.99美元终身｜改版后39.99美元终身/29.99美元年付/4.9… |
-| [G217](../cases/04-indie-hacker/G217-Notion变客服小部件月入5000.md) | 用 Notion 页面做客服知识库，月入5000美元 | A customer support widget built on Notion… | 软件与 SaaS | 成功在营 | unknown·2022 | 目标月入3000美元、实际5000美元｜推特300粉丝起号、一夜涨100粉｜预定目标10单… |
-| [G218](../cases/04-indie-hacker/G218-499欧元起步的数字规划器.md) | 花499欧元买台iPad，她做出月入4000美元的… | A digital planner built on a 499-euro iPa… | 内容媒体 | 成功在营 | unknown·2023 | 起步投入499欧元｜首版540页、13421个超链接｜现版1511页、53726个超链接｜… |
-| [G225](../cases/04-indie-hacker/G225-十天五十个用户.md) | 十天五十个用户：一个 Notion 同步插件 | A Notion sync plugin got 50 users in 10 d… | 软件与 SaaS | 成功在营 | unknown·2021 | 2周做出MVP｜10天50个用户｜免费档限3个工作空间、3个数据库｜2023年5月66k安… |
-| [G228](../cases/04-indie-hacker/G228-三个失败的插件.md) | 三个失败的 Shopify 插件之后，25岁做到月… | After three failed Shopify apps, he reach… | 软件与 SaaS | 成功在营 | unknown·2017 | 前3个应用失败｜第1个曾做到月MRR 1000美元｜群组收到100多条评论｜10-12人成… |
-| [G231](../cases/04-indie-hacker/G231-Telegram机器人卖32万美金.md) | 一个反垃圾Telegram机器人，卖了32万美金 | An anti-spam Telegram bot with 20 million… | 软件与 SaaS | 出售退出 | RU·2021 | 用户6个月从1千万涨到2千万｜拦截99.99%垃圾用户｜2021年6月2日以32万美金被收… |
-| [G235](../cases/04-indie-hacker/G235-3人博客卖了1亿美金.md) | 3个人的WordPress博客，2年卖了1亿美金 | A three-person WordPress blog sold for $1… | 内容媒体 | 出售退出 | US·2022 | 2013年5月上线｜8个月后Alexa排名376、月访问超1亿、月收入几十万美元｜流量60… |
-| [G250](../cases/04-indie-hacker/G250-两年从0到月入4.5万美元中间还被迫卖掉主力产品.md) | 两年从0到月入4.5万美元，中间还被迫卖掉主力产品 | He reached $45,000 a month, then was forc… | 软件与 SaaS | 成功在营 | VN·2023 | 失业日2021年9月20日｜上一份薪水约9000美元/月｜DevUtils定价9美元一次性… |
-| [G261](../cases/04-indie-hacker/G261-白用三年的Gmail插件.md) | 白用三年的Gmail插件，第四年才开始收钱 | A Gmail CRM Extension Stayed Free for Thr… | 软件与 SaaS | 成功在营 | US·2021 | 年收入1000万美元｜十年累计销售额4000万美元｜前3年完全免费｜只雇1到2人｜开始收费… |
-| [G266](../cases/04-indie-hacker/G266-把发货通知做成生意.md) | 把发货通知做成Shopify应用，月入2万美元 | A Shopify Post-Purchase App Reached $20,0… | 电商 | 成功在营 | unknown·2022 | 月收入2万美元｜1500多个活跃安装｜250万欧元种子轮｜声称帮商家提升ROI 10到20… |
-| [G277](../cases/04-indie-hacker/G277-SEO佣金站掉到1.5万美元.md) | 月入 4 万美元的联盟站，一次算法更新后掉到 1.… | An Affiliate Site Fell From $40,000 to $1… | 内容媒体 | 结果未定 | US·2022 | 2 年做到月访问约 8 万（几乎全来自 SEO）｜过去 6 个月月均收入约 4 万美元，几… |
-| [G278](../cases/04-indie-hacker/G278-在Stripe上收百分之一.md) | 在 Stripe 上收 1% 手续费，做到年交易额… | A Stripe App Charging 1% Handled $70 Mill… | 金融 | 成功在营 | US·2022 | 2015 年 1 月上线｜年交易额超 7000 万美元｜每笔消费收 1% 服务费｜开发到上… |
-| [G294](../cases/04-indie-hacker/G294-一个人卖Notion模板.md) | 一个人卖 Notion 模板，月入 3 万美元 | One Person Sold Notion Templates to $30,0… | 内容媒体 | 成功在营 | unknown·2024 | 月收入3万美元（周刊标题口径）｜过去几年累计收入超过30万美元（正文口径）｜12万多人用过… |
-| [G436](../cases/04-indie-hacker/G436-半年融了十三亿美元.md) | 半年融了十三亿美元，钱没流到多数创作者手里 | Creator Economy Raised $1.33 Billion in H… | 内容媒体 | 结果未定 | unknown·2021 | 2021 年上半年 13.3 亿美元｜2016-2020 五年合计 11.7 亿美元｜创作… |
-| [G438](../cases/04-indie-hacker/G438-一个周末写完的贴纸工具.md) | 一个周末写完的贴纸工具，两周涨到一百万下载 | A Weekend Sticker App Hit One Million Dow… | 软件与 SaaS | 成功在营 | unknown·2021 | 2018 年 11 月的一个周五晚起念｜周日做出原型｜周一上 Product Hunt｜两… |
-| [G439](../cases/04-indie-hacker/G439-VS Code插件能赚钱吗.md) | VS Code 插件能赚钱吗，98% 的人回答了不 | 98% of Developers Have Never Paid for a V… | 软件与 SaaS | 失败关停 | unknown·2021 | 98% 的回答是 No｜2 个提问（是否用过付费插件、是否知道有名的付费插件）｜1 个被点… |
-| [G441](../cases/04-indie-hacker/G441-卖掉第一家公司后只做够小的产品.md) | 卖掉第一家公司后，他只做"够小"的产品 | After Selling His First Startup, He Build… | 软件与 SaaS | 出售退出 | unknown·2021 | 第一家创业公司做了 2 年｜1 次提早出售｜1 个新产品 Potion｜1 个平台押注（N… |
-| [G446](../cases/04-indie-hacker/G446-谷歌关掉一个服务他接住35万人.md) | 谷歌关掉一个服务，他接住了 35 万人 | After Google Killed Its Shortener, His Ex… | 软件与 SaaS | 结果未定 | unknown·2021 | 扩展超 35 万活跃用户｜谷歌 2019 年 3 月关停自家短链服务｜当时最流行的同类扩展… |
-| [G452](../cases/04-indie-hacker/G452-把Instagram的工具换成TikTok的.md) | 把 Instagram 的工具换成 TikTok … | He Copied an Instagram Tool for TikTok an… | 软件与 SaaS | 出售退出 | unknown·2022 | 4 步方法｜Data Fetcher 从 2020 年 12 月每月 280 美元到 20… |
-| [G457](../cases/04-indie-hacker/G457-一个Notion模板两天卖出一千美元.md) | 一个Notion模板，两天卖出一千美元 | A Notion Template Earned $1,000 in Two Da… | 软件与 SaaS | 结果未定 | unknown·2022 | 发布2天收入1000美元｜产品形态只是一个Notion模板｜清除过时任务不到2分钟 |
-| [G463](../cases/04-indie-hacker/G463-浏览三千个差评选出的WhatsApp插件.md) | 浏览三千个差评，选出的WhatsApp插件月入2.… | They Read 3,000 Bad Reviews and Built a W… | 软件与 SaaS | 成功在营 | IN·2019 | 月收入超过2.9万美元｜被50多个国家的2万商家使用，其中1700多个付费客户｜上线第二天… |
-| [G485](../cases/04-indie-hacker/G485-五次尝试才对的项目.md) | 三年五次尝试，第五个项目IACrea赚到40万欧元 | Five Projects in Three Years, the Fifth R… | 软件与 SaaS | 成功在营 | unknown·2024 | IACrea总收入40万欧元｜交易提醒SaaS卖出0单｜AI照片工具3个月赚约500美元后… |
-| [G609](../cases/05-china-interviews/G609-三个月烧200万美金中国第一被下架.md) | 三个月烧完200万美金登顶中国第一，下一秒被下架 | Burned 2M USD in three months to rank fir… | 软件与 SaaS | 转型存活 | unknown·2025 | 首轮融资400万美金（估值1800万美金）｜2023年6月-9月3个月烧了200万美金投流… |
-| [G630](../cases/05-china-interviews/G630-顺德跨境家居卖家营收腰斩.md) | 四年从3000万做到破亿，一年时间营收腰斩到500… | Cross-border furniture seller grew to 100… | 电商 | 结果未定 | CN·2021 | 2022年营收3000万｜2023年7000万｜2024年破亿｜2025年回落至约5000… |
-| [G645](../cases/05-china-interviews/G645-电子烟代工厂500万库存变废品.md) | 电子烟网售禁令一出，深圳代工厂500万的货一夜变废品 | An e-cigarette factory's 5M RMB inventory… | 硬件制造 | 失败关停 | CN·2019 | 最大客户拒付200万库存的货款｜仓库压着500万垫款生产的货｜员工从80人裁到10人｜股权… |
-| [G647](../cases/05-china-interviews/G647-网络电影投融资亏上千万.md) | 做网络电影投融资四年亏上千万，2019年全年只接到… | Four years financing web films lost 10M R… | 内容媒体 | 失败关停 | unknown·2020 | 创业四年累计亏损上千万（当事人估算）｜员工最多30多人、遣散时只剩6人｜为救公司向银行贷款… |
-| [G648](../cases/05-china-interviews/G648-趣口才借款1200万停运.md) | 双减切断融资，他借1200万硬撑四个月，最后停运道歉 | After the tutoring crackdown cut funding,… | 教育 | 失败关停 | unknown·2021 | 与合伙人以个人名义担保借款1200万自救｜背上数百万个人债务｜2021年8月27日宣布停止… |
-| [G668](../cases/05-china-interviews/G668-一份英文文件让他背上7000万美金.md) | 上市前一晚签的一份英文文件，让他背上7000万美元 | One English document signed the night bef… | 软件与 SaaS | 失败关停 | CN·2012 | 2020年纳斯达克上市、两年后退市｜产品注册用户4000万、日活约200万｜持股约40%｜… |
-| [G677](../cases/05-china-interviews/G677-70万开店品牌25万想收购.md) | 70万开奶茶店，品牌想25万收购 | Spent 700K RMB on a tea shop, the brand o… | 餐饮 | 失败关停 | unknown·2022 | 总投资70万｜加盟费49800元｜设备和首批物料不到20万｜月流水16万实收13万｜5个员… |
-| [G683](../cases/05-china-interviews/G683-社区团购卖酒半年亏20万.md) | 社区团购卖酒，半年亏20万 | Group-buying liquor sales lost 200K RMB i… | 电商 | 失败关停 | unknown·2020 | 半年亏损20多万｜团长返佣20%｜微信发上万元红包｜头一个月盈利｜第二个月竞争加剧｜酱酒厂… |
-| [G684](../cases/05-china-interviews/G684-100万美元订单取消之后.md) | 100万美元订单取消之后 | A 1M USD order was cancelled; he sold 30K… | 电商 | 转型存活 | CN·2020 | 取消订单近100万美元｜3万多件镂空蕾丝上衣｜几十万美元胚布｜线上一周卖3万美元｜同行被取… |
-| [G686](../cases/05-china-interviews/G686-曲靖奶茶半年亏50万.md) | 冲着"霸王茶姬"去加盟，他在曲靖开店半年，背上30… | Signed a 130K RMB tea franchise in Qujing… | 餐饮 | 失败关停 | CN·2024 | 加盟费13万｜设备费10万｜贷款30多万｜总投入50多万｜负债30多万｜同品牌几十家店倒闭… |
-| [G688](../cases/05-china-interviews/G688-广州25平米牛杂咖啡关店.md) | 25平米小店日流水从2万跌到3000，他在还盈利时… | A 25-square-meter shop fell from 20K to 3… | 餐饮 | 失败关停 | CN·2021 | 25平米｜转让费12万｜月租14500元涨到18500元｜巅峰日营业额近2万、单日排队超1… |
-| [G691](../cases/05-china-interviews/G691-烘焙加盟10万块买了个文字游戏.md) | 花10万加盟烘焙店，品牌在1.5公里外开了家更便宜… | Paid 100K RMB for a bakery franchise, the… | 餐饮 | 失败关停 | CN·2024 | 加盟费9万｜保证金1万｜一次性付10万｜40平米｜月租4000元｜合同3年｜直营店开在1.… |
-| [G693](../cases/05-china-interviews/G693-县城剧本杀19万开店亏30万.md) | 县城剧本杀店，19万开店、3万月固定支出，被代运营… | A county-town escape room cost 190K RMB t… | 本地服务 | 失败关停 | CN·2023 | 150平米｜5间包房｜一次性投入19万｜每月固定支出3万｜代运营月费5000元（月流水5万… |
-| [G708](../cases/06-starter-story/G708-他的产品在别人的应用商店里审核等了三个月.md) | 他的产品在别人的应用商店里，光审核就等了三个月 | His Airtable plugin waited three months f… | 软件与 SaaS | 结果未定 | UK·2020 | 月收入 $6.5K（访谈时 190 个付费客户；页面头部标注 $23K）｜启动成本 $10… |
-| [G710](../cases/06-starter-story/G710-他把上一段失败变成了这一段的接口.md) | 两次创业失败后，他把上一段的失败变成了这一段的接口 | A Telegram flight bot reached 1 million u… | 软件与 SaaS | 结果未定 | UA·2017 | 月收入 $7K（访谈时；页面头部标注 $8K）｜启动成本 $0｜启动耗时 1 个月｜团队 … |
-| [G711](../cases/06-starter-story/G711-谷歌关掉一个服务他顺手接住了流量.md) | 谷歌关掉一个服务，他顺手接住了别人的流量 | When Google shut its URL shortener, he ca… | 软件与 SaaS | 结果未定 | US·2019 | 月收入 $2.6K（访谈时；页面头部标注 $4.5K）｜启动成本 $50｜启动耗时 几天做… |
-| [G725](../cases/06-starter-story/G725-被裁当天下午他开了个Substack.md) | 被裁员的当天下午，他给自己开了个 Substack | Hours after being laid off, he launched a… | 内容媒体 | 成功在营 | US·2020 | 月收入 $18,400｜启动成本 一顿饭（换一个 logo）｜启动耗时 7 个月追平原薪水… |
-| [G729](../cases/06-starter-story/G729-八个月才一千次播放.md) | 八个月才一千次播放，他每天五点起来拍 | Eight months in he had 1,000 views; three… | 内容媒体 | 结果未定 | US·2015 | 月收入 $6K（页面字段）／正文自述约 $7,000｜启动成本 一部 iPhone（衣服本… |
-| [G731](../cases/06-starter-story/G731-他给陌生博主改了三篇文章.md) | 他给陌生博主改了三篇文章，然后等了八个月 | He edited three posts for free and waited… | 本地服务 | 结果未定 | US·2016 | 月收入 $2,000｜启动成本 一个域名＋共享主机（自述"几乎没有前期成本"）｜启动耗时 … |
-| [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
-| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
-| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
-| [J019](../cases/07-judgments/J019-外卖店挂彭厨招牌判赔16万出借执照的餐馆连带.md) | 外卖店挂"彭厨"招牌，判赔16万连出借执照的餐馆一… | An online-only store borrowed a famous br… | 餐饮 | 失败关停 | CN·2023 | 判赔经济损失16万余元｜某菜馆承担连带责任｜原告索赔100万元｜"彭厨"全国门店五百余家、… |
-| [J079](../cases/07-judgments/J079-只转电话不动手催债中转站6人仍被判催收非法债务罪.md) | 只转电话不动手，催债中转站6人仍被判催收非法债务罪 | Six operators of a debt-collection call r… | 金融 | 失败关停 | CN·2026 | 6名被告人｜70余部手机｜3处窝点｜3个月非法获利近40万元｜40多名亲友遭滋扰｜刑期一年… |
-| [J090](../cases/07-judgments/J090-563单全退货只寄回29单买家被判退4.8万再赔5000.md) | 563单全退货只寄回29单，买家被判退4.8万再赔… | A buyer placed 563 orders and returned 29… | 电商 | 失败关停 | CN·2024 | 3个月下单563笔、合计4.9万余元｜仅退回29笔、合计1100多元｜平台实际退款4.8万… |
-| [J098](../cases/07-judgments/J098-看完三套办公室绕开中介签合同公司被判付2.7万居间费.md) | 看完三套办公室绕开中介签合同，公司被判付2.7万居… | A company bypassed its broker after viewi… | 本地服务 | 失败关停 | CN·2021 | 带看2502、2503、2505三套办公室｜未签书面居间合同｜判付居间费27000余元｜最… |
-| [J099](../cases/07-judgments/J099-看房确认书签完租客用关联公司签约法院判赔7万余元违约金.md) | 看房确认书签完，租客用关联公司签约，法院判赔7万余… | A tenant used an affiliate to sign the le… | 本地服务 | 失败关停 | CN·2024 | 房屋面积361.5平方米｜月租41572.5元｜看房确认书约定一个月租金作违约金｜判违约金… |
-| [J100](../cases/07-judgments/J100-8790元翡翠项链寄丢没保价只赔3000法院判快递赔6153.md) | 8790元翡翠项链寄丢，没保价只赔3000？法院判… | An 8,790 yuan jade necklace was lost in t… | 物流 | 失败关停 | CN·2025 | 翡翠项链价值8790元｜未保价｜快递公司只愿赔3000元｜判赔6153元｜消费者自担30%… |
-| [J115](../cases/07-judgments/J115-1.05万法斗托运被换大巴闷死3倍运费条款无效法院判赔9124.md) | 1.05万法斗托运被换成大巴闷死，3倍运费条款无效… | A 10,500 yuan French bulldog died after a… | 物流 | 失败关停 | CN·2023 | 法斗购入价10500元｜运费688元｜合同约定最高赔3倍运费｜已退运费688元＋两笔137… |
-| [J119](../cases/07-judgments/J119-2900元床头柜退货途中磕坏物流只肯赔500法院判全赔.md) | 2900元床头柜退货途中磕坏，物流只肯赔500，法… | A 2,900 yuan nightstand was dented on its… | 物流 | 失败关停 | CN·2022 | 床边柜购价2900元｜运费、包装、保价合计383元｜物流只愿赔维修费500元｜判赔2900元 |
-| [J122](../cases/07-judgments/J122-9000余元快递未保价丢失600元限赔条款未提示法院判全赔.md) | 9000余元快递未保价丢失，600元限赔条款未提示… | An uninsured parcel worth over 9,000 yuan… | 物流 | 失败关停 | CN·2026 | 2025年7月驿站交寄｜物品价值9000余元｜未购买保价｜运单约定最高赔600元｜法院判快… |
-| [J126](../cases/07-judgments/J126-1360元音乐节票次日退票先让再下单又收30%法院判全退.md) | 1360元音乐节票次日退票，先让再下单又收30%，… | A music festival buyer won a full 1,360 y… | 内容媒体 | 失败关停 | CN·2024 | 2张音乐节预售票共1360元｜2023年2月10日购票、次日申请退票｜演出日期4月30日｜… |
-| [J127](../cases/07-judgments/J127-3503元国庆酒店订成幽灵房平台不赔旅行社按一倍房费赔.md) | 3503元国庆酒店订成"幽灵房"，平台不赔，旅行社… | A nonexistent hotel room cost 3,503 yuan;… | 本地服务 | 失败关停 | CN·2025 | 2023年9月22日订国庆家庭房3晚3503.22元｜入住前3天被告知房型不存在｜10月4… |
-| [J131](../cases/07-judgments/J131-代运营商帮商户刷单被扣5万保证金起诉要回被驳回.md) | 代运营商帮商户刷单被扣5万保证金，起诉要回被驳回 | An agency that faked group-buy sales lost… | 本地服务 | 失败关停 | CN·2025 | 2021年2月缴保证金5万元｜组织虚假团购、刷单炒信｜市场监管部门罚款10万元｜平台扣除全… |
-| [J132](../cases/07-judgments/J132-17岁少女打赏47万平台解限后又充45万法院判退24万.md) | 17岁少女打赏47万，平台解限后又充45万，法院判… | A 17-year-old tipped 470,000 yuan; the pl… | 内容媒体 | 失败关停 | CN·2026 | 一年左右累计充值打赏47万余元｜平台限制权限后经电话核验解封｜解封后不到8个月又打赏45万… |
-| [J133](../cases/07-judgments/J133-员工离职删800条视频126万粉丝掉到不足百万法院判账号归公司.md) | 员工离职删掉800条视频，126万粉丝掉到不足百万… | An employee deleted 800 videos after leav… | 内容媒体 | 失败关停 | CN·2026 | 账号粉丝126万｜发布800余条短视频｜公司累计充值几十万元推广｜账号内剩余虚拟币1万余元… |
-| [J135](../cases/07-judgments/J135-舞蹈主播拒跳擦边舞停播MCN索赔30万法院只判返还7万签约金.md) | 舞蹈主播拒跳擦边舞停播，MCN索赔30万，法院只判… | A dancer refused to perform suggestive co… | 内容媒体 | 失败关停 | CN·2026 | 2022年7月签三年合作协议｜机构支付签约金7万元｜约定每月直播不低于25天、每日5小时｜… |
-| [J136](../cases/07-judgments/J136-8030元直播间买的翡翠手镯都是处理货法院判退货款再赔检测费.md) | 8030元直播间买的两只翡翠手镯都是处理货，法院判… | Two jade bracelets bought for 8,030 yuan … | 电商 | 失败关停 | CN·2026 | 分两次转账共8030元｜两只手镯鉴定分别为石英岩玉和翡翠，均经染色充填处理｜索赔三倍赔偿2… |
-| [J137](../cases/07-judgments/J137-骑手送餐被撞公司说只是承揽法院认定劳动关系成立.md) | 骑手送餐被撞，公司说只是承揽，法院认定劳动关系成立 | A delivery rider was injured; the court f… | 物流 | 失败关停 | CN·2026 | 2025年3月签配送协议、自备电动车｜2025年5月送餐途中与重型半挂牵引车相撞受伤｜人社… |
-| [J138](../cases/07-judgments/J138-大学生发避雷视频被美甲店索赔5万法院驳回商家全部诉请.md) | 大学生发避雷视频被美甲店索赔5万，法院驳回商家全部… | A nail salon sued a student for 50,000 yu… | 本地服务 | 失败关停 | CN·2026 | 美甲消费后因款式颜色与参考图差距大要求重做｜店家已重新提供服务｜视频获40个点赞、8个收藏… |
-| [J141](../cases/07-judgments/J141-视频会员连续包年到期只发不弹窗站内信法院判平台赔利息.md) | 视频会员"连续包年"到期前只发了条不弹窗的站内信，… | A video platform auto-renewed a membershi… | 内容媒体 | 失败关停 | CN·2026 | 2021年8月23日开通"连续包年"｜2022年8月10日站内信未设弹窗、同日短信发送失败… |
-| [J142](../cases/07-judgments/J142-提前14天订国庆酒店两小时后退订1281元法院判退1000.md) | 提前14天订国庆酒店，两小时后退订，1281元房费… | A hotel's 30-minute no-cancel clause was … | 本地服务 | 失败关停 | CN·2026 | 提前14日预订"十一"三天两晚客房｜房费1281元｜订单首页标注"预订成功30分钟后不可取… |
-| [J143](../cases/07-judgments/J143-直播间囤1.1万元酒店套餐没点预约却被自动预约法院判全退.md) | 直播间囤1.1万元酒店套餐，没点预约却被"自动预约… | A hotel package was auto-booked without t… | 本地服务 | 失败关停 | CN·2026 | 2025年12月下单10998.98元长租住宿套餐｜订单页公示"未预约可全额退款、过期自动… |
-| [J144](../cases/07-judgments/J144-退货后商家拖着1566元不退法院判平台承担连带责任.md) | 退货后商家拖着1566元不退，法院判平台承担连带责任 | A platform that kept only a minimal depos… | 电商 | 失败关停 | CN·2025 | 2025年1月12日下单洗衣柜1566元｜2月13日申请退货、商家签收却不退款｜商户累计营… |
+| [J004](../cases/07-judgments/J004-广告说一天流水三万多法院认定欺诈19万只拿回5.5万.md) | 广告说"一天流水三万多"，法院认定欺诈，19万只拿… | Ads promised 30,000 daily revenue; court … | 餐饮 | 失败关停 | CN·2018 | 服务费86800元｜代购料款44900元｜装修费55000元｜合计191700元｜配送设备… |
+| [J007](../cases/07-judgments/J007-蜜桃里加盟骗局300多人被骗5400万主犯判12年.md) | "蜜桃里"加盟骗局：300多人被骗5400万，主犯… | The Mitaoli franchise scam took 54 millio… | 餐饮 | 失败关停 | CN·2026 | 被害人300余名｜骗取加盟费合计5400余万元｜主犯有期徒刑12年｜同案被告人5年｜并处罚… |
+| [J026](../cases/07-judgments/J026-职业闭店人接手瑜伽店注销公司后被判个人退8260元.md) | 职业闭店人接手瑜伽店，注销公司后被判个人退8260元 | A hired shutdown operator who liquidated … | 本地服务 | 失败关停 | CN·2023 | 会员未消费8260元｜瑜伽店会员约200人｜未消费预付款约40万元｜股权转让2023-09… |
+| [J027](../cases/07-judgments/J027-充值返现的周年庆是闭店团队布的局9人骗了146万.md) | 充值返现的周年庆是闭店团队布的局，9人骗了146万 | A nine-person shutdown crew bought a phot… | 本地服务 | 失败关停 | CN·2023 | 诈骗金额146万余元｜2023年2月接手宁波海曙区摄影店｜9名被告人｜以诈骗罪判处有期徒刑… |
+| [J031](../cases/07-judgments/J031-表显5万的奥迪实际跑了13.7万公里车商退16.2万再赔48.6万.md) | 表显5万的奥迪实际跑了13.7万公里，车商退16.… | An odometer rolled back by 87,000 km cost… | 零售 | 失败关停 | CN·2024 | 成交价162000元｜销售时表显4万至50152公里｜检测报告真实里程137200公里｜判… |
+| [J032](../cases/07-judgments/J032-2.5万的电车调表3万公里退车款打了折但三倍赔偿一分没少.md) | 2.5万的电车调表3万公里，退车款打了折但三倍赔偿… | The refund was discounted for wear but th… | 零售 | 失败关停 | CN·2024 | 成交价25000元｜交付时表显约48000公里｜保养记录真实里程77700公里｜判退购车款… |
+| [J033](../cases/07-judgments/J033-合同小字写里程数不担保45万豪车照样退一赔三赔135万.md) | 合同小字写"里程数不担保"，45万豪车照样退一赔三… | An eight-word disclaimer on mileage faile… | 零售 | 失败关停 | CN·2026 | 购车款45万元｜判退45万元＋三倍赔偿135万元｜合计180万元｜合同含"里程数不担保"格… |
+| [J036](../cases/07-judgments/J036-直播间编救女儿的故事卖玉10328元货款赔出30984元.md) | 直播间编"救女儿"的故事卖玉，10328元货款赔出… | A fabricated rescue story in a livestream… | 电商 | 失败关停 | CN·2025 | 购买玉器33件｜支付价款10328.1元｜退还10328.1元＋三倍赔偿30984.3元｜… |
+| [J037](../cases/07-judgments/J037-员工用私人账号卖公司的精油公司赔三倍主播自己也赔.md) | 员工用私人账号卖公司的精油，公司赔三倍，主播自己也赔 | An employee-hosted livestream left both t… | 电商 | 失败关停 | CN·2025 | 累计货款5610元｜判公司与主播共同支付三倍赔偿16830元｜涉事精油执行标准仅限室内使用… |
+| [J038](../cases/07-judgments/J038-938元的电动车写着新国标其实是旧标车退一赔三.md) | 938元的电动车写着"新国标"，其实是旧标车，退一… | A 938 yuan e-bike labelled with the new n… | 电商 | 失败关停 | CN·2025 | 成交价938元｜判退938元＋三倍赔偿2814元｜商品名标"新国标""汽车级锂电"｜合格证… |
+| [J041](../cases/07-judgments/J041-化妆品店没证做隆鼻瘦脸针5万服务费退完再赔15万.md) | 化妆品店没证也敢做隆鼻和瘦脸针，5万服务费退完再赔… | An unlicensed cosmetics shop gave 50000 y… | 医疗健康 | 失败关停 | CN·2026 | 医美服务费5万余元｜退还服务费5万余元＋三倍赔偿15万余元｜接受瘦脸针注射、隆鼻、面部填充… |
+| [J042](../cases/07-judgments/J042-花4.89万隆胸宣传的整形主任根本没资质判19.59万最后15万调解.md) | 花4.89万隆胸，宣传的"整形主任"根本没资质，判… | A clinic invented its surgeon's credentia… | 医疗健康 | 失败关停 | CN·2026 | 隆胸手术费4.89万元｜一审判退一赔三共19.59万元｜二审调解分三期支付15万元｜周某无… |
+| [J043](../cases/07-judgments/J043-婚礼前光子嫩肤被烫伤三倍赔偿只按4600元那个项目算赔1.38万.md) | 婚礼前光子嫩肤被烫伤，三倍赔偿只按4600元那个项… | A botched beauty treatment before a weddi… | 医疗健康 | 失败关停 | CN·2026 | 累计消费5万余元｜判决退还服务费5万余元｜三倍赔偿基数4600元、判1.38万元｜医疗费5… |
+| [J045](../cases/07-judgments/J045-8000元买的纯种博美品种证书是假的退8000再赔2万.md) | 8000元买的"纯种博美"，品种证书是假的，退80… | A fake pedigree certificate turned an 800… | 零售 | 失败关停 | CN·2026 | 购犬款8000余元｜退还8000余元＋三倍赔偿2万余元｜品种证书系伪造｜收到4日后查出髌骨… |
+| [J046](../cases/07-judgments/J046-1400元网购可卡布当天查出细小狗死后法院判退全款再赔3820元.md) | 1400元网购可卡布当天查出细小，狗死后法院判退全… | An online puppy died of parvovirus and th… | 零售 | 失败关停 | CN·2026 | 购犬款1400元｜医药费及用品费3820.73元｜到家当天查出细小病毒｜救治20天后死亡｜… |
+| [J047](../cases/07-judgments/J047-9800元拿破仑猫第三天死于肺炎合同只保两种病法院照样判全退.md) | 9800元拿破仑猫第三天死于肺炎，合同只保两种病，… | A 9800 yuan Napoleon cat died in three da… | 零售 | 失败关停 | CN·2022 | 购猫款9800元｜第三天因肺炎死亡｜店家已付治疗费1810元、尸体处理费300元｜合同约定… |
+| [J053](../cases/07-judgments/J053-婚介按年龄颜值报价收2万诚意金再收2万彩礼法院认定借婚姻索财.md) | 婚介按年龄颜值报价，收2万诚意金再收2万"彩礼"，… | A matchmaker priced women by looks and ag… | 本地服务 | 失败关停 | CN·2026 | 向婚介所交诚意金2万余元｜向介绍人周某交2万余元、收据写"彩礼"｜安排2次相亲均因女方不满… |
+| [J054](../cases/07-judgments/J054-花高价买跨省闪婚套餐结婚一年就离法院判婚介退部分服务费.md) | 花高价买"跨省闪婚"套餐，结婚一年就离，法院判婚介… | A flash-marriage matchmaking package ende… | 本地服务 | 失败关停 | CN·2026 | 宣传"高效配对""快速成家""包成功领证，不成功不收费"｜2025-01-22视频相亲｜2… |
+| [J056](../cases/07-judgments/J056-2.8万选冠军版牙套诊所偷偷换成标准版判三倍赔偿8.4万.md) | 2.8万选冠军版牙套，诊所偷偷换成标准版，判三倍赔… | A dental clinic swapped a premium aligner… | 医疗健康 | 失败关停 | CN·2023 | 冠军版正畸治疗费2.8万元｜丈夫同品牌标准版2.16万元｜两款牙套型号实际相同｜不退2.8… |
+| [J058](../cases/07-judgments/J058-40万贷款被收8.8万服务费法院认定显失公平撤销协议退6.6万.md) | 40万贷款被收8.8万服务费，法院认定显失公平，撤… | An 88000 yuan loan service fee was rescin… | 金融 | 失败关停 | CN·2026 | 计划贷款20万元｜实际放款40万元｜被收现金12万元，第二份协议服务费8.8万元（占22%… |
+| [J071](../cases/07-judgments/J071-13634元给狗治肿瘤医院用假兽药过期药还隐瞒法院判退10694再赔9920.md) | 花13634元给狗治肿瘤，医院用假兽药过期药还隐瞒… | A pet hospital used fake and expired drug… | 医疗健康 | 失败关停 | CN·2026 | 诊疗费13634元｜前期合理检查费2940元｜应返还10694元｜转院治疗费7920元｜宠… |
+| [J074](../cases/07-judgments/J074-租房甲醛超标合同没约定法院照样判解除退7120.md) | 租房甲醛超标合同没约定，法院照样判解除退7120 | A rented flat exceeded formaldehyde limit… | 本地服务 | 失败关停 | CN·2026 | 甲醛检测0.087mg/m³｜检测结果不合格｜押金1800元｜剩余租金5320元｜合计退还… |
+| [J075](../cases/07-judgments/J075-一天没住甲醛超标房东扣着6800不退法院判全还.md) | 一天没住甲醛超标，房东扣着6800不退，法院判全还 | A tenant never moved in because of formal… | 本地服务 | 失败关停 | CN·2026 | 月租金3400元｜保证金3400元｜检测费600元｜起租日次日即解约｜判退租金3400元＋… |
+| [J076](../cases/07-judgments/J076-承诺ENF级却用F4星全屋定制被判退37500再赔112500.md) | 承诺ENF级却用F4星，全屋定制被判退37500再… | A custom furniture store promised ENF-gra… | 零售 | 失败关停 | CN·2026 | 货款37500元｜约定ENF级实木颗粒板｜实际检测为F4星｜退还货款37500元｜三倍赔偿… |
+| [J077](../cases/07-judgments/J077-4.8万定胡桃原木家具到货是坎诺漆法院判三倍赔14.4万.md) | 4.8万定胡桃原木家具到货是坎诺漆，法院判三倍赔1… | A furniture maker substituted cheap wood … | 零售 | 失败关停 | CN·2026 | 合同总价4.8万元｜约定柜门为油漆实木胡桃原木｜实际材质为坎诺漆｜2020-04交付安装｜… |
+| [J078](../cases/07-judgments/J078-3141份虚假检测报告让超标车带病上路检测站负责人获刑.md) | 3141份虚假检测报告让超标车带病上路，检测站负责… | A vehicle inspection manager issued 3,141… | 本地服务 | 失败关停 | CN·2026 | 虚假报告3141份｜OBD模拟器出具1449份｜篡改数据、降低标准出具1692份｜违法所得… |
+| [J093](../cases/07-judgments/J093-8000元唢呐班婚礼前夜拆台正日只来两人法院判退2000再赔4000.md) | 8000元唢呐班婚礼前夜拆台，正日只来两人，法院判… | A wedding band tore down its stage the ni… | 本地服务 | 失败关停 | CN·2026 | 总费用8000元｜已支付6200元｜10月2日23时擅自拆台撤设备｜10月3日婚礼正日仅2… |
+| [J094](../cases/07-judgments/J094-婚礼写错新娘名字吊顶压低30厘米婚庆退1.3万再赔5000.md) | 婚礼把新娘名字写错、吊顶压低30厘米，婚庆公司退1… | A wedding planner misspelled the bride's … | 本地服务 | 失败关停 | CN·2021 | 场地布置费2.6万元｜人员服务费1万余元｜吊顶比预期低30厘米｜T台交接区由30厘米降为5… |
+| [J096](../cases/07-judgments/J096-5.59万羊绒大衣洗出褶皱洗衣公司只肯赔5倍洗费法院判赔1.5万.md) | 5.59万羊绒大衣洗出褶皱，洗衣公司只肯赔5倍洗费… | A 55,900 yuan cashmere coat was damaged i… | 本地服务 | 失败关停 | CN·2024 | 大衣购价55900元｜清洗费158元｜洗衣公司主张按洗费5倍赔偿｜网页理赔细则称单件最高赔… |
+| [J103](../cases/07-judgments/J103-650元换空调主板换的是二手货法院判退650再赔1950.md) | 650元换空调主板，换的是二手货，法院判退650再… | A repair shop installed a used air-condit… | 本地服务 | 失败关停 | CN·2023 | 更换主板收费650元｜二手主板进价比正常价低一半多｜判退650元｜三倍赔偿1950元｜合计… |
+| [J104](../cases/07-judgments/J104-4S店偷换非原厂轮胎4年后年检不过法院判退1127再赔3381.md) | 4S店偷换非原厂轮胎，4年后年检不过，法院判退11… | A 4S dealership quietly fitted a non-orig… | 本地服务 | 失败关停 | CN·2026 | 47项维修共5.2万余元｜左后轮胎收费1127元｜三倍赔偿3381元｜退赔合计4508元｜… |
+| [J106](../cases/07-judgments/J106-15年前2.38万买的墓地已葬着别人法院判赔28万.md) | 15年前2.38万买的墓地已葬着别人，法院判赔28万 | A burial plot bought 15 years earlier had… | 本地服务 | 失败关停 | CN·2025 | 2010年认购价2.38万元｜使用期50年｜2013年被转售、2020年被占用｜诉请35万… |
+| [J108](../cases/07-judgments/J108-2万多元报纯玩团却被带去购物近一小时法院判旅行社违约.md) | 2万多元报纯玩团却被带去购物近一小时，法院判旅行社… | A "pure play" tour took tourists shopping… | 本地服务 | 失败关停 | CN·2026 | 团费2万余元｜产品标注"纯玩、即时确认"｜购物点停留近一小时｜平台规则"违规退一赔一"｜判… |
+| [J113](../cases/07-judgments/J113-0元坐月子交了29800返现停了店关了法院判退23900.md) | "0元坐月子"交了29800，返现停了门店关了，法… | A "zero-cost confinement care" deal cost … | 本地服务 | 失败关停 | CN·2026 | 原价43800元/28天｜实付29800元｜19800元转为商城积分｜10000元分24期… |
+| [J124](../cases/07-judgments/J124-9万二手车表显4.9万实际半年前就9.8万平台判赔10万.md) | 9万二手车表显4.9万，实际半年前就9.8万，平台… | A used-car platform's mileage disclaimer … | 零售 | 失败关停 | CN·2018 | 2016年3月1日购车｜车价9万元｜表显4.9万公里｜交易半年前实际已达9.8万公里｜检测… |
+| [J139](../cases/07-judgments/J139-8980元清北定制辅导只是转发公共网课法院判退8000.md) | 8980元"清北定制辅导"只是转发公共网课，法院判… | A 8,980 yuan "Tsinghua-Peking custom tuto… | 教育 | 失败关停 | CN·2026 | 支付培训费8980元｜宣传专属助教、清北教研定制、全程陪跑｜实际仅微信群转发公共网课链接和… |
 | [J145](../cases/07-judgments/J145-直播间拿白酒新国标对比同行主播临场发挥赔了30万.md) | 直播间拿"白酒新国标"对比同行，主播一句临场发挥赔… | A livestream host's misleading comparison… | 餐饮 | 失败关停 | CN·2026 | 某选直播间粉丝近3000万｜2024年7月直播推销他牌白酒时发表对比言论｜重庆市第一中级人… |
+| [J148](../cases/07-judgments/J148-直播间1.98万买两块翡翠原石切垮了起诉欺诈被全部驳回.md) | 直播间1.98万买两块翡翠原石切垮了，起诉欺诈被全… | A buyer who lost 19,800 yuan on livestrea… | 电商 | 失败关停 | CN·2026 | 两块翡翠原石19800元｜直播间宣称"缅甸天然A货"｜切割前书面声明风险、买家回复"确认切… |
+| [J149](../cases/07-judgments/J149-1.38万报包过班只过一科机构拿出勤率拒退法院判退7000.md) | 1.38万报"包过班"只过一科，机构拿出勤率不足拒… | A guaranteed-pass course refunded only 7,… | 教育 | 失败关停 | CN·2026 | 培训合同13800元｜培训期两年｜约定出勤率95%以上且参加3科考试未过可全退｜实际参加3… |
+| [J150](../cases/07-judgments/J150-1万多买10个疗程降三高理疗用的只是护肤品法院判退一赔三.md) | 1万多元买10个疗程"降三高"理疗，用的只是普通护… | A therapy sold as lowering blood pressure… | 医疗健康 | 失败关停 | CN·2026 | 消费者孙某某60岁｜10个疗程理疗总价1万余元｜宣传"降三高""治疗糖尿病并发症"｜实际仅… |
+| [J153](../cases/07-judgments/J153-修外屏却把内屏也换了没说一声手机维修店被判按官方价赔.md) | 修外屏却把内屏也换了没说一声，手机维修店被判按官方… | A phone repair shop replaced an inner scr… | 本地服务 | 失败关停 | CN·2025 | 维修项目为外屏及后盖、收费500元｜维修店称另换了内屏、对应费用1000元未告知｜消费者主… |
+| [J156](../cases/07-judgments/J156-直播间买7.2万元盲盒法院只让买家付1.2万元另一款按普通商品退.md) | 直播间买7.2万元盲盒，法院只让买家付1.2万元，… | A court split a 72,000 yuan blind-box pur… | 电商 | 失败关停 | CN·2024 | 球星卡盲盒800元/个，7次下单共1.2万元｜球鞋篮球组合盲盒9次下单共6万元｜合计支付7… |
+| [J158](../cases/07-judgments/J158-网购减肥食品含西布曲明法院判商家十倍赔偿2万余元.md) | 网购减肥食品含西布曲明，法院判商家十倍赔偿2万余元 | An online seller of slimming food contain… | 餐饮 | 失败关停 | CN·2026 | 购买减肥食品支付2000余元｜标示生产企业十余年前已被吊销营业执照｜鉴定检出大量西布曲明｜… |
+| [J159](../cases/07-judgments/J159-去银行存定期被推荐成年金险法院撤销合同判全额退保费.md) | 去银行存定期被推荐成年金险，法院撤销合同判全额退保费 | A bank customer who thought she was openi… | 金融 | 失败关停 | CN·2026 | 原告到银行办理储蓄存款业务｜经推介购买长期人身保险产品｜对保险属性、缴费期限、退保规则、收… |
 
 ## 预付卡跑路 (41)
 
@@ -1096,51 +1159,6 @@
 | [J128](../cases/07-judgments/J128-5000元记名美容卡不得转让违者余额作废法院判条款无效.md) | 5000元记名美容卡"不得转让，违者余额作废"，法… | A beauty card's no-transfer and balance-f… | 本地服务 | 失败关停 | CN·2026 | 记名储值预付卡5000元｜协议约定不得转让、更名，违者余额作废｜消费者搬家后拟转给朋友｜判… |
 | [J129](../cases/07-judgments/J129-理发店整体转让又注销原老板说找新店法院判退12800.md) | 理发店整体转让又注销，原老板说找新店，法院判退12… | A barber transferred and deregistered his… | 本地服务 | 失败关停 | CN·2026 | 2025年5月充值1万余元｜数月后发现店铺整体转让｜原经营者称后续找新店主｜店铺随后注销｜… |
 | [J139](../cases/07-judgments/J139-8980元清北定制辅导只是转发公共网课法院判退8000.md) | 8980元"清北定制辅导"只是转发公共网课，法院判… | A 8,980 yuan "Tsinghua-Peking custom tuto… | 教育 | 失败关停 | CN·2026 | 支付培训费8980元｜宣传专属助教、清北教研定制、全程陪跑｜实际仅微信群转发公共网课链接和… |
-
-## 虚假宣传 (40)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [J004](../cases/07-judgments/J004-广告说一天流水三万多法院认定欺诈19万只拿回5.5万.md) | 广告说"一天流水三万多"，法院认定欺诈，19万只拿… | Ads promised 30,000 daily revenue; court … | 餐饮 | 失败关停 | CN·2018 | 服务费86800元｜代购料款44900元｜装修费55000元｜合计191700元｜配送设备… |
-| [J007](../cases/07-judgments/J007-蜜桃里加盟骗局300多人被骗5400万主犯判12年.md) | "蜜桃里"加盟骗局：300多人被骗5400万，主犯… | The Mitaoli franchise scam took 54 millio… | 餐饮 | 失败关停 | CN·2026 | 被害人300余名｜骗取加盟费合计5400余万元｜主犯有期徒刑12年｜同案被告人5年｜并处罚… |
-| [J026](../cases/07-judgments/J026-职业闭店人接手瑜伽店注销公司后被判个人退8260元.md) | 职业闭店人接手瑜伽店，注销公司后被判个人退8260元 | A hired shutdown operator who liquidated … | 本地服务 | 失败关停 | CN·2023 | 会员未消费8260元｜瑜伽店会员约200人｜未消费预付款约40万元｜股权转让2023-09… |
-| [J027](../cases/07-judgments/J027-充值返现的周年庆是闭店团队布的局9人骗了146万.md) | 充值返现的周年庆是闭店团队布的局，9人骗了146万 | A nine-person shutdown crew bought a phot… | 本地服务 | 失败关停 | CN·2023 | 诈骗金额146万余元｜2023年2月接手宁波海曙区摄影店｜9名被告人｜以诈骗罪判处有期徒刑… |
-| [J031](../cases/07-judgments/J031-表显5万的奥迪实际跑了13.7万公里车商退16.2万再赔48.6万.md) | 表显5万的奥迪实际跑了13.7万公里，车商退16.… | An odometer rolled back by 87,000 km cost… | 零售 | 失败关停 | CN·2024 | 成交价162000元｜销售时表显4万至50152公里｜检测报告真实里程137200公里｜判… |
-| [J032](../cases/07-judgments/J032-2.5万的电车调表3万公里退车款打了折但三倍赔偿一分没少.md) | 2.5万的电车调表3万公里，退车款打了折但三倍赔偿… | The refund was discounted for wear but th… | 零售 | 失败关停 | CN·2024 | 成交价25000元｜交付时表显约48000公里｜保养记录真实里程77700公里｜判退购车款… |
-| [J033](../cases/07-judgments/J033-合同小字写里程数不担保45万豪车照样退一赔三赔135万.md) | 合同小字写"里程数不担保"，45万豪车照样退一赔三… | An eight-word disclaimer on mileage faile… | 零售 | 失败关停 | CN·2026 | 购车款45万元｜判退45万元＋三倍赔偿135万元｜合计180万元｜合同含"里程数不担保"格… |
-| [J036](../cases/07-judgments/J036-直播间编救女儿的故事卖玉10328元货款赔出30984元.md) | 直播间编"救女儿"的故事卖玉，10328元货款赔出… | A fabricated rescue story in a livestream… | 电商 | 失败关停 | CN·2025 | 购买玉器33件｜支付价款10328.1元｜退还10328.1元＋三倍赔偿30984.3元｜… |
-| [J037](../cases/07-judgments/J037-员工用私人账号卖公司的精油公司赔三倍主播自己也赔.md) | 员工用私人账号卖公司的精油，公司赔三倍，主播自己也赔 | An employee-hosted livestream left both t… | 电商 | 失败关停 | CN·2025 | 累计货款5610元｜判公司与主播共同支付三倍赔偿16830元｜涉事精油执行标准仅限室内使用… |
-| [J038](../cases/07-judgments/J038-938元的电动车写着新国标其实是旧标车退一赔三.md) | 938元的电动车写着"新国标"，其实是旧标车，退一… | A 938 yuan e-bike labelled with the new n… | 电商 | 失败关停 | CN·2025 | 成交价938元｜判退938元＋三倍赔偿2814元｜商品名标"新国标""汽车级锂电"｜合格证… |
-| [J041](../cases/07-judgments/J041-化妆品店没证做隆鼻瘦脸针5万服务费退完再赔15万.md) | 化妆品店没证也敢做隆鼻和瘦脸针，5万服务费退完再赔… | An unlicensed cosmetics shop gave 50000 y… | 医疗健康 | 失败关停 | CN·2026 | 医美服务费5万余元｜退还服务费5万余元＋三倍赔偿15万余元｜接受瘦脸针注射、隆鼻、面部填充… |
-| [J042](../cases/07-judgments/J042-花4.89万隆胸宣传的整形主任根本没资质判19.59万最后15万调解.md) | 花4.89万隆胸，宣传的"整形主任"根本没资质，判… | A clinic invented its surgeon's credentia… | 医疗健康 | 失败关停 | CN·2026 | 隆胸手术费4.89万元｜一审判退一赔三共19.59万元｜二审调解分三期支付15万元｜周某无… |
-| [J043](../cases/07-judgments/J043-婚礼前光子嫩肤被烫伤三倍赔偿只按4600元那个项目算赔1.38万.md) | 婚礼前光子嫩肤被烫伤，三倍赔偿只按4600元那个项… | A botched beauty treatment before a weddi… | 医疗健康 | 失败关停 | CN·2026 | 累计消费5万余元｜判决退还服务费5万余元｜三倍赔偿基数4600元、判1.38万元｜医疗费5… |
-| [J045](../cases/07-judgments/J045-8000元买的纯种博美品种证书是假的退8000再赔2万.md) | 8000元买的"纯种博美"，品种证书是假的，退80… | A fake pedigree certificate turned an 800… | 零售 | 失败关停 | CN·2026 | 购犬款8000余元｜退还8000余元＋三倍赔偿2万余元｜品种证书系伪造｜收到4日后查出髌骨… |
-| [J046](../cases/07-judgments/J046-1400元网购可卡布当天查出细小狗死后法院判退全款再赔3820元.md) | 1400元网购可卡布当天查出细小，狗死后法院判退全… | An online puppy died of parvovirus and th… | 零售 | 失败关停 | CN·2026 | 购犬款1400元｜医药费及用品费3820.73元｜到家当天查出细小病毒｜救治20天后死亡｜… |
-| [J047](../cases/07-judgments/J047-9800元拿破仑猫第三天死于肺炎合同只保两种病法院照样判全退.md) | 9800元拿破仑猫第三天死于肺炎，合同只保两种病，… | A 9800 yuan Napoleon cat died in three da… | 零售 | 失败关停 | CN·2022 | 购猫款9800元｜第三天因肺炎死亡｜店家已付治疗费1810元、尸体处理费300元｜合同约定… |
-| [J053](../cases/07-judgments/J053-婚介按年龄颜值报价收2万诚意金再收2万彩礼法院认定借婚姻索财.md) | 婚介按年龄颜值报价，收2万诚意金再收2万"彩礼"，… | A matchmaker priced women by looks and ag… | 本地服务 | 失败关停 | CN·2026 | 向婚介所交诚意金2万余元｜向介绍人周某交2万余元、收据写"彩礼"｜安排2次相亲均因女方不满… |
-| [J054](../cases/07-judgments/J054-花高价买跨省闪婚套餐结婚一年就离法院判婚介退部分服务费.md) | 花高价买"跨省闪婚"套餐，结婚一年就离，法院判婚介… | A flash-marriage matchmaking package ende… | 本地服务 | 失败关停 | CN·2026 | 宣传"高效配对""快速成家""包成功领证，不成功不收费"｜2025-01-22视频相亲｜2… |
-| [J056](../cases/07-judgments/J056-2.8万选冠军版牙套诊所偷偷换成标准版判三倍赔偿8.4万.md) | 2.8万选冠军版牙套，诊所偷偷换成标准版，判三倍赔… | A dental clinic swapped a premium aligner… | 医疗健康 | 失败关停 | CN·2023 | 冠军版正畸治疗费2.8万元｜丈夫同品牌标准版2.16万元｜两款牙套型号实际相同｜不退2.8… |
-| [J058](../cases/07-judgments/J058-40万贷款被收8.8万服务费法院认定显失公平撤销协议退6.6万.md) | 40万贷款被收8.8万服务费，法院认定显失公平，撤… | An 88000 yuan loan service fee was rescin… | 金融 | 失败关停 | CN·2026 | 计划贷款20万元｜实际放款40万元｜被收现金12万元，第二份协议服务费8.8万元（占22%… |
-| [J071](../cases/07-judgments/J071-13634元给狗治肿瘤医院用假兽药过期药还隐瞒法院判退10694再赔9920.md) | 花13634元给狗治肿瘤，医院用假兽药过期药还隐瞒… | A pet hospital used fake and expired drug… | 医疗健康 | 失败关停 | CN·2026 | 诊疗费13634元｜前期合理检查费2940元｜应返还10694元｜转院治疗费7920元｜宠… |
-| [J074](../cases/07-judgments/J074-租房甲醛超标合同没约定法院照样判解除退7120.md) | 租房甲醛超标合同没约定，法院照样判解除退7120 | A rented flat exceeded formaldehyde limit… | 本地服务 | 失败关停 | CN·2026 | 甲醛检测0.087mg/m³｜检测结果不合格｜押金1800元｜剩余租金5320元｜合计退还… |
-| [J075](../cases/07-judgments/J075-一天没住甲醛超标房东扣着6800不退法院判全还.md) | 一天没住甲醛超标，房东扣着6800不退，法院判全还 | A tenant never moved in because of formal… | 本地服务 | 失败关停 | CN·2026 | 月租金3400元｜保证金3400元｜检测费600元｜起租日次日即解约｜判退租金3400元＋… |
-| [J076](../cases/07-judgments/J076-承诺ENF级却用F4星全屋定制被判退37500再赔112500.md) | 承诺ENF级却用F4星，全屋定制被判退37500再… | A custom furniture store promised ENF-gra… | 零售 | 失败关停 | CN·2026 | 货款37500元｜约定ENF级实木颗粒板｜实际检测为F4星｜退还货款37500元｜三倍赔偿… |
-| [J077](../cases/07-judgments/J077-4.8万定胡桃原木家具到货是坎诺漆法院判三倍赔14.4万.md) | 4.8万定胡桃原木家具到货是坎诺漆，法院判三倍赔1… | A furniture maker substituted cheap wood … | 零售 | 失败关停 | CN·2026 | 合同总价4.8万元｜约定柜门为油漆实木胡桃原木｜实际材质为坎诺漆｜2020-04交付安装｜… |
-| [J078](../cases/07-judgments/J078-3141份虚假检测报告让超标车带病上路检测站负责人获刑.md) | 3141份虚假检测报告让超标车带病上路，检测站负责… | A vehicle inspection manager issued 3,141… | 本地服务 | 失败关停 | CN·2026 | 虚假报告3141份｜OBD模拟器出具1449份｜篡改数据、降低标准出具1692份｜违法所得… |
-| [J093](../cases/07-judgments/J093-8000元唢呐班婚礼前夜拆台正日只来两人法院判退2000再赔4000.md) | 8000元唢呐班婚礼前夜拆台，正日只来两人，法院判… | A wedding band tore down its stage the ni… | 本地服务 | 失败关停 | CN·2026 | 总费用8000元｜已支付6200元｜10月2日23时擅自拆台撤设备｜10月3日婚礼正日仅2… |
-| [J094](../cases/07-judgments/J094-婚礼写错新娘名字吊顶压低30厘米婚庆退1.3万再赔5000.md) | 婚礼把新娘名字写错、吊顶压低30厘米，婚庆公司退1… | A wedding planner misspelled the bride's … | 本地服务 | 失败关停 | CN·2021 | 场地布置费2.6万元｜人员服务费1万余元｜吊顶比预期低30厘米｜T台交接区由30厘米降为5… |
-| [J096](../cases/07-judgments/J096-5.59万羊绒大衣洗出褶皱洗衣公司只肯赔5倍洗费法院判赔1.5万.md) | 5.59万羊绒大衣洗出褶皱，洗衣公司只肯赔5倍洗费… | A 55,900 yuan cashmere coat was damaged i… | 本地服务 | 失败关停 | CN·2024 | 大衣购价55900元｜清洗费158元｜洗衣公司主张按洗费5倍赔偿｜网页理赔细则称单件最高赔… |
-| [J103](../cases/07-judgments/J103-650元换空调主板换的是二手货法院判退650再赔1950.md) | 650元换空调主板，换的是二手货，法院判退650再… | A repair shop installed a used air-condit… | 本地服务 | 失败关停 | CN·2023 | 更换主板收费650元｜二手主板进价比正常价低一半多｜判退650元｜三倍赔偿1950元｜合计… |
-| [J104](../cases/07-judgments/J104-4S店偷换非原厂轮胎4年后年检不过法院判退1127再赔3381.md) | 4S店偷换非原厂轮胎，4年后年检不过，法院判退11… | A 4S dealership quietly fitted a non-orig… | 本地服务 | 失败关停 | CN·2026 | 47项维修共5.2万余元｜左后轮胎收费1127元｜三倍赔偿3381元｜退赔合计4508元｜… |
-| [J106](../cases/07-judgments/J106-15年前2.38万买的墓地已葬着别人法院判赔28万.md) | 15年前2.38万买的墓地已葬着别人，法院判赔28万 | A burial plot bought 15 years earlier had… | 本地服务 | 失败关停 | CN·2025 | 2010年认购价2.38万元｜使用期50年｜2013年被转售、2020年被占用｜诉请35万… |
-| [J108](../cases/07-judgments/J108-2万多元报纯玩团却被带去购物近一小时法院判旅行社违约.md) | 2万多元报纯玩团却被带去购物近一小时，法院判旅行社… | A "pure play" tour took tourists shopping… | 本地服务 | 失败关停 | CN·2026 | 团费2万余元｜产品标注"纯玩、即时确认"｜购物点停留近一小时｜平台规则"违规退一赔一"｜判… |
-| [J113](../cases/07-judgments/J113-0元坐月子交了29800返现停了店关了法院判退23900.md) | "0元坐月子"交了29800，返现停了门店关了，法… | A "zero-cost confinement care" deal cost … | 本地服务 | 失败关停 | CN·2026 | 原价43800元/28天｜实付29800元｜19800元转为商城积分｜10000元分24期… |
-| [J124](../cases/07-judgments/J124-9万二手车表显4.9万实际半年前就9.8万平台判赔10万.md) | 9万二手车表显4.9万，实际半年前就9.8万，平台… | A used-car platform's mileage disclaimer … | 零售 | 失败关停 | CN·2018 | 2016年3月1日购车｜车价9万元｜表显4.9万公里｜交易半年前实际已达9.8万公里｜检测… |
-| [J139](../cases/07-judgments/J139-8980元清北定制辅导只是转发公共网课法院判退8000.md) | 8980元"清北定制辅导"只是转发公共网课，法院判… | A 8,980 yuan "Tsinghua-Peking custom tuto… | 教育 | 失败关停 | CN·2026 | 支付培训费8980元｜宣传专属助教、清北教研定制、全程陪跑｜实际仅微信群转发公共网课链接和… |
-| [J145](../cases/07-judgments/J145-直播间拿白酒新国标对比同行主播临场发挥赔了30万.md) | 直播间拿"白酒新国标"对比同行，主播一句临场发挥赔… | A livestream host's misleading comparison… | 餐饮 | 失败关停 | CN·2026 | 某选直播间粉丝近3000万｜2024年7月直播推销他牌白酒时发表对比言论｜重庆市第一中级人… |
-| [J148](../cases/07-judgments/J148-直播间1.98万买两块翡翠原石切垮了起诉欺诈被全部驳回.md) | 直播间1.98万买两块翡翠原石切垮了，起诉欺诈被全… | A buyer who lost 19,800 yuan on livestrea… | 电商 | 失败关停 | CN·2026 | 两块翡翠原石19800元｜直播间宣称"缅甸天然A货"｜切割前书面声明风险、买家回复"确认切… |
-| [J149](../cases/07-judgments/J149-1.38万报包过班只过一科机构拿出勤率拒退法院判退7000.md) | 1.38万报"包过班"只过一科，机构拿出勤率不足拒… | A guaranteed-pass course refunded only 7,… | 教育 | 失败关停 | CN·2026 | 培训合同13800元｜培训期两年｜约定出勤率95%以上且参加3科考试未过可全退｜实际参加3… |
-| [J150](../cases/07-judgments/J150-1万多买10个疗程降三高理疗用的只是护肤品法院判退一赔三.md) | 1万多元买10个疗程"降三高"理疗，用的只是普通护… | A therapy sold as lowering blood pressure… | 医疗健康 | 失败关停 | CN·2026 | 消费者孙某某60岁｜10个疗程理疗总价1万余元｜宣传"降三高""治疗糖尿病并发症"｜实际仅… |
 
 ## 转型 (36)
 
@@ -1243,7 +1261,7 @@
 | [J007](../cases/07-judgments/J007-蜜桃里加盟骗局300多人被骗5400万主犯判12年.md) | "蜜桃里"加盟骗局：300多人被骗5400万，主犯… | The Mitaoli franchise scam took 54 millio… | 餐饮 | 失败关停 | CN·2026 | 被害人300余名｜骗取加盟费合计5400余万元｜主犯有期徒刑12年｜同案被告人5年｜并处罚… |
 | [J146](../cases/07-judgments/J146-14.7万接手快递驿站过不了户法院判退13.2万.md) | 14.7万接手快递驿站过不了户，收益还打进原老板账… | A courier station could not be transferre… | 物流 | 失败关停 | CN·2022 | 2020年12月24日签转让合同、约定转让费15万元｜实际支付14.7万元｜驿站公众号明确… |
 
-## 资质门槛 (21)
+## 资质门槛 (22)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1268,6 +1286,7 @@
 | [J111](../cases/07-judgments/J111-2.25万的猫被家政开窗坠楼法院判家政担70%赔15750.md) | 2.25万的猫被家政开窗放跑坠楼，法院判家政人员担… | A cleaner left a screen window open and a… | 本地服务 | 失败关停 | CN·2026 | 西伯利亚森林猫购入价17000元｜运费5500元｜合计22500元｜索赔精神损害5000元… |
 | [J112](../cases/07-judgments/J112-2700元全屋保洁把新房玻璃大理石划花法院判家政赔80443.md) | 2700元全屋保洁把新房玻璃大理石划花，家政公司被… | A 2,700 yuan whole-home cleaning scratche… | 本地服务 | 失败关停 | CN·2022 | 保洁费2700元｜业主核算损失98188元｜鉴定实际损失80443元｜鉴定费6000元｜判… |
 | [J147](../cases/07-judgments/J147-14岁玩家密室逃脱摔倒缝针签了风险自担法院仍判商家赔.md) | 14岁玩家密室逃脱摔倒缝针，签了"风险自担"法院仍… | A teenager injured in an escape room won … | 本地服务 | 失败关停 | CN·2026 | 2026年6月25日游玩｜玩家14周岁｜眉弓22毫米撕裂伤、深层肌肉断裂｜各项费用50%共… |
+| [J160](../cases/07-judgments/J160-11岁孩子研学玩高速滑梯摔成九级伤残法院判景区50%机构30%旅行社20%.md) | 11岁孩子研学玩高速滑梯摔成九级伤残，法院判景区5… | A court split liability for a child injur… | 教育 | 失败关停 | CN·2026 | 2025年8月11周岁小王参加研学｜高速滑梯项目致小腿骨折、住院6天｜司法鉴定九级伤残｜索… |
 
 ## 低价陷阱 (18)
 
@@ -1313,7 +1332,7 @@
 | [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
 | [J009](../cases/07-judgments/J009-退伙结算700万写的是草签法院照判必须付.md) | 退伙结算700万写的是草签，法院照判必须付 | A draft-labeled partnership buyout agreem… | 其他 | 失败关停 | CN·2019 | 退伙应分盈余款700万元｜约定分40个月付清｜首期已付17.5万元｜案号(2019)最高法… |
 
-## 劳动纠纷 (8)
+## 劳动纠纷 (9)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1325,6 +1344,7 @@
 | [J133](../cases/07-judgments/J133-员工离职删800条视频126万粉丝掉到不足百万法院判账号归公司.md) | 员工离职删掉800条视频，126万粉丝掉到不足百万… | An employee deleted 800 videos after leav… | 内容媒体 | 失败关停 | CN·2026 | 账号粉丝126万｜发布800余条短视频｜公司累计充值几十万元推广｜账号内剩余虚拟币1万余元… |
 | [J134](../cases/07-judgments/J134-游戏主播跳槽被索赔59万法院按年收入1.2倍判赔14万.md) | 游戏主播跳槽被索赔59万，法院按年收入1.2倍判赔… | A game streamer who jumped platforms was … | 内容媒体 | 失败关停 | CN·2026 | 2024年4月签独家合作协议｜约定违约金300万元｜主播年度直播收入约12万元｜平台索赔5… |
 | [J137](../cases/07-judgments/J137-骑手送餐被撞公司说只是承揽法院认定劳动关系成立.md) | 骑手送餐被撞，公司说只是承揽，法院认定劳动关系成立 | A delivery rider was injured; the court f… | 物流 | 失败关停 | CN·2026 | 2025年3月签配送协议、自备电动车｜2025年5月送餐途中与重型半挂牵引车相撞受伤｜人社… |
+| [J157](../cases/07-judgments/J157-店长连续工作超8小时闭眼3分钟被开除法院判公司赔49572.24元.md) | 店长连续工作超8小时闭眼3分钟被开除，法院判公司赔… | A store manager fired for closing his eye… | 零售 | 失败关停 | CN·2025 | 2024年9月17日20时许闭眼休息约3分钟｜当日已连续工作超8小时｜2024年8月6日店… |
 
 ## 知识产权侵权 (2)
 
