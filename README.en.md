@@ -2,9 +2,9 @@
 
 [中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-![cases](https://img.shields.io/badge/cases-579-D85A30?style=flat-square) ![frameworks](https://img.shields.io/badge/frameworks-234-1D4ED8?style=flat-square) ![chars](https://img.shields.io/badge/text-846k_chars-6B7280?style=flat-square) ![license](https://img.shields.io/badge/license-CC_BY--SA_4.0-0F6E56?style=flat-square) ![llms](https://img.shields.io/badge/llms.txt-ready-534AB7?style=flat-square)
+![cases](https://img.shields.io/badge/cases-589-D85A30?style=flat-square) ![frameworks](https://img.shields.io/badge/frameworks-234-1D4ED8?style=flat-square) ![chars](https://img.shields.io/badge/text-865k_chars-6B7280?style=flat-square) ![license](https://img.shields.io/badge/license-CC_BY--SA_4.0-0F6E56?style=flat-square) ![llms](https://img.shields.io/badge/llms.txt-ready-534AB7?style=flat-square)
 
-**579 businesses, every one with the books kept: what it cost, what it earned, and the exact step where the money ran out.**
+**589 businesses, every one with the books kept: what it cost, what it earned, and the exact step where the money ran out.**
 
 **246 of them (42%) died of the same thing** — building something nobody wanted, and spending the money finding that out.
 
@@ -12,9 +12,9 @@
 
 [Browse by failure mechanism](index/by-mechanism.md) · [By industry](index/by-industry.md) · [By region](index/by-region.md) · [Get the data](data/cases.jsonl) · [Feed a model](llms.txt)
 
-<img src="assets/failure-mechanisms.svg" width="780" alt="Failure mechanisms across 579 cases: product-market fit 246, contract disputes 145, over-scaling 120, cost structure 120, cash-flow crunch 112">
+<img src="assets/failure-mechanisms.svg" width="780" alt="Failure mechanisms across 589 cases: product-market fit 246, contract disputes 155, over-scaling 120, cost structure 120, cash-flow crunch 113">
 
-> **Case bodies are written in Chinese.** The schema, indexes, data files and this README are English; the 579 narratives are Chinese, because that is the gap this atlas fills — Chinese-language, structured, sourced business cases are scarce, while English ones are not.
+> **Case bodies are written in Chinese.** The schema, indexes, data files and this README are English; the 589 narratives are Chinese, because that is the gap this atlas fills — Chinese-language, structured, sourced business cases are scarce, while English ones are not.
 
 ---
 
@@ -24,7 +24,7 @@
 | --- | --- |
 | Read one | [`index/by-mechanism.md`](index/by-mechanism.md) — start with "franchise" or "cash-flow crunch" |
 | A specific cut | [Industry](index/by-industry.md) · [Outcome](index/by-outcome.md) · [Region](index/by-region.md) · [Year](index/by-year.md) |
-| The data | [`data/cases.jsonl`](data/cases.jsonl) — 579 lines, one case per line, all fields |
+| The data | [`data/cases.jsonl`](data/cases.jsonl) — 589 lines, one case per line, all fields |
 | An LLM | Read [`llms.txt`](llms.txt) (1.3 KB) first, then [`llms-full.txt`](llms-full.txt) (1.7 MB) if context allows |
 | A judgement tool | [Browse frameworks by book](index/frameworks-by-book.md) — 234 cards from 43 books and courses |
 
@@ -68,10 +68,10 @@ That third section is deliberate. "Lost 700k" carries very different weight depe
 | [`cases/04-indie-hacker/`](cases/04-indie-hacker/) | 156 | Solo founders and small teams shipping paid products | 2019–2026 |
 | [`cases/05-china-interviews/`](cases/05-china-interviews/) | 69 | Chinese physical businesses: restaurants, franchises, shops, services | 2018–2026 |
 | [`cases/06-starter-story/`](cases/06-starter-story/) | 36 | Small businesses with revenue, startup cost and time-to-launch | 2019–2024 |
-| [`cases/07-judgments/`](cases/07-judgments/) | 160 | Court judgments: franchise, splits, buyback bets, invoices, non-compete, trademark, nominee shares, prepaid cards, construction, used cars, renovation, livestreams, dispatch labour, medical beauty, pets, driving schools, matchmaking agencies, orthodontics, loan brokerage, personal training, maternity care, travel, pet treatment, pet boarding, rental formaldehyde, renovation materials, vehicle inspection, illegal debt collection, domestic placement, photography, rental deposits, renovation add-ons, pet grooming, return abuse, elder care, wedding services, laundry and dry cleaning, broker circumvention, lost parcels, car washing and detailing, appliance repair, funeral services, low-cost tour traps, prepaid card refunds, housekeeping services, confinement centers, pet shipping, early-childhood care, beauty salons, custom furniture, moving logistics, baby-swimming prepaid cards, matchmaking company deregistration, parcels without declared-value insurance, sole-proprietor deregistration, used-car inspection reports, car rentals, e-tickets for performances, hotel bookings, prepaid card transfers, business transfers, foreign objects in food, platform review manipulation, minors' livestream tipping, short-video account ownership, streamer contract buyouts, suggestive livestreaming, livestreamed jade, rider employment status, review-related defamation, online tutoring, subletting, membership auto-renewal, hotel cancellation windows, livestream hotel packages, platform deposit liability, commercial disparagement in livestreams, courier-station transfers, escape-room injuries, rough-jade risk, guaranteed-pass course refunds, therapy sales to the elderly, designated-driver platform liability, homestay deposits, phone repair part swaps, automatic e-signature termination, apartment security, livestream blind boxes, unlawful dismissal, slimming-food tenfold damages, bank-sold insurance, study-tour injuries | 2016–2026 |
+| [`cases/07-judgments/`](cases/07-judgments/) | 170 | Court judgments: franchise, splits, buyback bets, invoices, non-compete, trademark, nominee shares, prepaid cards, construction, used cars, renovation, livestreams, dispatch labour, medical beauty, pets, driving schools, matchmaking agencies, orthodontics, loan brokerage, personal training, maternity care, travel, pet treatment, pet boarding, rental formaldehyde, renovation materials, vehicle inspection, illegal debt collection, domestic placement, photography, rental deposits, renovation add-ons, pet grooming, return abuse, elder care, wedding services, laundry and dry cleaning, broker circumvention, lost parcels, car washing and detailing, appliance repair, funeral services, low-cost tour traps, prepaid card refunds, housekeeping services, confinement centers, pet shipping, early-childhood care, beauty salons, custom furniture, moving logistics, baby-swimming prepaid cards, matchmaking company deregistration, parcels without declared-value insurance, sole-proprietor deregistration, used-car inspection reports, car rentals, e-tickets for performances, hotel bookings, prepaid card transfers, business transfers, foreign objects in food, platform review manipulation, minors' livestream tipping, short-video account ownership, streamer contract buyouts, suggestive livestreaming, livestreamed jade, rider employment status, review-related defamation, online tutoring, subletting, membership auto-renewal, hotel cancellation windows, livestream hotel packages, platform deposit liability, commercial disparagement in livestreams, courier-station transfers, escape-room injuries, rough-jade risk, guaranteed-pass course refunds, therapy sales to the elderly, designated-driver platform liability, homestay deposits, phone repair part swaps, automatic e-signature termination, apartment security, livestream blind boxes, unlawful dismissal, slimming-food tenfold damages, bank-sold insurance, study-tour injuries, financial suitability duties, hidden loan rate clauses, forced app arbitration, critical illness claims, securities fraud model judgments, game account resale, account reclaim theft, sick puppy refunds, treble damage basis | 2016–2026 |
 | [`legacy/articles/`](legacy/articles/) | 95 | Archived early Chinese web entrepreneurship stories, most original links dead | 2000–2012 |
 
-**Totals:** 579 cases · ~846,000 characters of case text · 95 archived articles · 31 countries and regions · 13 industries · 5 outcome types · 19 failure mechanisms.
+**Totals:** 589 cases · ~865,000 characters of case text · 95 archived articles · 31 countries and regions · 13 industries · 5 outcome types · 19 failure mechanisms.
 
 ## Framework cards: the judgement layer
 
@@ -139,7 +139,7 @@ Cases and frameworks are different tools: **cases are evidence, frameworks are j
 
 ## Why this exists
 
-Most startup writing is either a success story with the numbers removed, or a failure story with the cause reduced to "poor management". This atlas is an attempt to do the opposite: take 579 individual businesses, and record for each one **what it cost, what it earned, where the money actually went, and which decision broke it**.
+Most startup writing is either a success story with the numbers removed, or a failure story with the cause reduced to "poor management". This atlas is an attempt to do the opposite: take 589 individual businesses, and record for each one **what it cost, what it earned, where the money actually went, and which decision broke it**.
 
 Two things make this collection unusual:
 
@@ -175,7 +175,7 @@ Two things make this collection unusual:
 
 This is a **derivative work, not a mirror**. Nothing here is copy-pasted: each case is a Chinese rewrite based on previously published reporting, with the original link in the file.
 
-- **Case bodies** (579): [CC BY-SA 4.0](LICENSE). Reuse and adapt with attribution; derivatives keep the same licence.
+- **Case bodies** (589): [CC BY-SA 4.0](LICENSE). Reuse and adapt with attribution; derivatives keep the same licence.
 - **4 cases derived from [`byoungd/up`](https://github.com/byoungd/up)**: that project's text is **CC BY-NC 4.0**, so those 4 are **non-commercial**. See [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md).
 - **Archived articles** (`legacy/`): copyright remains with the original authors and publishers. Included for research and indexing under a notice-and-takedown policy. See [`DISCLAIMER.md`](DISCLAIMER.md).
 
