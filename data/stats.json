@@ -1,5 +1,5 @@
 {
-  "cases": 669,
+  "cases": 679,
   "legacy": 95,
   "by_industry": {
     "software-saas": 198,
@@ -8,23 +8,23 @@
     "logistics": 13,
     "fintech": 27,
     "content-media": 56,
-    "retail": 33,
-    "ecommerce": 41,
+    "retail": 36,
+    "ecommerce": 43,
     "education": 47,
     "hardware": 17,
-    "services": 136,
+    "services": 140,
     "gaming": 8,
-    "healthcare": 16
+    "healthcare": 17
   },
   "by_outcome": {
-    "failure": 438,
+    "failure": 448,
     "pivoted": 14,
     "ongoing": 62,
     "exit": 15,
     "success": 140
   },
   "by_region": {
-    "CN": 315,
+    "CN": 325,
     "US": 108,
     "UK": 24,
     "BE": 5,
@@ -56,6 +56,6 @@
     "ZA": 1,
     "JP": 1
   },
-  "total_body_chars": 997272,
+  "total_body_chars": 1012795,
   "legacy_chars": 2381235
 }
