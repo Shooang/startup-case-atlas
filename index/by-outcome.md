@@ -2,9 +2,9 @@
 
 > 失败、出售、转型、在营，结局决定这案例能讲什么。
 
-> 共 679 个案例。按此维度去重后 5 组。
+> 共 689 个案例。按此维度去重后 5 组。
 
-## 失败关停 (448)
+## 失败关停 (451)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -199,6 +199,9 @@
 | [G694](../cases/05-china-interviews/G694-4.8万充电桩代理背后的85万.md) | 4.8万元只是入场券，充电桩代理背后还有85万元设… | A 48K RMB agency fee turned out to requir… | 本地服务 | 失败关停 | CN·2024 | 代理费4.8万｜首次采购最低10台设备，合计85万｜年运维15-20万｜总部称回本至少3年… |
 | [G695](../cases/05-china-interviews/G695-武汉烤鸭30万接手四个月.md) | 30万接手武汉烤鸭店，4个月后他才知道"直营店"是… | Paid 300K RMB for a Wuhan roast-duck shop… | 餐饮 | 失败关停 | CN·2024 | 总投资近30万｜转让费12万｜月租1.5万｜员工月薪5000元｜首月日营收3000多元｜之… |
 | [G696](../cases/05-china-interviews/G696-合肥小火锅半年亏30万.md) | 被裁后加盟小火锅，加盟费39800元，半年亏掉30万 | Paid 39,800 RMB to join a hotpot chain, l… | 餐饮 | 失败关停 | CN·2025 | 加盟费39800元｜保证金4000元｜管理费5000元/年｜定金2000元｜月租6800元… |
+| [G738](../cases/05-china-interviews/G738-66元一支的雪糕破产清算.md) | 66元一支的雪糕，最后资不抵债破产清算 | A 66-yuan ice cream brand that ended in b… | 餐饮 | 失败关停 | CN·2018 | 2021 年营收 10 亿元、估值一度接近 40 亿元｜2025 年 8 月破产清算获法院… |
+| [G739](../cases/05-china-interviews/G739-融资超100亿累计亏105亿.md) | 融资超100亿，累计亏105亿，前置仓最后关停 | Raised over 10 billion yuan, burned 10.5 … | 电商 | 失败关停 | CN·2014 | 12 轮融资合计超 100 亿元｜2018 至 2021 年累计亏损 105 亿元｜202… |
+| [G741](../cases/05-china-interviews/G741-9448家店五年关到百家退市.md) | 9448家店的女装巨头，五年关到百家退市 | From 9,448 stores to delisting, a fast-fa… | 零售 | 失败关停 | CN·1998 | 2017 年底 9448 家门店｜2018 年营收 101.76 亿元｜2019 年营收 … |
 | [G719](../cases/06-starter-story/G719-多伦多两个人做狗零食.md) | 多伦多两个人做狗零食，做到月入一万五，八年后关掉 | A Toronto couple built a dog treat brand … | 餐饮 | 失败关停 | CA·2015 | 月收入 $15K｜启动成本 未披露（自制起步，宠物展周末卖 $3,000）｜启动耗时 被解… |
 | [G720](../cases/06-starter-story/G720-把腌黄瓜水装进酒瓶.md) | 把腌黄瓜水装进酒瓶，卖给纽约的酒吧 | They raised $11,000 to bottle pickle juic… | 餐饮 | 失败关停 | US·2016 | 月收入 $10K｜启动成本 $11,000（2016 年）｜启动耗时 2016 年投入，2… |
 | [J001](../cases/07-judgments/J001-拆成两份合同收15万法院照样认定是加盟.md) | 拆成两份合同收15万，法院照样认定是加盟，全额退 | Splitting one franchise deal into two con… | 餐饮 | 失败关停 | CN·2019 | 培训服务费15万元｜违约金7000元｜判决返还15万元（100%）｜2019年11月28日… |
@@ -457,7 +460,7 @@
 | [J259](../cases/07-judgments/J259-机票把朋友名字填反了退票被扣553元法院判航司全退.md) | 机票把朋友名字填反了，退票被扣553元，法院判航司… | An airline had to refund a 553 yuan fee a… | 本地服务 | 失败关停 | CN·2026 | 2026年1月通过航司微信小程序购杭州至绵阳机票一张，票价920元｜乘机人姓名误输为"任甲… |
 | [J260](../cases/07-judgments/J260-两款牙膏并排只标一个价签结账多收钱法院认定价格欺诈判赔500.md) | 两款牙膏并排只标一个价签，结账多收钱，法院认定价格… | Two toothpaste tubes under one price tag … | 零售 | 失败关停 | CN·2026 | 两款牙膏并排摆放，"茶洁"牙膏下方放置两个4.5元价签，"草本水晶"牙膏下方没有价签｜这种… |
 
-## 成功在营 (140)
+## 成功在营 (144)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -593,6 +596,10 @@
 | [G669](../cases/05-china-interviews/G669-一单亏6块用一颗糖做到年入5000万.md) | 一单亏6块，月亏40万，他靠一颗糖做到年入5000万 | Lost 6 RMB per order, then built a 50M RM… | 电商 | 成功在营 | CN·2020 | 解酒糖启动资金60多万元｜第一年卖400万元、第二年1500万元、2024年预计突破500… |
 | [G670](../cases/05-china-interviews/G670-36家店发不出工资他自筹600万.md) | 36家店发不出工资，他宁可自己凑600万，也不接受… | Rather than open his books, he raised 6M … | 餐饮 | 成功在营 | CN·2008 | 2008年3万元积蓄＋借款3万元开出第一家店｜2016年36家门店、年营业额4亿元｜201… |
 | [G671](../cases/05-china-interviews/G671-61岁女老板把泡面盖做成11亿.md) | 61岁女老板，把"泡面盖"做成11亿生意，却在上市… | At 61 she turned an e-reader into a 1.1B … | 硬件制造 | 成功在营 | CN·2005 | 2008年带6名骨干第三次创业｜2023至2025年收入8.04亿、10.18亿、11.2… |
+| [G697](../cases/05-china-interviews/G697-3000元刨冰摊到6万家店.md) | 3000元刨冰摊做到6万家店，4元柠檬水怎么赚钱 | From a 3,000-yuan shaved ice stall to 60,… | 餐饮 | 成功在营 | CN·1997 | 起步资金 3000 元（媒体与品牌自述口径）｜2025 年营收 335.6 亿元、归母净利… |
+| [G698](../cases/05-china-interviews/G698-13家店做到235亿.md) | 13家店做到235亿，他把大半利润分给员工 | Thirteen stores, 23.5 billion yuan, and h… | 零售 | 成功在营 | CN·1995 | 2025 年销售额 235 亿元｜2025 年净利约 15 亿元｜2024 年销售 169… |
+| [G699](../cases/05-china-interviews/G699-造假22亿退市五年后营收492亿.md) | 自曝造假22亿退市，五年后营收492亿 | Delisted after a 2.2 billion yuan fraud, … | 餐饮 | 成功在营 | CN·2017 | 2020 年自曝虚增交易约 22 亿元，同年从纳斯达克退市｜2025 年营收 492.88… |
+| [G700](../cases/05-china-interviews/G700-加盟商日分38总部拿62.md) | 加盟商日分38%，总部拿62%，8000家店怎么转 | Franchisees take 38 percent of daily sale… | 零售 | 成功在营 | CN·2013 | 2025 年营收 214.44 亿元、毛利率 45.0%｜MINISO 门店 8151 家… |
 | [G725](../cases/06-starter-story/G725-被裁当天下午他开了个Substack.md) | 被裁员的当天下午，他给自己开了个 Substack | Hours after being laid off, he launched a… | 内容媒体 | 成功在营 | US·2020 | 月收入 $18,400｜启动成本 一顿饭（换一个 logo）｜启动耗时 7 个月追平原薪水… |
 | [G730](../cases/06-starter-story/G730-第一年零收入第二年花一千块买课.md) | 第一年零收入，第二年她花一千块买课 | From zero income to $55,688 a month with … | 内容媒体 | 成功在营 | US·2020 | 月收入 $55,688（2023 年 1-4 月平均）｜启动成本 $1,000 买课＋建站… |
 | [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
@@ -602,7 +609,7 @@
 | [J014](../cases/07-judgments/J014-餐厅倒闭注销了供货商照样追到经营者个人头上.md) | 餐厅倒闭注销了，供货商照样追到经营者个人头上 | The restaurant deregistered, but the supp… | 餐饮 | 成功在营 | CN·2019 | 供货周期2019年6月至2020年5月｜判决给付食材货款28000余元｜餐厅系个体工商户且… |
 | [J028](../cases/07-judgments/J028-总包破产了包工头绕过去直接告发包人拿回472万.md) | 总包破产了，包工头绕过去直接告发包人，拿回472万 | When the contractor went bankrupt the sub… | 其他 | 成功在营 | CN·2019 | 施工合同价3982.21万元｜审定造价40900870元｜发包人已付36171976元｜欠… |
 
-## 结果未定 (62)
+## 结果未定 (64)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -638,6 +645,8 @@
 | [G629](../cases/05-china-interviews/G629-昆明娘惹糕私房甜品.md) | 从露楚到娘惹糕：昆明私房甜品主理人，一天卖三四十份… | Nyonya cake kitchen in Kunming sells 30-4… | 餐饮 | 结果未定 | CN·2020 | 泰式露楚5元/个、一盒10个50元｜斑斓戚风蛋糕靠自然客流一天卖三四十份｜新年礼盒最多订出… |
 | [G630](../cases/05-china-interviews/G630-顺德跨境家居卖家营收腰斩.md) | 四年从3000万做到破亿，一年时间营收腰斩到500… | Cross-border furniture seller grew to 100… | 电商 | 结果未定 | CN·2021 | 2022年营收3000万｜2023年7000万｜2024年破亿｜2025年回落至约5000… |
 | [G674](../cases/05-china-interviews/G674-23家店关到2家卖豪车.md) | 23家店关到2家，他卖掉豪车发工资 | From 23 stores to 2, he sold his luxury c… | 餐饮 | 结果未定 | CN·2016 | 单店估值3000万｜10个城市23家店｜北京20多家店最后剩2家｜100多万的豪车20万出… |
+| [G737](../cases/05-china-interviews/G737-人均40元的西餐利润开始下滑.md) | 人均40元的西餐，利润开始下滑 | Saizeriya's 40-yuan western food hits a p… | 餐饮 | 结果未定 | JP·1967 | 2025 财年全球销售 2567.14 亿日元（约 121 亿元）、净利 111.64 亿… |
+| [G740](../cases/05-china-interviews/G740-2800家店缩到1510家.md) | 2800家店缩到1510家，算法没算对什么 | From 2,800 stores to 1,510, what the algo… | 零售 | 结果未定 | CN·2017 | 2021 年底 2800 家店 → 2022 年 2005 家 → 2024 年 5 月 … |
 | [G702](../cases/06-starter-story/G702-一个月做到一万美元第二个月跑掉一半.md) | 一个月做到一万美元，第二个月跑掉一半客户 | SiteGPT hit $10,000 a month, then lost ha… | 软件与 SaaS | 结果未定 | IN·2023 | 月收入 $15K（访谈时；页面头部标注 $20.8K）｜启动成本 $500｜启动耗时 2-… |
 | [G703](../cases/06-starter-story/G703-放假前一天得知可能被裁他用十天做了个工具.md) | 放假前一天得知可能被裁，他用十天做了个工具 | He built an AI carousel tool in ten days … | 软件与 SaaS | 结果未定 | SE·2023 | 月收入 $5K（访谈时；页面头部标注 $10K）｜启动成本 $0｜启动耗时 10 天｜团队… |
 | [G704](../cases/06-starter-story/G704-免费放24小时换来一千个下载.md) | 免费放 24 小时换来一千个下载，第二天他把价格改… | He gave the boilerplate away for 24 hours… | 软件与 SaaS | 结果未定 | MX·2022 | 月收入 $4.33K（访谈时 $4,380）｜启动成本 $500｜启动耗时 7 天做出 v… |
@@ -669,6 +678,26 @@
 | [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
 | [J006](../cases/07-judgments/J006-15家门店全是加盟商的被罚10万.md) | 15家门店全是加盟商的，不具备"两店一年"，被罚1… | Fifteen outlets were all franchisees', fa… | 其他 | 结果未定 | CN·2021 | 15家门店全部为个体工商户｜罚款10万元｜"两店一年"为法定门槛｜2021年9月检查发现未… |
 
+## 转型存活 (15)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G113](../cases/02-founder-postmortems/G113-Moz回到SEO.md) | Moz大裁员四分之一，回到SEO：一个战略收缩的完… | Moz cut a quarter of staff and returned t… | 软件与 SaaS | 转型存活 | US·2016 | 三轮融资：2007年110万、2012年1800万、2016年1月1000万美元｜年收入r… |
+| [G123](../cases/02-founder-postmortems/G123-访谈了一百三十人还是做错了.md) | 访谈了一百三十人，还是做错了吗 | He interviewed 130 growth marketers befor… | 软件与 SaaS | 转型存活 | FR·2022 | 2021年6月进入YC S21｜访谈130多位增长营销人员｜等候名单1000多人｜上线几周… |
+| [G416](../cases/03-failory/G416-连自己奶奶都不想用.md) | 七个月后他发现，连自己奶奶都不想用 | Seven months in, even his grandmother wou… | 内容媒体 | 转型存活 | US·2017 | 全职7个月｜5条失败原因｜0技术合伙人｜新项目用1条LinkedIn状态＋表格赚到几百美元… |
+| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
+| [G275](../cases/04-indie-hacker/G275-七天做完的模板改成月费.md) | 免费放出 24 小时，1066 人下载；第二天他改… | Free for 24 Hours, 1,066 Downloads, Then … | 软件与 SaaS | 转型存活 | MX·2022 | 月收入 4380 美元｜7 天做出 v0.0.1｜24 小时免费期内 1066 人下载｜改… |
+| [G293](../cases/04-indie-hacker/G293-游戏复盘工具长成SaaS.md) | 从游戏复盘工具长成的服务型SaaS | A Game Review Tool Became an Agency Platf… | 软件与 SaaS | 转型存活 | unknown·2024 | 年收入约160万美元｜3000多个团队使用｜MRR约1.5万美元时再次申请YC｜融资200… |
+| [G435](../cases/04-indie-hacker/G435-六小时写出的押韵工具.md) | 六小时写出的押韵工具，后来长成了一个支付平台 | A Rhyme Tool Built in Six Hours Grew Into… | 金融 | 转型存活 | CN·2017 | 2 小时处理数据 + 4 小时搭网站｜3 天、每天 2 小时｜30 万个词语语料｜上线后日… |
+| [G465](../cases/04-indie-hacker/G465-烧6个月错方向后插件两个月月入1500美元.md) | 烧了6个月做错方向，转型浏览器插件两个月月入150… | Six Months on the Wrong Product, Then $1,… | 软件与 SaaS | 转型存活 | unknown·2022 | 发布两个月月收入1.5K美元｜500名日活用户｜月增长率50%｜注册到付费转化率4%｜第一… |
+| [G606](../cases/05-china-interviews/G606-吃完饭他要造中国OpenAI一个月后改口.md) | 吃完那顿饭他要造中国OpenAI，一个多月后改口了 | Vowed to build China's OpenAI after one d… | 软件与 SaaS | 转型存活 | CN·2023 | 做通用大模型至少需要5000万美金——2000万美金买算力、2000万美金招人、1000万… |
+| [G609](../cases/05-china-interviews/G609-三个月烧200万美金中国第一被下架.md) | 三个月烧完200万美金登顶中国第一，下一秒被下架 | Burned 2M USD in three months to rank fir… | 软件与 SaaS | 转型存活 | unknown·2025 | 首轮融资400万美金（估值1800万美金）｜2023年6月-9月3个月烧了200万美金投流… |
+| [G627](../cases/05-china-interviews/G627-青岛甜品店到文创店.md) | 3万块开甜品店月入3000，转向私域和文创店后，月… | A 30K RMB dessert shop earned 3,000 a mon… | 零售 | 转型存活 | CN·2019 | 甜品店年房租1万、设备投资2万｜起步期月入3000元、有时一天只卖几十块｜私域运营后月赚1… |
+| [G628](../cases/05-china-interviews/G628-广州轰趴别墅到400套民宿.md) | 刷爆信用卡负债30万做轰趴别墅，月纯利30万；疫情… | Built a party-villa business, lost 600K t… | 本地服务 | 转型存活 | CN·2017 | 首套别墅装修预算10万实花30万、刷信用卡负债30万创业｜别墅间夜1800元、月租仅七八千… |
+| [G684](../cases/05-china-interviews/G684-100万美元订单取消之后.md) | 100万美元订单取消之后 | A 1M USD order was cancelled; he sold 30K… | 电商 | 转型存活 | CN·2020 | 取消订单近100万美元｜3万多件镂空蕾丝上衣｜几十万美元胚布｜线上一周卖3万美元｜同行被取… |
+| [G687](../cases/05-china-interviews/G687-长沙奶茶亏200万改炸鸡.md) | 长沙奶茶亏掉200多万，她用3万块、3天改成炸鸡店 | Lost 2M RMB on milk tea, switched to frie… | 餐饮 | 转型存活 | CN·2018 | 单店年营业额最高400多万｜门店最多50多家｜日营业额1万→5000→2000｜累计亏损2… |
+| [G742](../cases/05-china-interviews/G742-一年关260家店亏41.6亿.md) | 一年关260家店亏41.6亿，海底捞怎么活回来 | Haidilao closed 260 stores and lost 4.16 … | 餐饮 | 转型存活 | CN·1994 | 2021 年营收 411.1 亿元、亏损 41.6 亿元｜永久关闭 260 家、停业休整 … |
+
 ## 出售退出 (15)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -688,22 +717,3 @@
 | [G601](../cases/05-china-interviews/G601-浏览器少年被GPT-3逼着卖公司.md) | 高中生靠浏览器赚了三十多万美金，GPT-3 一出他… | High schooler earned 300K USD on a browse… | 软件与 SaaS | 出售退出 | CN·2025 | 猛犸浏览器累计赚三十多万美金｜2009年入行App Store｜2013年word2vec… |
 | [G626](../cases/05-china-interviews/G626-西安7-11便利店四年.md) | 开7-11投了100多万，日销只有预估的三分之一，… | Put 1M RMB into a 7-Eleven, sales a third… | 零售 | 出售退出 | CN·2020 | 开店前投入100多万（租金押金42.25万＋加盟费10万＋保证金20万＋货款押金10万＋装… |
 | [G701](../cases/06-starter-story/G701-七年失败后靠四杯咖啡问出月入6万.md) | 七年失败后，他靠一串咖啡局问出月入 6 万美元的工具 | Seven failed years, dozens of coffee meet… | 软件与 SaaS | 出售退出 | US·2018 | 月收入 $61K（出售前 MRR）｜启动成本 $100｜启动耗时 4 周｜团队 1 人 |
-
-## 转型存活 (14)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G113](../cases/02-founder-postmortems/G113-Moz回到SEO.md) | Moz大裁员四分之一，回到SEO：一个战略收缩的完… | Moz cut a quarter of staff and returned t… | 软件与 SaaS | 转型存活 | US·2016 | 三轮融资：2007年110万、2012年1800万、2016年1月1000万美元｜年收入r… |
-| [G123](../cases/02-founder-postmortems/G123-访谈了一百三十人还是做错了.md) | 访谈了一百三十人，还是做错了吗 | He interviewed 130 growth marketers befor… | 软件与 SaaS | 转型存活 | FR·2022 | 2021年6月进入YC S21｜访谈130多位增长营销人员｜等候名单1000多人｜上线几周… |
-| [G416](../cases/03-failory/G416-连自己奶奶都不想用.md) | 七个月后他发现，连自己奶奶都不想用 | Seven months in, even his grandmother wou… | 内容媒体 | 转型存活 | US·2017 | 全职7个月｜5条失败原因｜0技术合伙人｜新项目用1条LinkedIn状态＋表格赚到几百美元… |
-| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
-| [G275](../cases/04-indie-hacker/G275-七天做完的模板改成月费.md) | 免费放出 24 小时，1066 人下载；第二天他改… | Free for 24 Hours, 1,066 Downloads, Then … | 软件与 SaaS | 转型存活 | MX·2022 | 月收入 4380 美元｜7 天做出 v0.0.1｜24 小时免费期内 1066 人下载｜改… |
-| [G293](../cases/04-indie-hacker/G293-游戏复盘工具长成SaaS.md) | 从游戏复盘工具长成的服务型SaaS | A Game Review Tool Became an Agency Platf… | 软件与 SaaS | 转型存活 | unknown·2024 | 年收入约160万美元｜3000多个团队使用｜MRR约1.5万美元时再次申请YC｜融资200… |
-| [G435](../cases/04-indie-hacker/G435-六小时写出的押韵工具.md) | 六小时写出的押韵工具，后来长成了一个支付平台 | A Rhyme Tool Built in Six Hours Grew Into… | 金融 | 转型存活 | CN·2017 | 2 小时处理数据 + 4 小时搭网站｜3 天、每天 2 小时｜30 万个词语语料｜上线后日… |
-| [G465](../cases/04-indie-hacker/G465-烧6个月错方向后插件两个月月入1500美元.md) | 烧了6个月做错方向，转型浏览器插件两个月月入150… | Six Months on the Wrong Product, Then $1,… | 软件与 SaaS | 转型存活 | unknown·2022 | 发布两个月月收入1.5K美元｜500名日活用户｜月增长率50%｜注册到付费转化率4%｜第一… |
-| [G606](../cases/05-china-interviews/G606-吃完饭他要造中国OpenAI一个月后改口.md) | 吃完那顿饭他要造中国OpenAI，一个多月后改口了 | Vowed to build China's OpenAI after one d… | 软件与 SaaS | 转型存活 | CN·2023 | 做通用大模型至少需要5000万美金——2000万美金买算力、2000万美金招人、1000万… |
-| [G609](../cases/05-china-interviews/G609-三个月烧200万美金中国第一被下架.md) | 三个月烧完200万美金登顶中国第一，下一秒被下架 | Burned 2M USD in three months to rank fir… | 软件与 SaaS | 转型存活 | unknown·2025 | 首轮融资400万美金（估值1800万美金）｜2023年6月-9月3个月烧了200万美金投流… |
-| [G627](../cases/05-china-interviews/G627-青岛甜品店到文创店.md) | 3万块开甜品店月入3000，转向私域和文创店后，月… | A 30K RMB dessert shop earned 3,000 a mon… | 零售 | 转型存活 | CN·2019 | 甜品店年房租1万、设备投资2万｜起步期月入3000元、有时一天只卖几十块｜私域运营后月赚1… |
-| [G628](../cases/05-china-interviews/G628-广州轰趴别墅到400套民宿.md) | 刷爆信用卡负债30万做轰趴别墅，月纯利30万；疫情… | Built a party-villa business, lost 600K t… | 本地服务 | 转型存活 | CN·2017 | 首套别墅装修预算10万实花30万、刷信用卡负债30万创业｜别墅间夜1800元、月租仅七八千… |
-| [G684](../cases/05-china-interviews/G684-100万美元订单取消之后.md) | 100万美元订单取消之后 | A 1M USD order was cancelled; he sold 30K… | 电商 | 转型存活 | CN·2020 | 取消订单近100万美元｜3万多件镂空蕾丝上衣｜几十万美元胚布｜线上一周卖3万美元｜同行被取… |
-| [G687](../cases/05-china-interviews/G687-长沙奶茶亏200万改炸鸡.md) | 长沙奶茶亏掉200多万，她用3万块、3天改成炸鸡店 | Lost 2M RMB on milk tea, switched to frie… | 餐饮 | 转型存活 | CN·2018 | 单店年营业额最高400多万｜门店最多50多家｜日营业额1万→5000→2000｜累计亏损2… |
