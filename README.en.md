@@ -27,6 +27,7 @@
 | The data | [`data/cases.jsonl`](data/cases.jsonl) — 699 lines, one case per line, all fields |
 | An LLM | Read [`llms.txt`](llms.txt) (1.3 KB) first, then [`llms-full.txt`](llms-full.txt) (1.7 MB) if context allows |
 | A judgement tool | [Browse frameworks by book](index/frameworks-by-book.md) — 234 cards from 43 books and courses |
+| Before a decision | [Inversion checklist](checklists/decision-checklist.md) — 15 questions, each traceable to specific cases |
 
 ```bash
 git clone https://github.com/Shooang/startup-case-atlas.git

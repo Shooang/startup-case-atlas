@@ -25,6 +25,7 @@
 | 拿数据 | [`data/cases.jsonl`](data/cases.jsonl)——699 行，每行一个案例，字段齐全 |
 | 喂给模型 | 先读 [`llms.txt`](llms.txt)（1.3 KB），上下文够再上 [`llms-full.txt`](llms-full.txt)（1.7 MB） |
 | 找一个判断工具 | [按书浏览框架卡](index/frameworks-by-book.md)——234 张，从 43 本书与课程里提的 |
+| 做一个决定之前 | [反向检查清单](checklists/decision-checklist.md)——15 个问题，每条都能追到具体案例 |
 
 ```bash
 git clone https://github.com/Shooang/startup-case-atlas.git
