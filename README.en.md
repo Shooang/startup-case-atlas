@@ -2,19 +2,19 @@
 
 [中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-![cases](https://img.shields.io/badge/cases-699-D85A30?style=flat-square) ![frameworks](https://img.shields.io/badge/frameworks-234-1D4ED8?style=flat-square) ![chars](https://img.shields.io/badge/text-1041k_chars-6B7280?style=flat-square) ![license](https://img.shields.io/badge/license-CC_BY--SA_4.0-0F6E56?style=flat-square) ![llms](https://img.shields.io/badge/llms.txt-ready-534AB7?style=flat-square)
+![cases](https://img.shields.io/badge/cases-709-D85A30?style=flat-square) ![frameworks](https://img.shields.io/badge/frameworks-234-1D4ED8?style=flat-square) ![chars](https://img.shields.io/badge/text-1055k_chars-6B7280?style=flat-square) ![license](https://img.shields.io/badge/license-CC_BY--SA_4.0-0F6E56?style=flat-square) ![llms](https://img.shields.io/badge/llms.txt-ready-534AB7?style=flat-square)
 
-**699 businesses, every one with the books kept: what it cost, what it earned, and the exact step where the money ran out.**
+**709 businesses, every one with the books kept: what it cost, what it earned, and the exact step where the money ran out.**
 
-**249 of them (36%) died of the same thing** — building something nobody wanted, and spending the money finding that out.
+**250 of them (35%) died of the same thing** — building something nobody wanted, and spending the money finding that out.
 
 **Plus 234 framework cards** — judgement tools extracted from 43 books and courses. Cases are evidence; frameworks are judgement.
 
 [Browse by failure mechanism](index/by-mechanism.md) · [By industry](index/by-industry.md) · [By region](index/by-region.md) · [Get the data](data/cases.jsonl) · [Feed a model](llms.txt)
 
-<img src="assets/failure-mechanisms.svg" width="780" alt="Failure mechanisms across 699 cases: product-market fit 249, contract disputes 237, over-scaling 132, cost structure 142, cash-flow crunch 128">
+<img src="assets/failure-mechanisms.svg" width="780" alt="Failure mechanisms across 709 cases: product-market fit 250, contract disputes 237, over-scaling 132, cost structure 146, cash-flow crunch 128">
 
-> **Case bodies are written in Chinese.** The schema, indexes, data files and this README are English; the 699 narratives are Chinese, because that is the gap this atlas fills — Chinese-language, structured, sourced business cases are scarce, while English ones are not.
+> **Case bodies are written in Chinese.** The schema, indexes, data files and this README are English; the 709 narratives are Chinese, because that is the gap this atlas fills — Chinese-language, structured, sourced business cases are scarce, while English ones are not.
 
 ---
 
@@ -24,7 +24,7 @@
 | --- | --- |
 | Read one | [`index/by-mechanism.md`](index/by-mechanism.md) — start with "franchise" or "cash-flow crunch" |
 | A specific cut | [Industry](index/by-industry.md) · [Outcome](index/by-outcome.md) · [Region](index/by-region.md) · [Year](index/by-year.md) |
-| The data | [`data/cases.jsonl`](data/cases.jsonl) — 699 lines, one case per line, all fields |
+| The data | [`data/cases.jsonl`](data/cases.jsonl) — 709 lines, one case per line, all fields |
 | An LLM | Read [`llms.txt`](llms.txt) (1.3 KB) first, then [`llms-full.txt`](llms-full.txt) (1.7 MB) if context allows |
 | A judgement tool | [Browse frameworks by book](index/frameworks-by-book.md) — 234 cards from 43 books and courses |
 | Before a decision | [Inversion checklist](checklists/decision-checklist.md) — 15 questions, each traceable to specific cases |
@@ -70,9 +70,10 @@ That third section is deliberate. "Lost 700k" carries very different weight depe
 | [`cases/05-china-interviews/`](cases/05-china-interviews/) | 89 | Chinese physical businesses and listed companies: restaurants, chains, franchises, shops, services | 2018–2026 |
 | [`cases/06-starter-story/`](cases/06-starter-story/) | 36 | Small businesses with revenue, startup cost and time-to-launch | 2019–2024 |
 | [`cases/07-judgments/`](cases/07-judgments/) | 260 | Court judgments: franchise, splits, buyback bets, invoices, non-compete, trademark, nominee shares, prepaid cards, construction, used cars, renovation, livestreams, dispatch labour, medical beauty, pets, driving schools, matchmaking agencies, orthodontics, loan brokerage, personal training, maternity care, travel, pet treatment, pet boarding, rental formaldehyde, renovation materials, vehicle inspection, illegal debt collection, domestic placement, photography, rental deposits, renovation add-ons, pet grooming, return abuse, elder care, wedding services, laundry and dry cleaning, broker circumvention, lost parcels, car washing and detailing, appliance repair, funeral services, low-cost tour traps, prepaid card refunds, housekeeping services, confinement centers, pet shipping, early-childhood care, beauty salons, custom furniture, moving logistics, baby-swimming prepaid cards, matchmaking company deregistration, parcels without declared-value insurance, sole-proprietor deregistration, used-car inspection reports, car rentals, e-tickets for performances, hotel bookings, prepaid card transfers, business transfers, foreign objects in food, platform review manipulation, minors' livestream tipping, short-video account ownership, streamer contract buyouts, suggestive livestreaming, livestreamed jade, rider employment status, review-related defamation, online tutoring, subletting, membership auto-renewal, hotel cancellation windows, livestream hotel packages, platform deposit liability, commercial disparagement in livestreams, courier-station transfers, escape-room injuries, rough-jade risk, guaranteed-pass course refunds, therapy sales to the elderly, designated-driver platform liability, homestay deposits, phone repair part swaps, automatic e-signature termination, apartment security, livestream blind boxes, unlawful dismissal, slimming-food tenfold damages, bank-sold insurance, study-tour injuries, financial suitability duties, hidden loan rate clauses, forced app arbitration, critical illness claims, securities fraud model judgments, game account resale, account reclaim theft, sick puppy refunds, treble damage basis, training installment debt assignment, gym closure successor liability, defective video account functions, livestream authenticity guarantees, refund-without-return disputes, shop sublease disputes, lease-exit renovation removal, pay-when-paid clauses, government-audit settlement, business reputation infringement, named coach replacement, TOEFL score guarantee, membership-tied personal training, unlicensed beauty loan sales, two-day puppy warranty, unlicensed phone-lease financing, overlong charging fire, charging-bay lock faults, defective-title used cars, swapped furniture panels, dance card refund at list price, oral nanny contract arrears, domestic no-refund clause, taekwondo studio closure, sole shareholder liability, overseas tour cancellation, honeymoon tour safety breach, tourist train service defects, lost wedding footage emotional damages, study-abroad authentication and guaranteed admission, salon closure liability, wedding deposit rules, partnership books and exit, uninsured parcel loss, pet boarding burden of proof, wedding photo cancellation, commercial deposit withholding, WeChat reconciliation as settlement, phantom auto-repair items, vehicle sale-leaseback loans, online-store coaching, recruitment-to-training fraud, prepaid maintenance after changing cars, rent losses from delayed renovation, proof of AI-course earnings promises, digital-human customization, cross-border streaming services, shared power-bank equipment, servicing refunds after licence loss, safety-certificate course refunds, void exam-proxy contracts, void no-exam degree contracts, livestream sales-guarantee refunds, livestream exclusivity breaches, certificate-procurement fraud, no-exam licence fraud, unrecorded drone certificates, charger removal by property managers , online-policy exemption clauses, disability-insurance refusals, pre-existing condition findings, trademark agency risk warnings, used EV fire product liability, lifetime battery warranty termination, strata shop leaseback, study-camp shortfalls, dating-coach refunds, cheap eyebrow-tattoo coerced upgrades, counterfeit car-film services, designer-bag cleaning devaluation, sneaker cleaning damage, unsealed air-conditioner wall holes, prescription-glasses refunds, overdue gadget rentals, credit-card installment fees, postpartum meal refunds, misdescribed used phones, seven-day prepaid course refunds, visa agency rejection refunds, dental implant traceability, drain-cleaning price coercion, warranty-period free repairs, group-buy account lending liability, community group-buy rebate traps, housekeeping property damage, prepaid cards after brand-licence expiry, airline ticket name typos, misleading supermarket price tags | 2016–2026 |
+| [`cases/08-cross-domain/`](cases/08-cross-domain/) | 10 | Cross-domain failures: aviation, space, healthcare, chemicals, public policy and success that failed | 1975–2021 |
 | [`legacy/articles/`](legacy/articles/) | 95 | Archived early Chinese web entrepreneurship stories, most original links dead | 2000–2012 |
 
-**Totals:** 699 cases · ~1,041,000 characters of case text · 95 archived articles · 31 countries and regions · 13 industries · 5 outcome types · 20 failure mechanisms.
+**Totals:** 709 cases · ~1,055,000 characters of case text · 95 archived articles · 32 countries and regions · 13 industries · 5 outcome types · 20 failure mechanisms.
 
 ## Framework cards: the judgement layer
 
@@ -140,7 +141,7 @@ Cases and frameworks are different tools: **cases are evidence, frameworks are j
 
 ## Why this exists
 
-Most startup writing is either a success story with the numbers removed, or a failure story with the cause reduced to "poor management". This atlas is an attempt to do the opposite: take 699 individual businesses, and record for each one **what it cost, what it earned, where the money actually went, and which decision broke it**.
+Most startup writing is either a success story with the numbers removed, or a failure story with the cause reduced to "poor management". This atlas is an attempt to do the opposite: take 709 individual businesses, and record for each one **what it cost, what it earned, where the money actually went, and which decision broke it**.
 
 Two things make this collection unusual:
 
@@ -176,7 +177,7 @@ Two things make this collection unusual:
 
 This is a **derivative work, not a mirror**. Nothing here is copy-pasted: each case is a Chinese rewrite based on previously published reporting, with the original link in the file.
 
-- **Case bodies** (699): [CC BY-SA 4.0](LICENSE). Reuse and adapt with attribution; derivatives keep the same licence.
+- **Case bodies** (709): [CC BY-SA 4.0](LICENSE). Reuse and adapt with attribution; derivatives keep the same licence.
 - **4 cases derived from [`byoungd/up`](https://github.com/byoungd/up)**: that project's text is **CC BY-NC 4.0**, so those 4 are **non-commercial**. See [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md).
 - **Archived articles** (`legacy/`): copyright remains with the original authors and publishers. Included for research and indexing under a notice-and-takedown policy. See [`DISCLAIMER.md`](DISCLAIMER.md).
 

@@ -2,7 +2,7 @@
 
 > 按案例发生年份排序，看风口起落。
 
-> 共 699 个案例。按此维度去重后 32 组。
+> 共 709 个案例。按此维度去重后 34 组。
 
 ## 2026 (179)
 
@@ -259,7 +259,7 @@
 | [J146](../cases/07-judgments/J146-14.7万接手快递驿站过不了户法院判退13.2万.md) | 14.7万接手快递驿站过不了户，收益还打进原老板账… | A courier station could not be transferre… | 物流 | 失败关停 | CN·2022 | 2020年12月24日签转让合同、约定转让费15万元｜实际支付14.7万元｜驿站公众号明确… |
 | [J257](../cases/07-judgments/J257-请家政保洁把新房弄得一团糟全屋损失鉴定8万余元家政公司全赔.md) | 请家政保洁把新房弄得一团糟，全屋损失鉴定8万余元，… | A cleaning crew that wrecked a newly reno… | 本地服务 | 失败关停 | CN·2022 | 新房保洁后出现全屋财产损失，经法院委托评估机构鉴定为8万余元｜保洁人员系某家政公司的工作人… |
 
-## 2021 (60)
+## 2021 (61)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -323,6 +323,7 @@
 | [J092](../cases/07-judgments/J092-15万买旅居养老卡一次没用退卡被扣3万法院认了.md) | 15万买旅居养老卡一次没用，退卡被扣3万违约金，法… | A retiree paid 150,000 yuan for a travel-… | 本地服务 | 失败关停 | CN·2021 | 一次性缴纳15万元｜120个月（3600次）｜一次未使用｜约定退卡扣剩余金额20%｜判退1… |
 | [J094](../cases/07-judgments/J094-婚礼写错新娘名字吊顶压低30厘米婚庆退1.3万再赔5000.md) | 婚礼把新娘名字写错、吊顶压低30厘米，婚庆公司退1… | A wedding planner misspelled the bride's … | 本地服务 | 失败关停 | CN·2021 | 场地布置费2.6万元｜人员服务费1万余元｜吊顶比预期低30厘米｜T台交接区由30厘米降为5… |
 | [J098](../cases/07-judgments/J098-看完三套办公室绕开中介签合同公司被判付2.7万居间费.md) | 看完三套办公室绕开中介签合同，公司被判付2.7万居… | A company bypassed its broker after viewi… | 本地服务 | 失败关停 | CN·2021 | 带看2502、2503、2505三套办公室｜未签书面居间合同｜判付居间费27000余元｜最… |
+| [X010](../cases/08-cross-domain/X010-政策把行业清零他用同一批老师做出第二家公司.md) | 政策把整个行业清零，他用同一批老师做出了第二家公司 | When policy wiped out the industry, the s… | 教育 | 转型存活 | CN·2021 | 2021 财年净营收 42.77 亿美元、净利 3.34 亿美元｜2022 财年净营收 3… |
 
 ## 2024 (58)
 
@@ -439,6 +440,52 @@
 | [J115](../cases/07-judgments/J115-1.05万法斗托运被换大巴闷死3倍运费条款无效法院判赔9124.md) | 1.05万法斗托运被换成大巴闷死，3倍运费条款无效… | A 10,500 yuan French bulldog died after a… | 物流 | 失败关停 | CN·2023 | 法斗购入价10500元｜运费688元｜合同约定最高赔3倍运费｜已退运费688元＋两笔137… |
 | [J243](../cases/07-judgments/J243-3800元限量球鞋洗到鞋标掉皮法院判洗护店赔3000还退1000会员费.md) | 3800元限量球鞋洗到鞋标掉皮，法院判洗护店赔30… | A sneaker laundry that wrecked limited-ed… | 本地服务 | 失败关停 | CN·2023 | 消费者在某洗护店充值1000元办会员｜送洗一双联名款球鞋，一周后取鞋发现鞋头凹陷、鞋标掉皮… |
 
+## 2018 (41)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G002](../cases/01-personal-failure/G002-温泉酒店亏掉三千万.md) | 温泉酒店亏掉三千万，他才明白"赚过钱"不等于"懂这… | He lost 30 million yuan on a hot spring h… | 其他 | 失败关停 | CN·2018 | 温泉度假酒店项目亏损约3000万元｜会所项目损失另计｜软件公司同期投入几百万｜酒吧项目初期… |
+| [G114](../cases/02-founder-postmortems/G114-一家失败公司教我的事.md) | 签名还在涨六倍，他们照样关了公司：一场关于"信念"… | Signups grew sixfold in a week and the fo… | 软件与 SaaS | 失败关停 | US·2018 | 经营一年半｜4款应用、100多家公司数千用户使用｜病毒式注册占总注册56%｜Product… |
+| [G121](../cases/02-founder-postmortems/G121-送帐篷上门比自己干贵一倍.md) | 送帐篷上门这件事，外包比自己干贵一倍 | Bevy rented camping gear but delivery cos… | 零售 | 失败关停 | US·2018 | 一个周末露营装备花1000美元｜外包配送成本约为自营的2倍｜配送压缩到一个3小时窗口｜RE… |
+| [G124](../cases/02-founder-postmortems/G124-创业日记避免致命错误.md) | 创业日记：你会犯错，关键是别犯致命的 | Voxgig bet on a 2,558-subscriber newslett… | 软件与 SaaS | 结果未定 | IE·2018 | 通讯订阅2558人（仅10个月）｜打开率12%｜Twitter旧账号670粉、改名后新号3… |
+| [G308](../cases/03-failory/G308-月流水十一万美元被一纸报告停掉自提.md) | 月流水十一万美元，被一纸报告停掉自提 | 110k a month in orders, shut down by a si… | 餐饮 | 失败关停 | CA·2018 | 月流水10万–12.5万美元（周流水约2.5万美元）｜年营收130万美元｜每餐7.99美元… |
+| [G309](../cases/03-failory/G309-二十五万美元做一个非洲版奈飞输给免费.md) | 二十五万美元做一个非洲版奈飞，输给免费 | Spent 250k building an African Netflix, t… | 内容媒体 | 失败关停 | US·2018 | 现金投入25万美元｜片源采购10万美元｜员工9,000美元/月｜服务器1,200美元/月｜… |
+| [G310](../cases/03-failory/G310-搬了三次家第三次把客群搬走了.md) | 搬了三次家，第三次把客群搬走了 | Moved the store three times, and the thir… | 零售 | 失败关停 | AU·2018 | 投入资本10万澳元（首期7.5万+第二年新增合伙人2.5万）｜经营4年｜搬迁3次｜第三处只… |
+| [G314](../cases/03-failory/G314-用比特币奖励发帖的Reddit克隆.md) | 用比特币奖励发帖的 Reddit 克隆，最后算出亏… | A Reddit clone that paid users Bitcoin, a… | 内容媒体 | 失败关停 | US·2018 | 每月约350美元比特币奖励｜前15名分100多美元、第一名约25美元｜实际发出约1-2枚B… |
+| [G315](../cases/03-failory/G315-一万五千美元的上门修车生意.md) | 一万五千美元的上门修车生意，卡在十二个月的复购周期 | Spent 15k on on-demand car repair, stuck … | 本地服务 | 失败关停 | IN·2018 | 自筹约1.5万美元｜总收入约5000美元｜净亏约1万美元｜单个获客成本12美元｜传单覆盖2… |
+| [G325](../cases/03-failory/G325-六百个注册四周清零.md) | 几天六百个注册，四周后一个不剩 | 600 sign-ups in a few days, zero users le… | 软件与 SaaS | 失败关停 | TR·2018 | 8个月做出v1.0｜2个创始人｜几天内600个注册｜4周内用户全流失｜定价10人以内免费、… |
+| [G329](../cases/03-failory/G329-八千总销售只有七百月费.md) | 八千里总销售额，只有七百的月收入 | 8,000 in total sales that worked out to 7… | 教育 | 失败关停 | UK·2018 | 邮件列表1500-2000人｜最初15人付费｜2018年6月底90个付费用户｜总销售800… |
+| [G336](../cases/03-failory/G336-每月五十个注册零个活跃.md) | 连续四个月每月五十个注册，一个活跃用户都没留下 | Fifty sign-ups a month for four months an… | 软件与 SaaS | 失败关停 | IN·2018 | 2018年12月辞职｜投入约5000美元｜一分钱没赚｜连续4个月每月约50个注册｜原有12… |
+| [G361](../cases/03-failory/G361-产品还没上线他先撑不住了.md) | 产品还没上线，他先撑不住了 | Two years on a product that never launche… | 软件与 SaaS | 失败关停 | RU·2018 | 2018年写下项目文档｜做了2年｜定价28美元/月｜总支出略低于1000美元｜未产生任何收… |
+| [G370](../cases/03-failory/G370-收客户一千给高中生七百五.md) | 收客户一千给高中生七百五，他两年亏了一万五 | Charged clients 1,000 dollars, paid stude… | 教育 | 失败关停 | CA·2018 | 网站一单收1000美元、付学生750美元、留250美元管理费｜支出约3.5万美元｜收入约2… |
+| [G390](../cases/03-failory/G390-六百多个用户一场飓风把学校客户全吹走了.md) | 六百多个用户，一场飓风把学校客户全吹走了 | Six hundred users lost when a hurricane w… | 教育 | 失败关停 | unknown·2018 | 用户600+｜开发5个月｜项目总计6-7个月｜飓风后约3个月无电｜Imagine Cup … |
+| [G391](../cases/03-failory/G391-三年做出一个没人回来的产品只因为漏了给助手开账号.md) | 三年做出一个没人回来的产品，只因为漏了“给助手开账… | Three years building event software that … | 软件与 SaaS | 失败关停 | US·2018 | 开发3年｜亏损约2万美元｜月经常性收入80美元｜定价20美元/月｜Facebook广告约6… |
+| [G417](../cases/03-failory/G417-上线那天就是最高点.md) | 上线那天，就是这家游戏公司的最高点 | Launch day was the peak, and the studio w… | 游戏 | 失败关停 | SE·2018 | 2006年前后上线｜上线时数千名玩家付费｜累计收入"数百万"（原文未给币种与年度拆分）｜每… |
+| [G418](../cases/03-failory/G418-样车做好了市场还没到.md) | 样车做好了，市场还没到 | The prototype electric motorcycle was rea… | 硬件制造 | 失败关停 | IN·2018 | 2014年新德里车展原定发布｜原型车阶段｜一台改装雅马哈FZ-06（自研EMS与电池组）｜… |
+| [G419](../cases/03-failory/G419-给死后留言的App四十五个注册.md) | 给死后留言的App，半年做出四十五个注册 | An app for messages after death got 45 si… | 其他 | 失败关停 | unknown·2018 | 开发约半年｜几千次访问｜45个注册｜每月支出约30美元｜总收入0｜定价约30美元/年｜第二… |
+| [G420](../cases/03-failory/G420-四千美元零笔交易.md) | 四千美元，零笔交易 | 4,000 dollars spent and zero transactions… | 其他 | 失败关停 | PK·2018 | 运营1年｜总投入约4,000美元｜Facebook广告前期投入500多美元｜总收入0｜平台… |
+| [G421](../cases/03-failory/G421-二十岁一个人卖T恤先印了一批.md) | 二十岁一个人卖T恤，先印了一批不知道卖给谁的衣服 | At 20 he printed a batch of t-shirts befo… | 电商 | 失败关停 | MX·2018 | 2005年创办｜20岁｜无投资、无商业计划｜一人运营（技术、销售、生产）｜获客靠个人博客+… |
+| [G422](../cases/03-failory/G422-月入八万美元却没留下一个用户邮箱.md) | 月入八万美元，却没留下一个用户邮箱 | 80,000 dollars a month with no email list… | 游戏 | 失败关停 | unknown·2018 | 2007年创办｜第一年末月收入6万–8万美元｜主打产品Metropolis（城市建造模拟）… |
+| [G423](../cases/03-failory/G423-聊了五千个教练签下五十个.md) | 聊了五千个健身教练，签下五十个，还是没人看 | Contacted 5,000 fitness coaches, signed 5… | 内容媒体 | 失败关停 | US·2018 | 项目周期3个月｜开发约6周｜无融资｜联系约5,000名健身从业者｜签约约50位内容创作者｜… |
+| [G424](../cases/03-failory/G424-HR说睡不着但没人有空买.md) | HR都说这痛点让他们睡不着，但没人有空买 | HR said the problem kept them awake, but … | 软件与 SaaS | 失败关停 | unknown·2018 | 50/50股权结构｜正式注册公司并承担法律与会计费用｜试点组十余人｜只试过少量Google… |
+| [G425](../cases/03-failory/G425-四个月卖出四本电子书.md) | 四个月卖出四本电子书 | Four ebooks sold in four months to 1,000 … | 内容媒体 | 失败关停 | unknown·2018 | 4个月卖出4本电子书（平均每月1本）｜每天1,000+页面访问｜日更一篇视频或文章｜电子书… |
+| [G426](../cases/03-failory/G426-把玩具租成Netflix烧在运费上.md) | 把玩具租成Netflix，二十五万美元烧在运费和进… | A toy rental subscription burned 250,000 … | 电商 | 失败关停 | US·2018 | Shark Tank要价10万美元换10%｜最终获O'Leary与Cuban投资｜两轮共融… |
+| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
+| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
+| [G429](../cases/03-failory/G429-二〇〇三年做了个没人需要的P2P.md) | 二〇〇三年做了个P2P产品，没人需要 | In 2003 he built a P2P product that nobod… | 软件与 SaaS | 失败关停 | US·2018 | 2003年启动｜三人分工（本人写代码、一人融资与产品营销、一人设计）｜自筹资金，来自前一家… |
+| [G437](../cases/04-indie-hacker/G437-两个人的插件平台.md) | 两个人的插件平台，做到第三年才拿到钱 | Two Developers Spent Three Years on a Plu… | 软件与 SaaS | 成功在营 | CN·2018 | 2018 年发布｜做了约 3 年｜2020 年融资时"仅够 1 个月"｜2 名开发人员｜1… |
+| [G641](../cases/05-china-interviews/G641-电台主持卖房开雪冰店亏160万.md) | 电台主持辞职卖房开雪冰店，两年亏掉160万 | Sold his house to open a shaved-ice franc… | 餐饮 | 失败关停 | unknown·2018 | 合计亏损160万（含卖房款）｜加盟费+装修+租金前期投入几十万｜最差一天营业额18元｜最好… |
+| [G646](../cases/05-china-interviews/G646-二手车平台假合伙人.md) | 融资被投资方反悔，二手车平台从120人裁到倒闭，我… | When the funding fell through, he learned… | 电商 | 失败关停 | unknown·2018 | 员工从120多人裁到40多人｜公司还欠他4个月工资｜大多数被裁和解散员工没有N+1补偿｜公… |
+| [G661](../cases/05-china-interviews/G661-关掉16家店利润反涨6000万.md) | 关掉16家店，利润反而涨了6000万 | Closed 16 pizza stores in 2019 and profit… | 餐饮 | 成功在营 | CN·2018 | 2015年红杉资本注资6000万元｜2018年为囤榴梿半年筹资8000万元｜2019年主动… |
+| [G687](../cases/05-china-interviews/G687-长沙奶茶亏200万改炸鸡.md) | 长沙奶茶亏掉200多万，她用3万块、3天改成炸鸡店 | Lost 2M RMB on milk tea, switched to frie… | 餐饮 | 转型存活 | CN·2018 | 单店年营业额最高400多万｜门店最多50多家｜日营业额1万→5000→2000｜累计亏损2… |
+| [G738](../cases/05-china-interviews/G738-66元一支的雪糕破产清算.md) | 66元一支的雪糕，最后资不抵债破产清算 | A 66-yuan ice cream brand that ended in b… | 餐饮 | 失败关停 | CN·2018 | 2021 年营收 10 亿元、估值一度接近 40 亿元｜2025 年 8 月破产清算获法院… |
+| [G701](../cases/06-starter-story/G701-七年失败后靠四杯咖啡问出月入6万.md) | 七年失败后，他靠一串咖啡局问出月入 6 万美元的工具 | Seven failed years, dozens of coffee meet… | 软件与 SaaS | 出售退出 | US·2018 | 月收入 $61K（出售前 MRR）｜启动成本 $100｜启动耗时 4 周｜团队 1 人 |
+| [G732](../cases/06-starter-story/G732-他写了半本书才发现没人看书.md) | 他写了半本书，才发现年轻警察根本不看书 | He wrote half a book before learning youn… | 内容媒体 | 结果未定 | US·2018 | 月收入 $3.5K｜启动成本 页面未给金额（自述"成立 LLC 后边做边学"）｜启动耗时 … |
+| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
+| [J004](../cases/07-judgments/J004-广告说一天流水三万多法院认定欺诈19万只拿回5.5万.md) | 广告说"一天流水三万多"，法院认定欺诈，19万只拿… | Ads promised 30,000 daily revenue; court … | 餐饮 | 失败关停 | CN·2018 | 服务费86800元｜代购料款44900元｜装修费55000元｜合计191700元｜配送设备… |
+| [J124](../cases/07-judgments/J124-9万二手车表显4.9万实际半年前就9.8万平台判赔10万.md) | 9万二手车表显4.9万，实际半年前就9.8万，平台… | A used-car platform's mileage disclaimer … | 零售 | 失败关停 | CN·2018 | 2016年3月1日购车｜车价9万元｜表显4.9万公里｜交易半年前实际已达9.8万公里｜检测… |
+| [X001](../cases/08-cross-domain/X001-为了不改培训把安全押在一个传感器上.md) | 为了不改飞行员培训，波音把安全押在一个传感器上 | Boeing bet safety on one sensor to avoid … | 硬件制造 | 失败关停 | US·2018 | 两起空难共 346 人遇难（狮航 189 人、埃航 157 人）｜MCAS 每次飞行只读取… |
+
 ## 2020 (41)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -484,51 +531,6 @@
 | [J021](../cases/07-judgments/J021-替人代持20%股权公司破产被追缴210万出资.md) | 替人代持20%股权，公司破产被追缴210万出资 | Holding 20 percent on paper meant 2.1 mil… | 其他 | 失败关停 | CN·2020 | 代持20%股权、认缴220万元｜小吴认缴880万元（80%）｜注册资本由50万元增至110… |
 | [J022](../cases/07-judgments/J022-培训机构把教室搬远了法院判退2473.97元.md) | 培训机构把教室搬远了，法院判退2473.97元 | A dance school moved its studio far away … | 教育 | 失败关停 | CN·2020 | 培训费3000元｜合同期2020-04-19至2021-04-18｜实际受训至2020-0… |
 | [J025](../cases/07-judgments/J025-十年预付101万做美容没合同没记录法院酌定退50万.md) | 十年预付101万做美容，没合同没记录，法院酌定退5… | A client prepaid over a million for beaut… | 医疗健康 | 失败关停 | CN·2020 | 累计预付1016124.6元｜跨度2013年至2020年｜无书面合同｜消费者诉请返还547… |
-
-## 2018 (40)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G002](../cases/01-personal-failure/G002-温泉酒店亏掉三千万.md) | 温泉酒店亏掉三千万，他才明白"赚过钱"不等于"懂这… | He lost 30 million yuan on a hot spring h… | 其他 | 失败关停 | CN·2018 | 温泉度假酒店项目亏损约3000万元｜会所项目损失另计｜软件公司同期投入几百万｜酒吧项目初期… |
-| [G114](../cases/02-founder-postmortems/G114-一家失败公司教我的事.md) | 签名还在涨六倍，他们照样关了公司：一场关于"信念"… | Signups grew sixfold in a week and the fo… | 软件与 SaaS | 失败关停 | US·2018 | 经营一年半｜4款应用、100多家公司数千用户使用｜病毒式注册占总注册56%｜Product… |
-| [G121](../cases/02-founder-postmortems/G121-送帐篷上门比自己干贵一倍.md) | 送帐篷上门这件事，外包比自己干贵一倍 | Bevy rented camping gear but delivery cos… | 零售 | 失败关停 | US·2018 | 一个周末露营装备花1000美元｜外包配送成本约为自营的2倍｜配送压缩到一个3小时窗口｜RE… |
-| [G124](../cases/02-founder-postmortems/G124-创业日记避免致命错误.md) | 创业日记：你会犯错，关键是别犯致命的 | Voxgig bet on a 2,558-subscriber newslett… | 软件与 SaaS | 结果未定 | IE·2018 | 通讯订阅2558人（仅10个月）｜打开率12%｜Twitter旧账号670粉、改名后新号3… |
-| [G308](../cases/03-failory/G308-月流水十一万美元被一纸报告停掉自提.md) | 月流水十一万美元，被一纸报告停掉自提 | 110k a month in orders, shut down by a si… | 餐饮 | 失败关停 | CA·2018 | 月流水10万–12.5万美元（周流水约2.5万美元）｜年营收130万美元｜每餐7.99美元… |
-| [G309](../cases/03-failory/G309-二十五万美元做一个非洲版奈飞输给免费.md) | 二十五万美元做一个非洲版奈飞，输给免费 | Spent 250k building an African Netflix, t… | 内容媒体 | 失败关停 | US·2018 | 现金投入25万美元｜片源采购10万美元｜员工9,000美元/月｜服务器1,200美元/月｜… |
-| [G310](../cases/03-failory/G310-搬了三次家第三次把客群搬走了.md) | 搬了三次家，第三次把客群搬走了 | Moved the store three times, and the thir… | 零售 | 失败关停 | AU·2018 | 投入资本10万澳元（首期7.5万+第二年新增合伙人2.5万）｜经营4年｜搬迁3次｜第三处只… |
-| [G314](../cases/03-failory/G314-用比特币奖励发帖的Reddit克隆.md) | 用比特币奖励发帖的 Reddit 克隆，最后算出亏… | A Reddit clone that paid users Bitcoin, a… | 内容媒体 | 失败关停 | US·2018 | 每月约350美元比特币奖励｜前15名分100多美元、第一名约25美元｜实际发出约1-2枚B… |
-| [G315](../cases/03-failory/G315-一万五千美元的上门修车生意.md) | 一万五千美元的上门修车生意，卡在十二个月的复购周期 | Spent 15k on on-demand car repair, stuck … | 本地服务 | 失败关停 | IN·2018 | 自筹约1.5万美元｜总收入约5000美元｜净亏约1万美元｜单个获客成本12美元｜传单覆盖2… |
-| [G325](../cases/03-failory/G325-六百个注册四周清零.md) | 几天六百个注册，四周后一个不剩 | 600 sign-ups in a few days, zero users le… | 软件与 SaaS | 失败关停 | TR·2018 | 8个月做出v1.0｜2个创始人｜几天内600个注册｜4周内用户全流失｜定价10人以内免费、… |
-| [G329](../cases/03-failory/G329-八千总销售只有七百月费.md) | 八千里总销售额，只有七百的月收入 | 8,000 in total sales that worked out to 7… | 教育 | 失败关停 | UK·2018 | 邮件列表1500-2000人｜最初15人付费｜2018年6月底90个付费用户｜总销售800… |
-| [G336](../cases/03-failory/G336-每月五十个注册零个活跃.md) | 连续四个月每月五十个注册，一个活跃用户都没留下 | Fifty sign-ups a month for four months an… | 软件与 SaaS | 失败关停 | IN·2018 | 2018年12月辞职｜投入约5000美元｜一分钱没赚｜连续4个月每月约50个注册｜原有12… |
-| [G361](../cases/03-failory/G361-产品还没上线他先撑不住了.md) | 产品还没上线，他先撑不住了 | Two years on a product that never launche… | 软件与 SaaS | 失败关停 | RU·2018 | 2018年写下项目文档｜做了2年｜定价28美元/月｜总支出略低于1000美元｜未产生任何收… |
-| [G370](../cases/03-failory/G370-收客户一千给高中生七百五.md) | 收客户一千给高中生七百五，他两年亏了一万五 | Charged clients 1,000 dollars, paid stude… | 教育 | 失败关停 | CA·2018 | 网站一单收1000美元、付学生750美元、留250美元管理费｜支出约3.5万美元｜收入约2… |
-| [G390](../cases/03-failory/G390-六百多个用户一场飓风把学校客户全吹走了.md) | 六百多个用户，一场飓风把学校客户全吹走了 | Six hundred users lost when a hurricane w… | 教育 | 失败关停 | unknown·2018 | 用户600+｜开发5个月｜项目总计6-7个月｜飓风后约3个月无电｜Imagine Cup … |
-| [G391](../cases/03-failory/G391-三年做出一个没人回来的产品只因为漏了给助手开账号.md) | 三年做出一个没人回来的产品，只因为漏了“给助手开账… | Three years building event software that … | 软件与 SaaS | 失败关停 | US·2018 | 开发3年｜亏损约2万美元｜月经常性收入80美元｜定价20美元/月｜Facebook广告约6… |
-| [G417](../cases/03-failory/G417-上线那天就是最高点.md) | 上线那天，就是这家游戏公司的最高点 | Launch day was the peak, and the studio w… | 游戏 | 失败关停 | SE·2018 | 2006年前后上线｜上线时数千名玩家付费｜累计收入"数百万"（原文未给币种与年度拆分）｜每… |
-| [G418](../cases/03-failory/G418-样车做好了市场还没到.md) | 样车做好了，市场还没到 | The prototype electric motorcycle was rea… | 硬件制造 | 失败关停 | IN·2018 | 2014年新德里车展原定发布｜原型车阶段｜一台改装雅马哈FZ-06（自研EMS与电池组）｜… |
-| [G419](../cases/03-failory/G419-给死后留言的App四十五个注册.md) | 给死后留言的App，半年做出四十五个注册 | An app for messages after death got 45 si… | 其他 | 失败关停 | unknown·2018 | 开发约半年｜几千次访问｜45个注册｜每月支出约30美元｜总收入0｜定价约30美元/年｜第二… |
-| [G420](../cases/03-failory/G420-四千美元零笔交易.md) | 四千美元，零笔交易 | 4,000 dollars spent and zero transactions… | 其他 | 失败关停 | PK·2018 | 运营1年｜总投入约4,000美元｜Facebook广告前期投入500多美元｜总收入0｜平台… |
-| [G421](../cases/03-failory/G421-二十岁一个人卖T恤先印了一批.md) | 二十岁一个人卖T恤，先印了一批不知道卖给谁的衣服 | At 20 he printed a batch of t-shirts befo… | 电商 | 失败关停 | MX·2018 | 2005年创办｜20岁｜无投资、无商业计划｜一人运营（技术、销售、生产）｜获客靠个人博客+… |
-| [G422](../cases/03-failory/G422-月入八万美元却没留下一个用户邮箱.md) | 月入八万美元，却没留下一个用户邮箱 | 80,000 dollars a month with no email list… | 游戏 | 失败关停 | unknown·2018 | 2007年创办｜第一年末月收入6万–8万美元｜主打产品Metropolis（城市建造模拟）… |
-| [G423](../cases/03-failory/G423-聊了五千个教练签下五十个.md) | 聊了五千个健身教练，签下五十个，还是没人看 | Contacted 5,000 fitness coaches, signed 5… | 内容媒体 | 失败关停 | US·2018 | 项目周期3个月｜开发约6周｜无融资｜联系约5,000名健身从业者｜签约约50位内容创作者｜… |
-| [G424](../cases/03-failory/G424-HR说睡不着但没人有空买.md) | HR都说这痛点让他们睡不着，但没人有空买 | HR said the problem kept them awake, but … | 软件与 SaaS | 失败关停 | unknown·2018 | 50/50股权结构｜正式注册公司并承担法律与会计费用｜试点组十余人｜只试过少量Google… |
-| [G425](../cases/03-failory/G425-四个月卖出四本电子书.md) | 四个月卖出四本电子书 | Four ebooks sold in four months to 1,000 … | 内容媒体 | 失败关停 | unknown·2018 | 4个月卖出4本电子书（平均每月1本）｜每天1,000+页面访问｜日更一篇视频或文章｜电子书… |
-| [G426](../cases/03-failory/G426-把玩具租成Netflix烧在运费上.md) | 把玩具租成Netflix，二十五万美元烧在运费和进… | A toy rental subscription burned 250,000 … | 电商 | 失败关停 | US·2018 | Shark Tank要价10万美元换10%｜最终获O'Leary与Cuban投资｜两轮共融… |
-| [G427](../cases/03-failory/G427-八十七单五千四百美元.md) | 两年八十七单，五千四百美元，剩一堆卖不掉的银饰 | 87 orders in two years, 5,450 dollars, an… | 电商 | 转型存活 | FR·2018 | 2012年7月–2014年12月共87单｜收入5,450美元｜投入约3,000美元（首饰库… |
-| [G428](../cases/03-failory/G428-月入二百五十美元的博客一夜归零.md) | 月入二百五十美元的博客，买了外链一夜归零 | A blog earning 250 dollars a month bought… | 内容媒体 | 失败关停 | unknown·2018 | 2011年起步｜月收入250美元（原文标题口径）｜相机售价300–500美元｜单笔联盟佣金… |
-| [G429](../cases/03-failory/G429-二〇〇三年做了个没人需要的P2P.md) | 二〇〇三年做了个P2P产品，没人需要 | In 2003 he built a P2P product that nobod… | 软件与 SaaS | 失败关停 | US·2018 | 2003年启动｜三人分工（本人写代码、一人融资与产品营销、一人设计）｜自筹资金，来自前一家… |
-| [G437](../cases/04-indie-hacker/G437-两个人的插件平台.md) | 两个人的插件平台，做到第三年才拿到钱 | Two Developers Spent Three Years on a Plu… | 软件与 SaaS | 成功在营 | CN·2018 | 2018 年发布｜做了约 3 年｜2020 年融资时"仅够 1 个月"｜2 名开发人员｜1… |
-| [G641](../cases/05-china-interviews/G641-电台主持卖房开雪冰店亏160万.md) | 电台主持辞职卖房开雪冰店，两年亏掉160万 | Sold his house to open a shaved-ice franc… | 餐饮 | 失败关停 | unknown·2018 | 合计亏损160万（含卖房款）｜加盟费+装修+租金前期投入几十万｜最差一天营业额18元｜最好… |
-| [G646](../cases/05-china-interviews/G646-二手车平台假合伙人.md) | 融资被投资方反悔，二手车平台从120人裁到倒闭，我… | When the funding fell through, he learned… | 电商 | 失败关停 | unknown·2018 | 员工从120多人裁到40多人｜公司还欠他4个月工资｜大多数被裁和解散员工没有N+1补偿｜公… |
-| [G661](../cases/05-china-interviews/G661-关掉16家店利润反涨6000万.md) | 关掉16家店，利润反而涨了6000万 | Closed 16 pizza stores in 2019 and profit… | 餐饮 | 成功在营 | CN·2018 | 2015年红杉资本注资6000万元｜2018年为囤榴梿半年筹资8000万元｜2019年主动… |
-| [G687](../cases/05-china-interviews/G687-长沙奶茶亏200万改炸鸡.md) | 长沙奶茶亏掉200多万，她用3万块、3天改成炸鸡店 | Lost 2M RMB on milk tea, switched to frie… | 餐饮 | 转型存活 | CN·2018 | 单店年营业额最高400多万｜门店最多50多家｜日营业额1万→5000→2000｜累计亏损2… |
-| [G738](../cases/05-china-interviews/G738-66元一支的雪糕破产清算.md) | 66元一支的雪糕，最后资不抵债破产清算 | A 66-yuan ice cream brand that ended in b… | 餐饮 | 失败关停 | CN·2018 | 2021 年营收 10 亿元、估值一度接近 40 亿元｜2025 年 8 月破产清算获法院… |
-| [G701](../cases/06-starter-story/G701-七年失败后靠四杯咖啡问出月入6万.md) | 七年失败后，他靠一串咖啡局问出月入 6 万美元的工具 | Seven failed years, dozens of coffee meet… | 软件与 SaaS | 出售退出 | US·2018 | 月收入 $61K（出售前 MRR）｜启动成本 $100｜启动耗时 4 周｜团队 1 人 |
-| [G732](../cases/06-starter-story/G732-他写了半本书才发现没人看书.md) | 他写了半本书，才发现年轻警察根本不看书 | He wrote half a book before learning youn… | 内容媒体 | 结果未定 | US·2018 | 月收入 $3.5K｜启动成本 页面未给金额（自述"成立 LLC 后边做边学"）｜启动耗时 … |
-| [G736](../cases/06-starter-story/G736-他发现自己在别人的地盘上盖房子.md) | 他发现自己在别人的地盘上盖房子 | He moved his audience off Instagram into … | 内容媒体 | 结果未定 | CA·2018 | 月收入 $8.5K｜启动成本 全部用个人积蓄（页面未给具体金额）｜启动耗时 约一年才见到有… |
-| [J004](../cases/07-judgments/J004-广告说一天流水三万多法院认定欺诈19万只拿回5.5万.md) | 广告说"一天流水三万多"，法院认定欺诈，19万只拿… | Ads promised 30,000 daily revenue; court … | 餐饮 | 失败关停 | CN·2018 | 服务费86800元｜代购料款44900元｜装修费55000元｜合计191700元｜配送设备… |
-| [J124](../cases/07-judgments/J124-9万二手车表显4.9万实际半年前就9.8万平台判赔10万.md) | 9万二手车表显4.9万，实际半年前就9.8万，平台… | A used-car platform's mileage disclaimer … | 零售 | 失败关停 | CN·2018 | 2016年3月1日购车｜车价9万元｜表显4.9万公里｜交易半年前实际已达9.8万公里｜检测… |
 
 ## 2025 (39)
 
@@ -646,6 +648,30 @@
 | [G734](../cases/06-starter-story/G734-她花钱买的建议把她带进沟里.md) | 她花钱买的建议，把她带进了沟里 | Paid advice sent her nowhere; mastering P… | 内容媒体 | 成功在营 | CA·2017 | 月收入 $18K（页面字段）／自述净利 $13,000-$25,000｜启动成本 页面未给… |
 | [J057](../cases/07-judgments/J057-1.5万整牙没做完首期7500不退第二笔4500只退4050.md) | 1.5万整牙没做完，首期7500不退，第二笔450… | An unfinished orthodontics case refunded … | 医疗健康 | 失败关停 | CN·2017 | 两次共缴治疗费15000元｜首期7500元｜第二笔4500元｜第二笔仅复诊2次｜判退405… |
 
+## 2016 (19)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G111](../cases/02-founder-postmortems/G111-好好说再见.md) | 上周刚送出第一百万单，今天申请司法重组 | Take Eat Easy delivered 1 million orders,… | 物流 | 失败关停 | BE·2016 | 经营近四年｜团队一年内从10人到160人｜月增长率30%｜累计送达100万单｜合作餐厅45… |
+| [G113](../cases/02-founder-postmortems/G113-Moz回到SEO.md) | Moz大裁员四分之一，回到SEO：一个战略收缩的完… | Moz cut a quarter of staff and returned t… | 软件与 SaaS | 转型存活 | US·2016 | 三轮融资：2007年110万、2012年1800万、2016年1月1000万美元｜年收入r… |
+| [G120](../cases/02-founder-postmortems/G120-第一家创业公司Approkers.md) | 6周做出原型却拖了8个月上线，这家安卓广告网络只活… | A six-week prototype shipped eight months… | 软件与 SaaS | 失败关停 | PK·2016 | 11个月内关停｜6周做出可用原型｜上线延迟8个月｜孵化器项目4个月 |
+| [G328](../cases/03-failory/G328-四年融一百一十万零收入.md) | 四年融到一百一十万美元，做出一个好产品，零收入 | Four years and 1.1m raised for a product … | 硬件制造 | 失败关停 | US·2016 | 四年融资约110万美元｜零收入｜Kickstarter卖出5万美元设备｜2019年股权众筹… |
+| [G367](../cases/03-failory/G367-每个教授都说好没有一个用.md) | 每个教授都说好，没有一个用 | Game studio spent six months pitching pro… | 教育 | 失败关停 | US·2016 | 开发3个月｜又花3个月做人际networking｜美术素材800美元｜其余自制｜首版只有4… |
+| [G371](../cases/03-failory/G371-融了三百万客户全停在试点.md) | 融了三百万，两年只收回十万，客户全停在试点 | Raised 3 million dollars, earned 100,000,… | 软件与 SaaS | 失败关停 | US·2016 | 总融资300万美元（机构225万+亲友75万）｜总收入约10万美元｜月支出6-7万美元｜团… |
+| [G374](../cases/03-failory/G374-融了四百四十万毛利不到一成.md) | 融了四百四十万，毛利不到一成 | Raised 4.4 million dollars with lifetime … | 游戏 | 失败关停 | US·2016 | 总融资440万美元（首轮70万+第二轮370多万）｜总收入超100万美元｜MRR从0到超1… |
+| [G388](../cases/03-failory/G388-六个月写不出的算法比不过农民抬头看一眼.md) | 六个月写不出的算法，比不过农民抬头看一眼 | Six months of satellite algorithms lost t… | 其他 | 失败关停 | NZ·2016 | 项目周期2016年1月至10月｜加速器提供2万美元｜卫星数据约5万美元/年（新西兰口径）｜… |
+| [G394](../cases/03-failory/G394-上线四个月他自己都不愿用.md) | 上线四个月，他自己都不愿用自己的产品 | Four months after launch, the founder wou… | 本地服务 | 失败关停 | UK·2016 | 1人公司｜自筹资金｜全职投入约6个月｜域名支出30英镑（4个域名+1个SSL证书）｜Azu… |
+| [G404](../cases/03-failory/G404-在意营养的人在家做饭.md) | 在意营养的人在家做饭，在外吃饭的人不在意 | People who care about nutrition cook at h… | 餐饮 | 失败关停 | IL·2016 | 2位创始人｜零融资，全自有资金｜每道菜实验室检测约80美元｜餐厅付一道、他们付一道（后改为… |
+| [G407](../cases/03-failory/G407-客户说以后再上.md) | 客户都说这东西该有，然后都说以后再说 | Clients called it useful, then postponed … | 软件与 SaaS | 失败关停 | US·2016 | 2016年10月立项｜2个月做MVP｜4个月找客户｜5-10个试用客户｜一次群发1000人… |
+| [G674](../cases/05-china-interviews/G674-23家店关到2家卖豪车.md) | 23家店关到2家，他卖掉豪车发工资 | From 23 stores to 2, he sold his luxury c… | 餐饮 | 结果未定 | CN·2016 | 单店估值3000万｜10个城市23家店｜北京20多家店最后剩2家｜100多万的豪车20万出… |
+| [G750](../cases/05-china-interviews/G750-市值蒸发98%7年亏68.9亿.md) | 市值蒸发98%，完美日记用7年亏掉68.9亿 | Perfect Diary's parent lost 6.9 billion y… | 电商 | 失败关停 | CN·2016 | 2020 年 11 月纽交所上市，首日市值 122 亿美元、最高约 161 亿美元｜202… |
+| [G720](../cases/06-starter-story/G720-把腌黄瓜水装进酒瓶.md) | 把腌黄瓜水装进酒瓶，卖给纽约的酒吧 | They raised $11,000 to bottle pickle juic… | 餐饮 | 失败关停 | US·2016 | 月收入 $10K｜启动成本 $11,000（2016 年）｜启动耗时 2016 年投入，2… |
+| [G721](../cases/06-starter-story/G721-一辆二手露营车.md) | 一辆二手露营车，上线六周被订满整个夏天 | One used camper van was booked solid for … | 本地服务 | 结果未定 | US·2016 | 月收入 $10K｜启动成本 未披露（自有储蓄 + 第一辆车低息贷款）｜启动耗时 2015 … |
+| [G731](../cases/06-starter-story/G731-他给陌生博主改了三篇文章.md) | 他给陌生博主改了三篇文章，然后等了八个月 | He edited three posts for free and waited… | 本地服务 | 结果未定 | US·2016 | 月收入 $2,000｜启动成本 一个域名＋共享主机（自述"几乎没有前期成本"）｜启动耗时 … |
+| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
+| [J101](../cases/07-judgments/J101-宝马X5洗成花脸洗车店嫌2.7万太贵法院按鉴定判赔1.73万.md) | 宝马X5洗成"大花脸"，洗车店嫌2.7万太贵，法院… | A BMW X5 was scratched during a car wash;… | 本地服务 | 失败关停 | CN·2016 | 宝马X5购车20余天｜4S店报价2.7万元｜资产评估鉴定恢复原状费用17300元｜判赔17… |
+| [X003](../cases/08-cross-domain/X003-Note7换了电池还炸.md) | Note 7 换了电池还炸，因为问题不在电池厂 | Samsung replaced the battery supplier but… | 硬件制造 | 失败关停 | KR·2016 | 全球召回约 250 万部｜2016 年第三季度营业利润 5.2 万亿韩元、同比降 30%｜… |
+
 ## 2013 (18)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -669,30 +695,7 @@
 | [G700](../cases/05-china-interviews/G700-加盟商日分38总部拿62.md) | 加盟商日分38%，总部拿62%，8000家店怎么转 | Franchisees take 38 percent of daily sale… | 零售 | 成功在营 | CN·2013 | 2025 年营收 214.44 亿元、毛利率 45.0%｜MINISO 门店 8151 家… |
 | [G735](../cases/06-starter-story/G735-拳击手写了三年没人看.md) | 拳击手写了三年没人看，直到他只写一件事 | A boxer wrote for three years to no audie… | 内容媒体 | 成功在营 | US·2013 | 月收入 $25K｜启动成本 页面未披露｜启动耗时 页面未披露（2013 年起）｜团队人数 … |
 
-## 2016 (18)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G111](../cases/02-founder-postmortems/G111-好好说再见.md) | 上周刚送出第一百万单，今天申请司法重组 | Take Eat Easy delivered 1 million orders,… | 物流 | 失败关停 | BE·2016 | 经营近四年｜团队一年内从10人到160人｜月增长率30%｜累计送达100万单｜合作餐厅45… |
-| [G113](../cases/02-founder-postmortems/G113-Moz回到SEO.md) | Moz大裁员四分之一，回到SEO：一个战略收缩的完… | Moz cut a quarter of staff and returned t… | 软件与 SaaS | 转型存活 | US·2016 | 三轮融资：2007年110万、2012年1800万、2016年1月1000万美元｜年收入r… |
-| [G120](../cases/02-founder-postmortems/G120-第一家创业公司Approkers.md) | 6周做出原型却拖了8个月上线，这家安卓广告网络只活… | A six-week prototype shipped eight months… | 软件与 SaaS | 失败关停 | PK·2016 | 11个月内关停｜6周做出可用原型｜上线延迟8个月｜孵化器项目4个月 |
-| [G328](../cases/03-failory/G328-四年融一百一十万零收入.md) | 四年融到一百一十万美元，做出一个好产品，零收入 | Four years and 1.1m raised for a product … | 硬件制造 | 失败关停 | US·2016 | 四年融资约110万美元｜零收入｜Kickstarter卖出5万美元设备｜2019年股权众筹… |
-| [G367](../cases/03-failory/G367-每个教授都说好没有一个用.md) | 每个教授都说好，没有一个用 | Game studio spent six months pitching pro… | 教育 | 失败关停 | US·2016 | 开发3个月｜又花3个月做人际networking｜美术素材800美元｜其余自制｜首版只有4… |
-| [G371](../cases/03-failory/G371-融了三百万客户全停在试点.md) | 融了三百万，两年只收回十万，客户全停在试点 | Raised 3 million dollars, earned 100,000,… | 软件与 SaaS | 失败关停 | US·2016 | 总融资300万美元（机构225万+亲友75万）｜总收入约10万美元｜月支出6-7万美元｜团… |
-| [G374](../cases/03-failory/G374-融了四百四十万毛利不到一成.md) | 融了四百四十万，毛利不到一成 | Raised 4.4 million dollars with lifetime … | 游戏 | 失败关停 | US·2016 | 总融资440万美元（首轮70万+第二轮370多万）｜总收入超100万美元｜MRR从0到超1… |
-| [G388](../cases/03-failory/G388-六个月写不出的算法比不过农民抬头看一眼.md) | 六个月写不出的算法，比不过农民抬头看一眼 | Six months of satellite algorithms lost t… | 其他 | 失败关停 | NZ·2016 | 项目周期2016年1月至10月｜加速器提供2万美元｜卫星数据约5万美元/年（新西兰口径）｜… |
-| [G394](../cases/03-failory/G394-上线四个月他自己都不愿用.md) | 上线四个月，他自己都不愿用自己的产品 | Four months after launch, the founder wou… | 本地服务 | 失败关停 | UK·2016 | 1人公司｜自筹资金｜全职投入约6个月｜域名支出30英镑（4个域名+1个SSL证书）｜Azu… |
-| [G404](../cases/03-failory/G404-在意营养的人在家做饭.md) | 在意营养的人在家做饭，在外吃饭的人不在意 | People who care about nutrition cook at h… | 餐饮 | 失败关停 | IL·2016 | 2位创始人｜零融资，全自有资金｜每道菜实验室检测约80美元｜餐厅付一道、他们付一道（后改为… |
-| [G407](../cases/03-failory/G407-客户说以后再上.md) | 客户都说这东西该有，然后都说以后再说 | Clients called it useful, then postponed … | 软件与 SaaS | 失败关停 | US·2016 | 2016年10月立项｜2个月做MVP｜4个月找客户｜5-10个试用客户｜一次群发1000人… |
-| [G674](../cases/05-china-interviews/G674-23家店关到2家卖豪车.md) | 23家店关到2家，他卖掉豪车发工资 | From 23 stores to 2, he sold his luxury c… | 餐饮 | 结果未定 | CN·2016 | 单店估值3000万｜10个城市23家店｜北京20多家店最后剩2家｜100多万的豪车20万出… |
-| [G750](../cases/05-china-interviews/G750-市值蒸发98%7年亏68.9亿.md) | 市值蒸发98%，完美日记用7年亏掉68.9亿 | Perfect Diary's parent lost 6.9 billion y… | 电商 | 失败关停 | CN·2016 | 2020 年 11 月纽交所上市，首日市值 122 亿美元、最高约 161 亿美元｜202… |
-| [G720](../cases/06-starter-story/G720-把腌黄瓜水装进酒瓶.md) | 把腌黄瓜水装进酒瓶，卖给纽约的酒吧 | They raised $11,000 to bottle pickle juic… | 餐饮 | 失败关停 | US·2016 | 月收入 $10K｜启动成本 $11,000（2016 年）｜启动耗时 2016 年投入，2… |
-| [G721](../cases/06-starter-story/G721-一辆二手露营车.md) | 一辆二手露营车，上线六周被订满整个夏天 | One used camper van was booked solid for … | 本地服务 | 结果未定 | US·2016 | 月收入 $10K｜启动成本 未披露（自有储蓄 + 第一辆车低息贷款）｜启动耗时 2015 … |
-| [G731](../cases/06-starter-story/G731-他给陌生博主改了三篇文章.md) | 他给陌生博主改了三篇文章，然后等了八个月 | He edited three posts for free and waited… | 本地服务 | 结果未定 | US·2016 | 月收入 $2,000｜启动成本 一个域名＋共享主机（自述"几乎没有前期成本"）｜启动耗时 … |
-| [J008](../cases/07-judgments/J008-四人合伙做公众号散伙账号估值从400万砍到340万.md) | 四人合伙做公众号年入300万，散伙时账号估值从40… | Four partners ran a public account earnin… | 内容媒体 | 失败关停 | CN·2016 | 评估价值400万元｜法院酌定340万元｜赵某向三合伙人各补偿85万元｜截至2017年7月累… |
-| [J101](../cases/07-judgments/J101-宝马X5洗成花脸洗车店嫌2.7万太贵法院按鉴定判赔1.73万.md) | 宝马X5洗成"大花脸"，洗车店嫌2.7万太贵，法院… | A BMW X5 was scratched during a car wash;… | 本地服务 | 失败关停 | CN·2016 | 宝马X5购车20余天｜4S店报价2.7万元｜资产评估鉴定恢复原状费用17300元｜判赔17… |
-
-## 2015 (14)
+## 2015 (16)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,6 +713,24 @@
 | [G719](../cases/06-starter-story/G719-多伦多两个人做狗零食.md) | 多伦多两个人做狗零食，做到月入一万五，八年后关掉 | A Toronto couple built a dog treat brand … | 餐饮 | 失败关停 | CA·2015 | 月收入 $15K｜启动成本 未披露（自制起步，宠物展周末卖 $3,000）｜启动耗时 被解… |
 | [G723](../cases/06-starter-story/G723-用一辆自行车烘咖啡豆.md) | 用一辆自行车烘咖啡豆，在育空卖到月入七千五 | He roasted coffee on a bicycle and reache… | 餐饮 | 结果未定 | CA·2015 | 月收入 $7.5K｜启动成本 第一套烘焙装置 $11（两只不锈钢滤网 + 一根烤热狗的杆）… |
 | [G729](../cases/06-starter-story/G729-八个月才一千次播放.md) | 八个月才一千次播放，他每天五点起来拍 | Eight months in he had 1,000 views; three… | 内容媒体 | 结果未定 | US·2015 | 月收入 $6K（页面字段）／正文自述约 $7,000｜启动成本 一部 iPhone（衣服本… |
+| [X004](../cases/08-cross-domain/X004-做不到不是可选项时作弊成了技术方案.md) | 当"做不到"不是一个可选项，作弊就变成了技术方案 | When saying "we cannot meet the standard"… | 硬件制造 | 失败关停 | DE·2015 | 全球约 1100 万辆柴油车涉及｜美国涉及约 48.2 万辆｜2015 年税后净亏 13.… |
+| [X005](../cases/08-cross-domain/X005-没有资质的公司拿到了全部许可.md) | 一家没有资质的公司，拿到了存放危险品的全部许可 | An unqualified company obtained every per… | 物流 | 失败关停 | CN·2015 | 165 人遇难（消防人员 110 人）｜8 人失踪、798 人受伤｜304 幢建筑、124… |
+
+## 2010 (11)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G105](../cases/02-founder-postmortems/G105-给自己做了九个月的产品.md) | 九个月做出一个产品，第一个用户是自己 | He spent nine months building a product w… | 软件与 SaaS | 失败关停 | US·2010 | 2008年初启动｜开发9个月｜替代工具每项不到100美元/月｜定价500到1000美元/月… |
+| [G106](../cases/02-founder-postmortems/G106-两个程序员开的公司.md) | 两个程序员开的公司，没人愿意负责做生意 | Two programmers built a company where nob… | 软件与 SaaS | 失败关停 | US·2010 | 三位成员分布在两个州和一个特区｜平均每周结对编程不足一天｜每日站会加每周复盘会｜每几个月全… |
+| [G359](../cases/03-failory/G359-能一个月造出一个Quora.md) | 能一个月造出一个 Quora，于是六年什么都没做成 | Could build a Quora clone in a month, and… | 软件与 SaaS | 失败关停 | IN·2010 | 2010年成立｜2016年关闭｜团队最多27人｜服务业务收入约30万美元｜融资10万美元｜… |
+| [G395](../cases/03-failory/G395-五千英镑启动金刚好够他不着急.md) | 五千英镑启动金，刚好够让他不着急 | 5,000 pounds of seed money was just enoug… | 本地服务 | 失败关停 | UK·2010 | 1人公司｜自有资金5000英镑｜峰值收入2500英镑（原文未注明统计周期）｜营销顾问费40… |
+| [G399](../cases/03-failory/G399-他只愿意写代码偏偏做的是营销工具.md) | 他只愿意写代码，偏偏做的是营销工具 | A developer who only wanted to code built… | 软件与 SaaS | 结果未定 | CA·2010 | 1人开发｜免费产品｜服务至今仍在线｜竞品为 Mailchimp 一类平台｜原文未披露用户数… |
+| [G402](../cases/03-failory/G402-几万活跃用户一分钱收不上来.md) | 几万活跃用户，一分钱收不上来 | Tens of thousands of active users and not… | 金融 | 失败关停 | US·2010 | 1人开发｜一个周末做出原型｜上线数周后联系媒体｜6周后被 LifeHacker 报道｜用户… |
+| [G403](../cases/03-failory/G403-两个人的预算去撬一个不想改的行业.md) | 两个人的预算，去撬一个不想改的行业 | Two founders with a small budget tried to… | 其他 | 失败关停 | US·2010 | 兄弟二人＋小预算｜对租客免费｜向中介收挂牌费｜需1名全职人员手工维护房源｜只有少数中介愿意… |
+| [G405](../cases/03-failory/G405-产品长在别人的接口上.md) | 产品长在别人的接口上，客户却觉得那家平台早晚会自己做 | A 2 million dollar product built on Sales… | 软件与 SaaS | 失败关停 | SE·2010 | 融资200万美元｜做了4年｜前一家公司180人｜出货覆盖全球12%以上手机｜前公司被1.5… |
+| [G745](../cases/05-china-interviews/G745-一年从371亿到腰斩.md) | 一年从371亿到腰斩，LABUBU教会市场的三件事 | Pop Mart went from 37 billion yuan to a h… | 零售 | 成功在营 | CN·2010 | 2025 年营收 371.2 亿元、同比增 184.7%｜经调整净利润 130.8 亿元、… |
+| [G733](../cases/06-starter-story/G733-每天两小时他写了八年.md) | 每天两小时，他写了八年才做到两千五 | Eight years of two-hour days turned how-t… | 内容媒体 | 结果未定 | IN·2010 | 月收入 $2.8K（页面字段）／正文自述年入 $30,000｜启动成本 域名＋自托管（自述… |
+| [X009](../cases/08-cross-domain/X009-赢了搜索的百分之七十输掉下一个入口.md) | 赢了搜索的百分之七十，输掉了下一个入口 | Baidu won seventy percent of search and l… | 内容媒体 | 结果未定 | CN·2010 | 2011 年 3 月市值约 460 亿美元、一度超过腾讯成为中国市值最高的互联网公司｜20… |
 
 ## 2014 (10)
 
@@ -725,21 +746,6 @@
 | [G665](../cases/05-china-interviews/G665-烧光3000万8家茶馆关掉6家.md) | 六年四次创业，烧光3000万，8家茶馆关掉6家 | Four startups in six years burned 30M RMB… | 餐饮 | 失败关停 | CN·2014 | 六年四次创业累计投入超3000万元｜第一次创业录一门精品课成本10万到三四十万元｜第二次拿… |
 | [G739](../cases/05-china-interviews/G739-融资超100亿累计亏105亿.md) | 融资超100亿，累计亏105亿，前置仓最后关停 | Raised over 10 billion yuan, burned 10.5 … | 电商 | 失败关停 | CN·2014 | 12 轮融资合计超 100 亿元｜2018 至 2021 年累计亏损 105 亿元｜202… |
 | [G727](../cases/06-starter-story/G727-第一年每月五十块.md) | 第一年每月五十块，一封陌生邮件改了走向 | A Girl Scout leader turned lesson PDFs in… | 内容媒体 | 结果未定 | US·2014 | 月收入 $4.5K（页面字段）／自述 $5,000-$8,000｜启动成本 一个域名（主机… |
-
-## 2010 (10)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G105](../cases/02-founder-postmortems/G105-给自己做了九个月的产品.md) | 九个月做出一个产品，第一个用户是自己 | He spent nine months building a product w… | 软件与 SaaS | 失败关停 | US·2010 | 2008年初启动｜开发9个月｜替代工具每项不到100美元/月｜定价500到1000美元/月… |
-| [G106](../cases/02-founder-postmortems/G106-两个程序员开的公司.md) | 两个程序员开的公司，没人愿意负责做生意 | Two programmers built a company where nob… | 软件与 SaaS | 失败关停 | US·2010 | 三位成员分布在两个州和一个特区｜平均每周结对编程不足一天｜每日站会加每周复盘会｜每几个月全… |
-| [G359](../cases/03-failory/G359-能一个月造出一个Quora.md) | 能一个月造出一个 Quora，于是六年什么都没做成 | Could build a Quora clone in a month, and… | 软件与 SaaS | 失败关停 | IN·2010 | 2010年成立｜2016年关闭｜团队最多27人｜服务业务收入约30万美元｜融资10万美元｜… |
-| [G395](../cases/03-failory/G395-五千英镑启动金刚好够他不着急.md) | 五千英镑启动金，刚好够让他不着急 | 5,000 pounds of seed money was just enoug… | 本地服务 | 失败关停 | UK·2010 | 1人公司｜自有资金5000英镑｜峰值收入2500英镑（原文未注明统计周期）｜营销顾问费40… |
-| [G399](../cases/03-failory/G399-他只愿意写代码偏偏做的是营销工具.md) | 他只愿意写代码，偏偏做的是营销工具 | A developer who only wanted to code built… | 软件与 SaaS | 结果未定 | CA·2010 | 1人开发｜免费产品｜服务至今仍在线｜竞品为 Mailchimp 一类平台｜原文未披露用户数… |
-| [G402](../cases/03-failory/G402-几万活跃用户一分钱收不上来.md) | 几万活跃用户，一分钱收不上来 | Tens of thousands of active users and not… | 金融 | 失败关停 | US·2010 | 1人开发｜一个周末做出原型｜上线数周后联系媒体｜6周后被 LifeHacker 报道｜用户… |
-| [G403](../cases/03-failory/G403-两个人的预算去撬一个不想改的行业.md) | 两个人的预算，去撬一个不想改的行业 | Two founders with a small budget tried to… | 其他 | 失败关停 | US·2010 | 兄弟二人＋小预算｜对租客免费｜向中介收挂牌费｜需1名全职人员手工维护房源｜只有少数中介愿意… |
-| [G405](../cases/03-failory/G405-产品长在别人的接口上.md) | 产品长在别人的接口上，客户却觉得那家平台早晚会自己做 | A 2 million dollar product built on Sales… | 软件与 SaaS | 失败关停 | SE·2010 | 融资200万美元｜做了4年｜前一家公司180人｜出货覆盖全球12%以上手机｜前公司被1.5… |
-| [G745](../cases/05-china-interviews/G745-一年从371亿到腰斩.md) | 一年从371亿到腰斩，LABUBU教会市场的三件事 | Pop Mart went from 37 billion yuan to a h… | 零售 | 成功在营 | CN·2010 | 2025 年营收 371.2 亿元、同比增 184.7%｜经调整净利润 130.8 亿元、… |
-| [G733](../cases/06-starter-story/G733-每天两小时他写了八年.md) | 每天两小时，他写了八年才做到两千五 | Eight years of two-hour days turned how-t… | 内容媒体 | 结果未定 | IN·2010 | 月收入 $2.8K（页面字段）／正文自述年入 $30,000｜启动成本 域名＋自托管（自述… |
 
 ## 2009 (8)
 
@@ -783,6 +789,13 @@
 | [G117](../cases/02-founder-postmortems/G117-十万人注册创始人自己只有五个计划.md) | 十万人注册，创始人自己只有五个计划 | Plancast signed up 100,000 people while i… | 软件与 SaaS | 失败关停 | US·2012 | 做了近三年｜10万人注册｜每月23万人访问｜创始人自己两年分享500个计划，同期发推280… |
 | [G668](../cases/05-china-interviews/G668-一份英文文件让他背上7000万美金.md) | 上市前一晚签的一份英文文件，让他背上7000万美元 | One English document signed the night bef… | 软件与 SaaS | 失败关停 | CN·2012 | 2020年纳斯达克上市、两年后退市｜产品注册用户4000万、日活约200万｜持股约40%｜… |
 
+## 2005 (2)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G671](../cases/05-china-interviews/G671-61岁女老板把泡面盖做成11亿.md) | 61岁女老板，把"泡面盖"做成11亿生意，却在上市… | At 61 she turned an e-reader into a 1.1B … | 硬件制造 | 成功在营 | CN·2005 | 2008年带6名骨干第三次创业｜2023至2025年收入8.04亿、10.18亿、11.2… |
+| [X006](../cases/08-cross-domain/X006-为了评上资质把病人弄丢了.md) | 为了评上一个资质，医院把指标做到了，把病人弄丢了 | A hospital hit its targets and lost its p… | 医疗健康 | 失败关停 | UK·2005 | 2005-2008 年间约 400 至 1200 例超额死亡（不同统计口径）｜急诊四小时等… |
+
 ## 1995 (2)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -797,6 +810,13 @@
 | [G742](../cases/05-china-interviews/G742-一年关260家店亏41.6亿.md) | 一年关260家店亏41.6亿，海底捞怎么活回来 | Haidilao closed 260 stores and lost 4.16 … | 餐饮 | 转型存活 | CN·1994 | 2021 年营收 411.1 亿元、亏损 41.6 亿元｜永久关闭 260 家、停业休整 … |
 | [G744](../cases/05-china-interviews/G744-5块钱饮料做到208亿.md) | 一瓶5块钱的饮料做到208亿，东鹏怎么把红牛拉下销… | How Dongpeng beat Red Bull in China with … | 餐饮 | 成功在营 | CN·1994 | 2025 年营收 208.75 亿元、同比增 31.80%｜归母净利润 44.15 亿元、… |
 
+## 2007 (2)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [G714](../cases/06-starter-story/G714-在爱尔兰小镇印照片.md) | 在爱尔兰小镇印照片，做到月入三万五 | He built a photo printing business in an … | 电商 | 结果未定 | IE·2007 | 月收入 $35K（峰值 $50K）｜启动成本 未披露（卖房所得作种子资金）｜启动耗时 20… |
+| [X008](../cases/08-cross-domain/X008-诺基亚工程师早就做出了触屏机.md) | 诺基亚的工程师早就做出了触屏机，输的是"我们靠键盘… | Nokia engineers built touchscreens, the c… | 硬件制造 | 出售退出 | FI·2007 | 2007 年前后全球手机市场份额约四成｜2013 年 9 月宣布以 54.4 亿欧元出售设… |
+
 ## 2006 (1)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
@@ -808,12 +828,6 @@
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [G115](../cases/02-founder-postmortems/G115-融了3800万美元一年烧回原点.md) | 融了3800万美元，一年后把公司烧回原点 | ArsDigita raised $38 million and burned b… | 软件与 SaaS | 失败关停 | US·2001 | 起步资金1万美元｜年化收入2000万美元｜1999年增长约1000%｜2000年3月融资3… |
-
-## 2005 (1)
-
-| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [G671](../cases/05-china-interviews/G671-61岁女老板把泡面盖做成11亿.md) | 61岁女老板，把"泡面盖"做成11亿生意，却在上市… | At 61 she turned an e-reader into a 1.1B … | 硬件制造 | 成功在营 | CN·2005 | 2008年带6名骨干第三次创业｜2023至2025年收入8.04亿、10.18亿、11.2… |
 
 ## 2000 (1)
 
@@ -857,8 +871,14 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [G749](../cases/05-china-interviews/G749-卖身国企四年后5814万利润.md) | 卖身国企四年后，苏宁靠卖资产做出5814万利润 | Suning reported a tiny profit only after … | 零售 | 失败关停 | CN·1990 | 2021 年营收 1389.04 亿元（-44.94%）、归母亏损 432.65 亿元｜2… |
 
-## 2007 (1)
+## 1986 (1)
 
 | ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [G714](../cases/06-starter-story/G714-在爱尔兰小镇印照片.md) | 在爱尔兰小镇印照片，做到月入三万五 | He built a photo printing business in an … | 电商 | 结果未定 | IE·2007 | 月收入 $35K（峰值 $50K）｜启动成本 未披露（卖房所得作种子资金）｜启动耗时 20… |
+| [X002](../cases/08-cross-domain/X002-发射前夜工程师说不能飞.md) | 发射前夜工程师说不能飞，管理层问的是"你什么时候能… | Engineers said no, managers asked for a d… | 其他 | 失败关停 | US·1986 | 7 名宇航员遇难｜升空 73 秒后解体｜此前 O 型环已有多次侵蚀记录｜发射时气温约 -1… |
+
+## 1975 (1)
+
+| ID | 标题 | 英文标题 | 行业 | 结局 | 地区·年份 | 关键数字 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [X007](../cases/08-cross-domain/X007-数码相机是柯达发明的柯达却死在胶卷上.md) | 数码相机是柯达发明的，柯达却死在胶卷上 | Kodak invented the digital camera and die… | 硬件制造 | 失败关停 | US·1975 | 1975 年柯达实验室造出世界第一台数码相机｜1990 年代中期年营收接近 160 亿美元… |

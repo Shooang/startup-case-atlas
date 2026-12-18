@@ -1,32 +1,32 @@
 {
-  "cases": 699,
+  "cases": 709,
   "legacy": 95,
   "by_industry": {
     "software-saas": 198,
-    "other": 23,
+    "other": 24,
     "food-beverage": 62,
-    "logistics": 13,
+    "logistics": 14,
     "fintech": 27,
-    "content-media": 56,
+    "content-media": 57,
     "retail": 45,
     "ecommerce": 45,
-    "education": 47,
-    "hardware": 18,
+    "education": 48,
+    "hardware": 23,
     "services": 140,
     "gaming": 8,
-    "healthcare": 17
+    "healthcare": 18
   },
   "by_outcome": {
-    "failure": 456,
-    "pivoted": 15,
-    "ongoing": 64,
-    "exit": 15,
+    "failure": 463,
+    "pivoted": 16,
+    "ongoing": 65,
+    "exit": 16,
     "success": 149
   },
   "by_region": {
-    "CN": 344,
-    "US": 108,
-    "UK": 24,
+    "CN": 347,
+    "US": 111,
+    "UK": 25,
     "BE": 5,
     "unknown": 131,
     "PK": 2,
@@ -34,7 +34,7 @@
     "FR": 7,
     "IE": 2,
     "SG": 3,
-    "DE": 5,
+    "DE": 6,
     "AU": 4,
     "IN": 14,
     "TH": 1,
@@ -54,8 +54,10 @@
     "VN": 2,
     "UA": 2,
     "JP": 2,
-    "ZA": 1
+    "ZA": 1,
+    "KR": 1,
+    "FI": 1
   },
-  "total_body_chars": 1041289,
+  "total_body_chars": 1054893,
   "legacy_chars": 2381235
 }
