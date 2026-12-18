@@ -73,7 +73,9 @@ That third section is deliberate. "Lost 700k" carries very different weight depe
 | [`cases/08-cross-domain/`](cases/08-cross-domain/) | 10 | Cross-domain failures: aviation, space, healthcare, chemicals, public policy and success that failed | 1975–2021 |
 | [`legacy/articles/`](legacy/articles/) | 95 | Archived early Chinese web entrepreneurship stories, most original links dead | 2000–2012 |
 
-**Totals:** 709 cases · ~1,055,000 characters of case text · 95 archived articles · 32 countries and regions · 13 industries · 5 outcome types · 20 failure mechanisms.
+**Totals:** 709 cases · ~1,055,000 characters of case text · 95 archived articles · 32 countries and regions · 13 industries · 5 outcome types · 28 failure mechanisms.
+
+The 28 mechanisms fall into three groups: 12 operating mechanisms (demand mismatch, cash-flow crunch, over-scaling…), 8 dispute and compliance types (contract disputes, false advertising, licensing…), and 8 cognitive traps (overoptimism, commitment bias, social proof, incentive misalignment, authority deference, availability bias, loss aversion, simple attribution). The first two explain how a business dies; the third explains how a person thinks wrong.
 
 ## Framework cards: the judgement layer
 

@@ -16,7 +16,10 @@ TAGS = {"franchise", "low-price-trap", "traffic-dependency", "platform-risk",
         # 司法判决案例（07-judgments）新增
         "contract-dispute", "false-advertising", "qualification",
         "labor-dispute", "ip-infringement",         "equity-dispute",
-        "prepaid-card", "safety-obligation"}
+        "prepaid-card", "safety-obligation",
+        # 误判类型（reverse-checklist）
+        "overoptimism", "commitment-bias", "social-proof", "incentive-misalignment",
+        "authority-deference", "availability-bias", "loss-aversion", "simple-attribution"}
 SECTIONS = ["## 故事正文", "## 可用观点", "## 事实边界"]
 
 

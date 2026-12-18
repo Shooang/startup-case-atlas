@@ -27,6 +27,11 @@ TAG_ZH = {
     "equity-dispute": "股权代持与出资",
     "prepaid-card": "预付卡跑路",
     "safety-obligation": "安全保障义务",
+    # 误判类型（reverse-checklist）
+    "overoptimism": "过度乐观", "commitment-bias": "承诺一致性",
+    "social-proof": "社会认同", "incentive-misalignment": "激励错配",
+    "authority-deference": "权威服从", "availability-bias": "可得性偏差",
+    "loss-aversion": "损失厌恶", "simple-attribution": "简单归因",
 }
 
 

@@ -71,7 +71,7 @@ La tercera sección es deliberada. El mismo «perdió 700 mil» pesa muy distint
 | [`cases/08-cross-domain/`](cases/08-cross-domain/) | 10 | Fallos transversales: aviación, espacio, sanidad, química, política pública y éxito que fracasó | 1975–2021 |
 | [`legacy/articles/`](legacy/articles/) | 95 | Archivo de artículos chinos antiguos, en su mayoría con enlaces muertos | 2000–2012 |
 
-**Totales:** 709 casos · unos 1 055 000 caracteres de relato · 95 artículos archivados · 32 países y regiones · 13 sectores · 5 desenlaces · 20 mecanismos de fracaso.
+**Totales:** 709 casos · unos 1 055 000 caracteres de relato · 95 artículos archivados · 32 países y regiones · 13 sectores · 5 desenlaces · 28 mecanismos de fracaso.
 
 ## Fichas de marco: la capa de juicio
 

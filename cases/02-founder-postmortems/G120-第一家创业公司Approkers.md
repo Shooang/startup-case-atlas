@@ -10,7 +10,7 @@ region: PK
 year: 2016
 outcome: failure
 industry: software-saas
-tags: [retention, product-market-fit]
+tags: [retention, product-market-fit, commitment-bias]
 key_numbers: 11个月内关停｜6周做出可用原型｜上线延迟8个月｜孵化器项目4个月
 timeline: 安卓开发者Wajahat Karim受乔布斯、扎克伯格等激励创办Approkers Limited（安卓广告网络，用话费、现金、餐厅商场折扣等真实奖励激励用户下载推广应用）→ 业余状态下加入Founder Institute孵化器（4个月项目）→ 6周做出可用原型但总觉得"还差个功能"→ 拖延8个月才上线，且带着一堆bug仓促发布 → 早期客户体验糟糕流失 → 远程协作+不用管理工具，上线后应接不暇 → 反复按客户投诉乱转型，最终忘了自己到底在做什么 → 关停
 causal_chain: 完美主义循环吃掉了8个月和全部资源；远程团队在上线后无法支撑快速迭代与客服；创始人"听客户的"却没"理解客户"，被动响应互相矛盾的投诉导致连续乱转型；钱花在云主机、安全层、3D动效等早期用不上的东西上

@@ -10,7 +10,7 @@ region: KR
 year: 2016
 outcome: failure
 industry: hardware
-tags: [safety-obligation, supply-chain]
+tags: [safety-obligation, supply-chain, simple-attribution]
 key_numbers: 全球召回约 250 万部｜2016 年第三季度营业利润 5.2 万亿韩元、同比降 30%｜移动部门营业利润 1000 亿韩元、同比降 98%｜Note 7 事件总成本估计 7.1 万亿韩元（直接成本 2.6 万亿＋机会成本 3.5 万亿＋首次召回 1 万亿）
 timeline: 2016 年 8 月 19 日 Note 7 上市 → 两周内多地出现起火 → 9 月 2 日宣布全球召回约 250 万部，中国市场因电池供应商不同未列入 → 更换电池供应商后新机仍起火 → 10 月 11 日宣布停产停售 → 第三季度移动部门利润暴跌 98%
 causal_chain: 为了在轻薄和续航上同时压过竞品，把电池仓与隔离膜的安全余量压到极限；第一次起火被归因为单一电池厂的质量问题，换供应商后问题复现，才证明根因在整机设计而非来料；两轮召回之间损失的是最贵的东西——信任

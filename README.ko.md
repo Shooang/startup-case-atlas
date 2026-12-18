@@ -29,7 +29,7 @@
 git clone https://github.com/Shooang/startup-case-atlas.git
 ```
 
-색인은 다섯 가지입니다. [업종별](index/by-industry.md)은 요식·소매·이커머스·소프트웨어·하드웨어·서비스, [결말별](index/by-outcome.md)은 실패·매각·전환·진행 중, [실패 메커니즘별](index/by-mechanism.md)은 프랜차이즈 함정·현금흐름 단절·플랫폼 의존·비용 구조, [지역별](index/by-region.md)은 중국·미국·영국·인도 등 31개국, [연도별](index/by-year.md)은 같은 실수가 십 년 동안 어떻게 반복됐는지.
+색인은 다섯 가지입니다. [업종별](index/by-industry.md)은 요식·소매·이커머스·소프트웨어·하드웨어·서비스, [결말별](index/by-outcome.md)은 실패·매각·전환·진행 중, [실패 메커니즘별](index/by-mechanism.md)은 프랜차이즈 함정·현금흐름 단절·플랫폼 의존·비용 구조, [지역별](index/by-region.md)은 중국·미국·영국·인도 등 32개국, [연도별](index/by-year.md)은 같은 실수가 십 년 동안 어떻게 반복됐는지.
 
 ## 사례 하나의 구조
 
@@ -71,7 +71,7 @@ key_numbers: 总投入150多万（加盟费十几万＋装修40多万＋备货�
 | [`cases/08-cross-domain/`](cases/08-cross-domain/) | 10 | 영역을 넘는 실패: 항공, 우주, 의료, 화학, 공공정책과 "성공 속의 실패" | 1975–2021 |
 | [`legacy/articles/`](legacy/articles/) | 95 | 초기 중국어 웹 아티클 아카이브, 원링크 다수 소실 | 2000–2012 |
 
-**합계:** 709개 사례 · 본문 약 105.5만 자 · 아카이브 95편 · 32개 국가·지역 · 13개 업종 · 5가지 결말 · 20가지 실패 메커니즘.
+**합계:** 709개 사례 · 본문 약 105.5만 자 · 아카이브 95편 · 32개 국가·지역 · 13개 업종 · 5가지 결말 · 28가지 실패 메커니즘.
 
 ## 프레임 카드: 사례 뒤에 있는 판단 도구
 
@@ -164,7 +164,7 @@ key_numbers: 总投入150多万（加盟费十几万＋装修40多万＋备货�
 | `year` | int | 사건 시작 연도 |
 | `outcome` | enum | `failure` \| `success` \| `exit` \| `pivoted` \| `ongoing` |
 | `industry` | enum | 13개 값. [`docs/taxonomy.md`](docs/taxonomy.md) 참조 |
-| `tags` | list | 20개 폐쇄 어휘에서 2–5개 실패 메커니즘 |
+| `tags` | list | 28개 폐쇄 어휘에서 2–5개 실패 메커니즘 |
 | `key_numbers` | string | 이야기를 떠받치는 숫자, `｜`로 구분 |
 | `timeline` | string | 시작 → 전환 → 결말, 각 한 문장 |
 | `causal_chain` | string | 핵심 인과 하나. 이유 나열이 아님 |
